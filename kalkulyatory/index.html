@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Диагностика состояния тела · прототип Yoga Roggelin</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap">
+<style>
+:root{
+  --rose:#b8696a; --rose-deep:#944d4e; --cream:#fdf7f6; --blush:#f7e9e8; --line:#ebd5d4;
+  --mint:#2a9d74; --mint-soft:#dff5ec; --sand:#e8cbb0; --ink:#1f1a1b; --muted:#615354; --white:#ffffff;
+  --display:"Playfair Display",Georgia,serif; --body:"Montserrat",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:var(--body);font-size:15.5px;line-height:1.5}
+.wrap{max-width:580px;margin:0 auto;padding:20px 16px 48px;display:flex;flex-direction:column;gap:18px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.top a{color:var(--rose-deep);text-decoration:none;font-weight:700;font-size:13.5px}
+.proto{font-size:11.5px;font-weight:700;background:var(--ink);color:var(--sand);border-radius:999px;padding:4px 10px;letter-spacing:.04em}
+.tabs{display:grid;grid-template-columns:1fr 1fr;background:var(--white);border-radius:999px;padding:5px;gap:4px;border:1px solid var(--line)}
+.tabs button{font:inherit;font-size:14px;font-weight:700;border:0;border-radius:999px;padding:11px 8px;background:transparent;color:var(--muted);cursor:pointer}
+.tabs button[aria-selected="true"]{background:var(--rose);color:var(--white)}
+.hero{background:linear-gradient(135deg,var(--rose),var(--rose-deep));color:var(--white);border-radius:24px;padding:20px;display:flex;flex-direction:column;gap:8px}
+.hero h1{margin:0;font-family:var(--display);font-size:clamp(24px,6vw,30px);line-height:1.15;text-wrap:balance}
+.hero p{margin:0;opacity:.95;font-size:14.5px}
+.hero .pill{align-self:flex-start;background:rgba(255,255,255,.2);color:var(--white);font-weight:700;font-size:12px;border-radius:999px;padding:4px 11px}
+.card{background:var(--white);border-radius:22px;padding:18px;display:flex;flex-direction:column;gap:16px;border:1px solid var(--line)}
+.q{display:flex;flex-direction:column;gap:8px}
+.q .lb{font-weight:700;font-size:14.5px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{font:inherit;font-size:13.5px;border:2px solid var(--line);background:var(--white);border-radius:999px;padding:7px 13px;cursor:pointer;color:var(--ink);text-align:left}
+.chip[aria-pressed="true"]{background:var(--rose);border-color:var(--rose);color:var(--white);font-weight:600}
+.res{background:var(--ink);color:var(--white);border-radius:24px;padding:20px;display:flex;flex-direction:column;gap:14px}
+.res .tag{align-self:flex-start;background:var(--mint);color:var(--white);font-size:12px;font-weight:700;border-radius:999px;padding:4px 10px}
+.res .big{font-family:var(--display);font-size:clamp(22px,5.5vw,28px);font-weight:800;color:var(--sand);line-height:1.18}
+.res p{margin:0;font-size:14.5px;opacity:.92}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media (max-width:440px){.grid2{grid-template-columns:1fr}}
+.tile{background:rgba(255,255,255,.08);border-radius:16px;padding:12px;display:flex;flex-direction:column;gap:4px}
+.tile b{font-size:15px;color:var(--sand)}
+.tile span{font-size:13px;opacity:.88}
+.tip{background:var(--blush);color:var(--ink);border-radius:16px;padding:12px 14px;font-size:14px}
+.tip b{color:var(--rose-deep)}
+.cta{font:inherit;font-weight:800;font-size:15.5px;border:0;border-radius:999px;padding:14px 18px;background:var(--mint);color:var(--white);cursor:pointer;text-align:center}
+.cta:hover{background:#238763}
+.toast{display:none;font-size:13.5px;background:var(--mint-soft);color:var(--ink);border-radius:12px;padding:10px 12px;font-weight:600}
+.note{font-size:12px;color:rgba(255,255,255,.68)}
+.foot{font-size:12.5px;color:var(--muted);text-align:center}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <a href="../">← Вернуться к стратегии</a>
+    <span class="proto">ПРОТОТИП ЛИД-МАГНИТА</span>
+  </div>
+
+  <div class="tabs" role="tablist">
+    <button id="t-yoga" role="tab" aria-selected="true" data-tab="yoga">@yoga.roggelin</button>
+    <button id="t-telo" role="tab" aria-selected="false" data-tab="telo">@telo_znaet.roggelin</button>
+  </div>
+
+  <!-- ВКЛАДКА 1: YOGA ROGGELIN -->
+  <div id="v-yoga" style="display:flex;flex-direction:column;gap:16px">
+    <div class="hero">
+      <span class="pill">экспресс-диагностика за 60 секунд</span>
+      <h1>Почему живот выпирает, а тело отекает к вечеру</h1>
+      <p>Отметьте 5 пунктов - и увидите, с какой зоны лучше начать мягкую 10-минутную практику дома без жёстких диет</p>
+    </div>
+
+    <div class="card">
+      <div class="q"><span class="lb">1. Что беспокоит сильнее всего сейчас</span>
+        <div class="chips" data-group="y1">
+          <button class="chip" aria-pressed="true" data-v="belly">Нижний живот не уходит даже при стройности</button>
+          <button class="chip" aria-pressed="false" data-v="edema">Утренние отёки лица и тяжесть в ногах к вечеру</button>
+          <button class="chip" aria-pressed="false" data-v="back">Ноет поясница, зажата шея и сутулость</button>
+        </div>
+      </div>
+
+      <div class="q"><span class="lb">2. Как реагирует тело на обычные тренировки на пресс</span>
+        <div class="chips" data-group="y2">
+          <button class="chip" aria-pressed="true" data-v="core">Устаёт шея или поясница, живот будто «домиком»</button>
+          <button class="chip" aria-pressed="false" data-v="tired">После силовых нет сил, хочется всё бросить</button>
+          <button class="chip" aria-pressed="false" data-v="none">Давно не занималась, боюсь навредить</button>
+        </div>
+      </div>
+
+      <div class="q"><span class="lb">3. Сколько времени реально есть на себя в день</span>
+        <div class="chips" data-group="y3">
+          <button class="chip" aria-pressed="true" data-v="10">10-15 минут утром или вечером</button>
+          <button class="chip" aria-pressed="false" data-v="25">20-25 минут дома по видео</button>
+        </div>
+      </div>
+
+      <div class="q"><span class="lb">4. Как проходит ваш рабочий день</span>
+        <div class="chips" data-group="y4">
+          <button class="chip" aria-pressed="true" data-v="sit">Много сижу за компьютером или за рулём</button>
+          <button class="chip" aria-pressed="false" data-v="mom">Целый день на ногах с детьми и делами</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="res" id="y-res">
+      <span class="tag" id="y-tag">Ваш фокус №1</span>
+      <div class="big" id="y-title">Диафрагма и глубокий кор</div>
+      <p id="y-desc">Когда дыхание поверхностное и рёбра зажаты, давление уходит вниз - из-за этого живот выпирает даже без лишнего веса, а обычные скручивания только усиливают нагрузку на поясницу</p>
+      <div class="grid2">
+        <div class="tile"><b id="y-step1">Шаг 1 (5 минут)</b><span id="y-step1-t">Мягкое диафрагмальное дыхание и раскрытие рёбер лёжа</span></div>
+        <div class="tile"><b id="y-step2">Шаг 2 (10 минут)</b><span id="y-step2-t">Включение глубоких мышц живота и тазового дна без скручиваний</span></div>
+      </div>
+      <div class="tip"><b>Следующий шаг в воронке:</b> <span id="y-next">бот присылает короткую 10-минутную видео-практику под этот тип и через 2 дня мягко предлагает тест-драйв программы «Корсет Гормональный» или клуб Miss Yoga</span></div>
+      <button class="cta" type="button" onclick="showToast('y-toast')">Получить 10-минутную практику в Telegram →</button>
+      <div class="toast" id="y-toast">В боевой версии кнопка переводит в @yoga_roggelin_bot с передачей выбранного типа причины и сразу выдаёт видео-практику</div>
+      <span class="note">Не является медицинской диагностикой. Финальные формулировки согласуются с Оксаной Роггелин</span>
+    </div>
+  </div>
+
+  <!-- ВКЛАДКА 2: TELO ZNAET -->
+  <div id="v-telo" style="display:none;flex-direction:column;gap:16px">
+    <div class="hero">
+      <span class="pill">чек-ап системы «Тело знает»</span>
+      <h1>Бережная карта подготовки и восстановления</h1>
+      <p>Выберите ваш этап и ощущения - покажем, на что сделать упор сейчас, чтобы беречь спину, тазовое дно и ресурс</p>
+    </div>
+
+    <div class="card">
+      <div class="q"><span class="lb">1. На каком вы этапе сейчас</span>
+        <div class="chips" data-group="t1">
+          <button class="chip" aria-pressed="true" data-v="plan">Планирую беременность</button>
+          <button class="chip" aria-pressed="false" data-v="preg">Сейчас в положении</button>
+          <button class="chip" aria-pressed="false" data-v="post">Восстанавливаюсь после родов</button>
+        </div>
+      </div>
+
+      <div class="q"><span class="lb">2. Главный запрос по самочувствию</span>
+        <div class="chips" data-group="t2">
+          <button class="chip" aria-pressed="true" data-v="pelvis">Хочу мягко укрепить тазовое дно и убрать дискомфорт</button>
+          <button class="chip" aria-pressed="false" data-v="spine">Тянет поясницу, отекают ноги, не хватает воздуха</button>
+          <button class="chip" aria-pressed="false" data-v="diastaz">Переживаю за живот, диастаз и безопасное возвращение формы</button>
+        </div>
+      </div>
+
+      <div class="q"><span class="lb">3. Опыт мягких практик</span>
+        <div class="chips" data-group="t3">
+          <button class="chip" aria-pressed="true" data-v="new">Новичок, нужен понятный и безопасный старт</button>
+          <button class="chip" aria-pressed="false" data-v="exp">Уже занималась йогой, хочу систему под свой этап</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="res" id="t-res">
+      <span class="tag" id="t-tag">Этап: планирование</span>
+      <div class="big" id="t-title">Подготовка таза, дыхания и ресурса</div>
+      <p id="t-desc">До беременности важно снять зажимы в области таза и поясницы и настроить ровное дыхание - так телу гораздо легче адаптироваться к нагрузке во всех триместрах</p>
+      <div class="grid2">
+        <div class="tile"><b id="t-ok">Что полезно сейчас</b><span id="t-ok-t">Мягкая подвижность тазобедренных, дыхание в рёбра, бережная работа со стопами</span></div>
+        <div class="tile"><b id="t-no">Чего лучше избегать</b><span id="t-no-t">Резких скручиваний, задержек дыхания и перегрузки поясницы</span></div>
+      </div>
+      <div class="tip"><b>Следующий шаг в воронке:</b> <span id="t-next">бот выдаёт короткий чек-лист безопасности под выбранный этап и приглашает на вводный урок системы «Тело знает»</span></div>
+      <button class="cta" type="button" onclick="showToast('t-toast')">Забрать карту своего этапа в Telegram →</button>
+      <div class="toast" id="t-toast">В боевой версии кнопка переводит в бот с тегом этапа (планирование / беременность / после родов) для точечного прогрева в «Тело знает»</div>
+      <span class="note">Не заменяет консультацию врача. Финальные рекомендации утверждает Оксана Роггелин</span>
+    </div>
+  </div>
+
+  <p class="foot">Прототип подготовлен к встрече с Анной Дубок · Yoga Roggelin · 16.12.2026</p>
+</div>
+
+<script>
+const state = { y1:'belly', y2:'core', y3:'10', y4:'sit', t1:'plan', t2:'pelvis', t3:'new' };
+
+document.querySelectorAll('.tabs button').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('.tabs button').forEach(b => b.setAttribute('aria-selected', 'false'));
+    btn.setAttribute('aria-selected', 'true');
+    const tab = btn.dataset.tab;
+    document.getElementById('v-yoga').style.display = tab === 'yoga' ? 'flex' : 'none';
+    document.getElementById('v-telo').style.display = tab === 'telo' ? 'flex' : 'none';
+  });
+});
+
+document.querySelectorAll('.chips').forEach(group => {
+  const key = group.dataset.group;
+  group.querySelectorAll('.chip').forEach(ch => {
+    ch.addEventListener('click', () => {
+      group.querySelectorAll('.chip').forEach(c => c.setAttribute('aria-pressed', 'false'));
+      ch.setAttribute('aria-pressed', 'true');
+      state[key] = ch.dataset.v;
+      updateYoga();
+      updateTelo();
+    });
+  });
+});
+
+function updateYoga(){
+  const title = document.getElementById('y-title');
+  const desc = document.getElementById('y-desc');
+  const s1 = document.getElementById('y-step1-t');
+  const s2 = document.getElementById('y-step2-t');
+  const next = document.getElementById('y-next');
+  const mins = state.y3 === '10' ? '10-минутную' : '20-минутную';
+
+  if (state.y1 === 'edema') {
+    title.textContent = 'Лимфоток, стопы и осанка';
+    desc.textContent = 'При сидячей работе или долгой нагрузке на ноги зажимаются грудной отдел и тазобедренные суставы - лимфа застаивается, и к вечеру появляется тяжесть, а утром отёки на лице';
+    s1.textContent = 'Мягкий запуск стоп и лимфодренажная разминка без прыжков';
+    s2.textContent = 'Раскрытие грудного отдела и дыхание для лёгкости в теле';
+    next.textContent = 'бот выдаёт ' + mins + ' практику против утренних отёков и ведёт в мягкий практикум и клуб Miss Yoga';
+  } else if (state.y1 === 'back') {
+    title.textContent = 'Разгрузка поясницы и шеи';
+    desc.textContent = 'Когда глубокий кор не держит корпус, всю работу забирают поясница и шея. Массаж даёт облегчение на 2 дня, пока не перестроено положение таза и грудной клетки';
+    s1.textContent = 'Снятие напряжения с поясницы и плечевого пояса за 5 минут';
+    s2.textContent = 'Выстраивание нейтральной осанки через мягкую биомеханику';
+    next.textContent = 'бот выдаёт ' + mins + ' практику для спины и шеи и мягко подводит к программе «Корсет Гормональный»';
+  } else {
+    title.textContent = 'Диафрагма и глубокий кор';
+    desc.textContent = 'Когда дыхание поверхностное и рёбра зажаты, давление уходит вниз - из-за этого живот выпирает даже без лишнего веса, а обычные скручивания только усиливают нагрузку на поясницу';
+    s1.textContent = 'Мягкое диафрагмальное дыхание и раскрытие рёбер лёжа';
+    s2.textContent = 'Включение глубоких мышц живота и тазового дна без скручиваний';
+    next.textContent = 'бот присылает короткую ' + mins + ' видео-практику под этот тип и мягко предлагает тест-драйв «Корсета» или клуба Miss Yoga';
+  }
+}
+
+function updateTelo(){
+  const tag = document.getElementById('t-tag');
+  const title = document.getElementById('t-title');
+  const desc = document.getElementById('t-desc');
+  const ok = document.getElementById('t-ok-t');
+  const no = document.getElementById('t-no-t');
+
+  if (state.t1 === 'preg') {
+    tag.textContent = 'Этап: беременность';
+    title.textContent = 'Лёгкость в спине и подготовка таза к родам';
+    desc.textContent = 'Во время беременности главная задача - снимать нагрузку с поясницы и крестца, помогать венозному оттоку и тренировать мягкое дыхание для родов';
+    ok.textContent = 'Бережная мобильность таза, дыхание без задержек, разгрузка ног и поясницы';
+    no.textContent = 'Давление на живот, классический пресс, глубокие прогибы и перегрев';
+  } else if (state.t1 === 'post') {
+    tag.textContent = 'Этап: восстановление после родов';
+    title.textContent = 'Возвращение тонуса без риска для диастаза';
+    desc.textContent = 'После родов нельзя начинать с планок и скручиваний: сначала восстанавливаем связь дыхания, тазового дна и поперечной мышцы живота';
+    ok.textContent = 'Дыхательные связки, мягкая активация тазового дна и закрытие рёбер';
+    no.textContent = 'Прыжки, бег, классические скручивания и подъёмы прямых ног лёжа';
+  } else {
+    tag.textContent = 'Этап: планирование';
+    title.textContent = 'Подготовка таза, дыхания и ресурса';
+    desc.textContent = 'До беременности важно снять зажимы в области таза и поясницы и настроить ровное дыхание - так телу гораздо легче адаптироваться к нагрузке во всех триместрах';
+    ok.textContent = 'Мягкая подвижность тазобедренных, дыхание в рёбра, бережная работа со стопами';
+    no.textContent = 'Резких скручиваний, задержек дыхания и перегрузки поясницы';
+  }
+}
+
+function showToast(id){
+  const el = document.getElementById(id);
+  el.style.display = 'block';
+}
+</script>
+</body>
+</html>

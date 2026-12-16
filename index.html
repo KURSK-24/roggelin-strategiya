@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Стратегия и контент-завод для Yoga Roggelin</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap">
+<style>
+/* Фирменный стиль Yoga Roggelin (пыльно-розовый #b8696a, кремово-розовый #fdf7f6, песочный #d8b293, изумрудный акцент #2a9d74, графит #1f1a1b) */
+:root{
+  --rose:#b8696a; --rose-deep:#944d4e; --cream:#fdf7f6; --blush:#f7e9e8; --line:#ebd5d4;
+  --mint:#2a9d74; --mint-soft:#dff5ec; --sand:#e8cbb0; --ink:#1f1a1b; --muted:#615354; --white:#ffffff;
+  --display:"Playfair Display",Georgia,"Times New Roman",serif;
+  --body:"Montserrat",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:var(--body);font-size:15.5px;line-height:1.55}
+.wrap{max-width:1040px;margin:0 auto;padding-block:0 64px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:flex;flex-direction:column;gap:56px}
+h1,h2,h3{margin:0;text-wrap:balance;line-height:1.15}
+h2{font-family:var(--body);font-weight:800;font-size:clamp(22px,3.4vw,32px);letter-spacing:-.01em}
+h3{font-weight:700;font-size:16px}
+p{margin:0}
+section{display:flex;flex-direction:column;gap:20px}
+.kicker{display:inline-flex;align-self:flex-start;background:var(--mint-soft);color:var(--ink);font-weight:700;font-size:13px;padding:5px 14px;border-radius:999px;border:1px solid #b5e4d2}
+.sub{color:var(--muted);max-width:68ch}
+.insight{background:var(--ink);color:var(--white);border-radius:18px;padding:16px 20px;display:flex;gap:14px;align-items:flex-start}
+.insight b{color:var(--sand)}
+.insight .ic{flex:none;width:30px;height:30px;border-radius:50%;background:var(--mint);color:var(--white);display:grid;place-items:center;font-weight:800}
+
+/* Hero */
+.hero{background:linear-gradient(135deg,var(--rose) 0%,var(--rose-deep) 100%);color:var(--white);border-radius:0 0 28px 28px;margin-left:calc(-1*max(16px,env(safe-area-inset-left,0px)));margin-right:calc(-1*max(16px,env(safe-area-inset-right,0px)));padding:36px max(16px,env(safe-area-inset-right,0px)) 36px max(16px,env(safe-area-inset-left,0px));display:grid;grid-template-columns:1.3fr 1fr;gap:28px;align-items:center}
+@media (max-width:760px){.hero{grid-template-columns:1fr}}
+.hero .brand{display:inline-flex;align-items:center;gap:10px;background:rgba(255,255,255,.15);backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,.28);border-radius:999px;padding:7px 16px;font-weight:800;letter-spacing:.08em;font-size:13px;align-self:flex-start}
+.hero h1{font-family:var(--display);font-size:clamp(28px,5vw,48px);font-weight:800}
+.hero .lead{font-size:16.5px;opacity:.95;max-width:54ch}
+.hero .meta{display:flex;flex-wrap:wrap;gap:8px}
+.hero .meta span{background:rgba(255,255,255,.16);border-radius:999px;padding:5px 12px;font-size:13px}
+.hero .ph{position:relative;max-width:400px;justify-self:center;width:100%}
+.hero .ph img{width:100%;aspect-ratio:1/1;object-fit:cover;object-position:center top;border-radius:24px;display:block;border:4px solid var(--sand)}
+.hero .ph .tag{position:absolute;left:-8px;bottom:18px;background:var(--white);color:var(--ink);font-weight:700;border-radius:999px;padding:8px 14px;font-size:13.5px;max-width:92%;box-shadow:0 8px 24px rgba(0,0,0,.18)}
+.hero-l{display:flex;flex-direction:column;gap:18px;min-width:0}
+.hero-cta{display:inline-flex;align-items:center;gap:8px;align-self:flex-start;background:var(--white);color:var(--rose-deep);font-weight:800;font-size:14.5px;padding:12px 20px;border-radius:999px;text-decoration:none;box-shadow:0 6px 20px rgba(0,0,0,.15)}
+.hero-cta:hover{background:var(--mint-soft);color:var(--ink)}
+
+/* Плашки-цифры */
+.nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(175px,1fr));gap:12px}
+.num{background:var(--white);border-radius:18px;padding:16px 18px;display:flex;flex-direction:column;gap:4px;border:1px solid var(--line)}
+.num b{font-size:28px;font-weight:800;color:var(--rose);font-variant-numeric:tabular-nums;line-height:1.1}
+.num span{font-size:13.5px;color:var(--muted)}
+
+/* Графики полосками */
+.panel{background:var(--white);border-radius:22px;padding:20px 22px;display:flex;flex-direction:column;gap:14px;min-width:0;border:1px solid var(--line)}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+@media (max-width:760px){.two{grid-template-columns:1fr}}
+.bars{display:flex;flex-direction:column;gap:10px}
+.bar{display:grid;grid-template-columns:175px 1fr 68px;gap:10px;align-items:center;font-size:14px}
+@media (max-width:500px){.bar{grid-template-columns:125px 1fr 56px;font-size:13px}}
+.bar .t{min-width:0}
+.bar .tr{height:22px;background:var(--blush);border-radius:999px;overflow:hidden}
+.bar .fl{height:100%;background:var(--rose);border-radius:999px}
+.bar .fl.top{background:var(--mint)}
+.bar .fl.low{background:#d7b3b3}
+.bar .v{font-weight:700;font-variant-numeric:tabular-nums;text-align:right}
+.cap{font-size:12.5px;color:var(--muted)}
+
+/* Что сделали */
+.done{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
+@media (max-width:900px){.done{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:460px){.done{grid-template-columns:1fr}}
+.dn{background:var(--white);border-radius:18px;padding:14px 16px;display:flex;flex-direction:column;gap:8px;min-width:0;border:1px solid var(--line)}
+.dn .h{display:flex;align-items:center;gap:8px;font-weight:800}
+.dn .ok{width:22px;height:22px;border-radius:50%;background:var(--mint);color:var(--white);display:grid;place-items:center;font-size:13px;flex:none;font-style:normal}
+.dn ul{margin:0;padding-left:17px;font-size:13.5px;display:flex;flex-direction:column;gap:4px}
+
+/* Запрос */
+.req{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+@media (max-width:640px){.req{grid-template-columns:1fr}}
+.rq{background:var(--white);border-radius:18px;padding:14px 16px;display:flex;flex-direction:column;gap:6px;border-left:6px solid var(--rose);border-top:1px solid var(--line);border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+.rq .why{font-size:13px;color:var(--muted)}
+
+/* Рычаги */
+.levers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+@media (max-width:860px){.levers{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:520px){.levers{grid-template-columns:1fr}}
+.lv{background:var(--white);border-radius:20px;padding:16px 18px;display:flex;flex-direction:column;gap:10px;min-width:0;border:1px solid var(--line)}
+.lv .fromto{display:grid;grid-template-columns:1fr auto 1fr;gap:6px;align-items:center;text-align:center}
+.lv .fromto div{border-radius:12px;padding:8px 6px;font-size:13px;line-height:1.3}
+.lv .fromto .a{background:var(--blush)}
+.lv .fromto .b{background:var(--mint-soft);font-weight:700}
+.lv .fromto i{font-style:normal;color:var(--rose);font-weight:800}
+.lv p{font-size:13.5px;color:var(--muted)}
+
+/* Воронка до/после */
+.flows{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+@media (max-width:760px){.flows{grid-template-columns:1fr}}
+.flow{background:var(--white);border-radius:22px;padding:18px;display:flex;flex-direction:column;gap:8px;align-items:stretch;border:1px solid var(--line)}
+.flow h3{margin-bottom:4px}
+.fstep{border-radius:14px;padding:10px 14px;background:var(--blush);font-size:14px;display:flex;justify-content:space-between;gap:10px;align-items:center}
+.fstep small{font-size:12px;color:var(--muted);text-align:right}
+.fstep.new{background:var(--mint-soft);font-weight:600}
+.fstep.new small{color:var(--ink)}
+.fstep.gap{background:transparent;border:2px dashed var(--rose);color:var(--rose-deep);font-weight:600}
+.fstep.end{background:var(--rose);color:var(--white);font-weight:700}
+.fstep.end small{color:var(--white)}
+.down{text-align:center;color:var(--rose);font-weight:800;line-height:1}
+
+.ideas{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+@media (max-width:760px){.ideas{grid-template-columns:1fr}}
+.idea{background:var(--white);border-radius:18px;padding:14px 16px;display:flex;flex-direction:column;gap:6px;border-top:5px solid var(--rose);border-left:1px solid var(--line);border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+.idea.lm{border-top-color:var(--mint)}
+.idea .tp{font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;font-weight:700;color:var(--muted)}
+.idea ul{margin:0;padding-left:18px;font-size:14px;display:flex;flex-direction:column;gap:4px}
+
+/* Прототип баннер */
+.proto-box{background:var(--ink);color:var(--white);border-radius:22px;padding:22px 24px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px}
+.proto-box h3{color:var(--sand);font-size:19px}
+.proto-box p{opacity:.9;font-size:14.5px;max-width:58ch;margin-top:4px}
+.proto-btn{display:inline-flex;align-items:center;gap:8px;background:var(--mint);color:var(--white);font-weight:800;font-size:15px;padding:13px 22px;border-radius:999px;text-decoration:none;white-space:nowrap}
+.proto-btn:hover{background:#238763}
+
+/* Что забирает завод */
+.guess{display:flex;flex-direction:column;gap:10px}
+.gr{display:grid;grid-template-columns:180px minmax(0,1fr) 34px minmax(0,1fr);gap:10px;align-items:stretch}
+@media (max-width:760px){.gr{grid-template-columns:1fr}.gr .ar{transform:rotate(90deg);justify-self:center}}
+.gr .fn{font-weight:800;align-self:center;font-size:14.5px}
+.gr .now,.gr .zv{border-radius:14px;padding:10px 14px;font-size:14px}
+.gr .now{background:var(--white);border:2px dashed var(--line)}
+.gr .zv{background:var(--mint-soft);font-weight:500}
+.gr .ar{align-self:center;text-align:center;color:var(--rose);font-weight:800;font-size:20px}
+.gh{display:grid;grid-template-columns:180px minmax(0,1fr) 34px minmax(0,1fr);gap:10px;font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;font-weight:700;color:var(--muted)}
+@media (max-width:760px){.gh{display:none}}
+
+/* Ритм */
+.rhythm{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+@media (max-width:860px){.rhythm{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:460px){.rhythm{grid-template-columns:1fr}}
+.rh{background:var(--white);border-radius:20px;overflow:hidden;display:flex;flex-direction:column;min-width:0;border:1px solid var(--line)}
+.rh .hd{background:var(--ink);color:var(--sand);font-weight:800;padding:10px 16px;font-size:15px}
+.rh ul{margin:0;padding:12px 16px 14px 32px;font-size:14px;display:flex;flex-direction:column;gap:6px}
+.you{background:var(--white);border-radius:20px;padding:16px 18px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;border:1px solid var(--line)}
+.you b{margin-right:6px}
+.chip{background:var(--blush);border-radius:999px;padding:6px 12px;font-size:13.5px}
+
+/* Чек-лист встречи */
+.check{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+@media (max-width:640px){.check{grid-template-columns:1fr}}
+.ck{background:var(--white);border-radius:16px;padding:12px 14px;display:grid;grid-template-columns:auto 1fr;gap:10px;align-items:start;font-size:14px;border:1px solid var(--line)}
+.ck .bx{width:20px;height:20px;border:2px solid var(--rose);border-radius:6px;margin-top:2px}
+.ck small{display:block;color:var(--muted);font-size:12.5px;margin-top:2px}
+
+/* Следующий шаг */
+.next{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+@media (max-width:760px){.next{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.nx{border-radius:18px;padding:14px 16px;background:var(--white);display:flex;flex-direction:column;gap:4px;border:1px solid var(--line)}
+.nx.on{background:var(--ink);color:var(--white);border-color:var(--ink)}
+.nx.on .s{color:var(--sand)}
+.nx .s{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--rose)}
+
+/* Конкуренты таблица */
+.comp{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+@media (max-width:700px){.comp{grid-template-columns:1fr}}
+.cp{background:var(--blush);border-radius:16px;padding:14px 16px;display:flex;flex-direction:column;gap:4px}
+.cp b{font-size:15px}
+.cp span{font-size:13.5px;color:var(--muted)}
+
+.src{font-size:12.5px;color:var(--muted);border-top:1px solid var(--line);padding-top:18px}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="hero">
+  <div class="hero-l">
+    <span class="brand">YOGA ROGGELIN · РАЗБОР К ВСТРЕЧЕ</span>
+    <h1>Контент-завод и воронки для школы Yoga&nbsp;Roggelin</h1>
+    <p class="lead">Где проект сейчас по охватам и базам, как разгрузить отдел из 9 человек без потери объёма, где теряются заявки в пути клиентки и как связать все площадки в единую систему</p>
+    <div class="meta">
+      <span>Оксана Роггелин и Анна Дубок</span>
+      <span>@yoga.roggelin и @telo_znaet.roggelin</span>
+      <span>данные на 16.12.2026</span>
+    </div>
+    <a class="hero-cta" href="kalkulyatory/">Открыть прототип диагностики →</a>
+  </div>
+  <div class="ph">
+    <img src="assets/oksana-main.jpg" alt="Оксана Роггелин">
+    <span class="tag">Оксана Роггелин, основательница школы</span>
+  </div>
+</header>
+
+<section>
+  <span class="kicker">Что мы уже сделали</span>
+  <h2>По открытым ссылкам: сайт, YouTube, Telegram, VK, Дзен и рынок</h2>
+  <div class="done">
+    <div class="dn"><span class="h"><i class="ok">✓</i>Площадки</span><ul><li>YouTube ~574 тыс. (~2 000 видео), VK ~80,3 тыс., Дзен ~66,8 тыс., Telegram 13,4 тыс.</li><li>2 аккаунта Instagram + бот @yoga_roggelin_bot</li></ul></div>
+    <div class="dn"><span class="h"><i class="ok">✓</i>Продукты</span><ul><li>Клуб Miss Yoga, «Восстановление» 9 990-24 990 ₽</li><li>«Корсет Гормональный» 42 990-199 900 ₽, «Тело знает» 18 990-159 990 ₽</li></ul></div>
+    <div class="dn"><span class="h"><i class="ok">✓</i>Аудитория</span><ul><li>Женщины 25-45+: живот, отёки, осанка, гормоны, усталость</li><li>Беременные и мамы после родов (диастаз, тазовое дно)</li></ul></div>
+    <div class="dn"><span class="h"><i class="ok">✓</i>Конкуренты</span><ul><li>FitStars, #Sekta, Елена Волкова, Анастасия Лунегова, Мария Блинова, Bloomcare</li><li>Тренд ниши: доказательная анатомия и мягкий фитнес</li></ul></div>
+    <div class="dn"><span class="h"><i class="ok">✓</i>Рынок</span><ul><li>Онлайн-фитнес в РФ +23% за год до 10,7 млрд ₽ (Smart Ranking)</li><li>46% россиян используют мягкие практики против стресса</li></ul></div>
+  </div>
+</section>
+
+<section>
+  <span class="kicker">Ваш запрос, как мы его читаем по переписке и цифрам</span>
+  <h2>Что, судя по всему, вам важно решить сейчас</h2>
+  <div class="req">
+    <div class="rq"><b>Перестать держать 120-180 роликов только на ручном труде 9 человек</b><span class="why">из переписки: 9 человек в контент-отделе делают 4-6 видео в день и адаптации, ищете как перестроить процесс по-другому</span></div>
+    <div class="rq"><b>Поднять отдачу от уже собранных баз и охватов</b><span class="why">на YouTube при 574 тыс. подписчиков медиана свежих роликов 2 071 просмотр, в Telegram при 13 400 подписчиков - 395 просмотров (ERR 2,9%)</span></div>
+    <div class="rq"><b>Убрать слив заявок между роликом и флагманом</b><span class="why">17 последних ссылок в Telegram ведут на 3-дневный интенсив по расписанию, где участницы пишут: «я работаю, не смогу быть онлайн»</span></div>
+    <div class="rq"><b>Соединить нейроаватары с системой тем и воронок</b><span class="why">нейроаватары у вас выглядят отлично и снимают нагрузку со спикера, но сам аватар не отвечает за виральный заголовок и конверсию в оплату</span></div>
+  </div>
+  <p class="cap">Это наша гипотеза по открытым данным и переписке. На встрече поправим вашими словами и сверим статистику Instagram</p>
+</section>
+
+<section>
+  <span class="kicker">1 · Где вы сейчас</span>
+  <h2>Огромная база и сильный объём, но просадка в охвате на единицу контента</h2>
+  <div class="nums">
+    <div class="num"><b>120-180</b><span>первичных видео в месяц делает отдел из 9 человек (4-6 в день)</span></div>
+    <div class="num"><b>2 071</b><span>типичный просмотр на YouTube (0,36% от базы 574 тыс.)</span></div>
+    <div class="num"><b>395</b><span>типичный просмотр в Telegram при 13 400 подписчиков (ERR 2,9%)</span></div>
+    <div class="num"><b>40+</b><span>ссылок на одном экране меню yoga-roggelin.ru/telegram</span></div>
+  </div>
+  <div class="two">
+    <div class="panel">
+      <h3>YouTube: типичный просмотр по темам (30.11-15.12)</h3>
+      <div class="bars">
+        <div class="bar"><span class="t">Интрига, вопросы, отношения · 6</span><span class="tr"><span class="fl top" style="width:100%;display:block"></span></span><span class="v">3 024</span></div>
+        <div class="bar"><span class="t">Боль тела (спина, дыхание) · 4</span><span class="tr"><span class="fl" style="width:64%;display:block"></span></span><span class="v">1 925</span></div>
+        <div class="bar"><span class="t">Общая мотивация и НГ · 5</span><span class="tr"><span class="fl low" style="width:51%;display:block"></span></span><span class="v">1 537</span></div>
+      </div>
+      <span class="cap">Цифра после темы - число видео из 15 последних. Лидеры: «А какие у вас секреты стройности?» (7 715) и «Я обожаю менять позы!» (5 730). Дважды подряд выходили дубли заголовков (05-06.12 и 09-10.12)</span>
+    </div>
+    <div class="panel">
+      <h3>Telegram @yogaroggelin: динамика за 27.11-15.12</h3>
+      <div class="bars">
+        <div class="bar"><span class="t">Конец ноября - 10.12 (21 пост)</span><span class="tr"><span class="fl top" style="width:100%;display:block"></span></span><span class="v">472</span></div>
+        <div class="bar"><span class="t">11-15.12, серия анонсов (21 пост)</span><span class="tr"><span class="fl low" style="width:72%;display:block"></span></span><span class="v">340</span></div>
+        <div class="bar"><span class="t">Минимум за 15.12</span><span class="tr"><span class="fl low" style="width:31%;display:block"></span></span><span class="v">148</span></div>
+      </div>
+      <span class="cap">Медиана просмотров просела на 28% за две недели: 17 постов подряд ведут на один интенсив dreambody, аудитория устаёт от однотипных анонсов</span>
+    </div>
+  </div>
+  <div class="insight"><span class="ic">!</span><p>У вас уже есть то, на чём спотыкаются 90% школ: сильный бренд, высокие чеки и качественные нейроаватары. Главная точка роста сейчас - <b>не снимать ещё больше</b>, а поднять охваты каждого ролика за счёт радара тем и заголовков, оживить Telegram и закрыть разрыв между роликом и покупкой</p></div>
+</section>
+
+<section>
+  <span class="kicker">2 · Охваты и производство</span>
+  <h2>Как поднять охваты и разгрузить контент-отдел: шесть рычагов</h2>
+  <div class="levers">
+    <div class="lv"><h3>Радар тем</h3><div class="fromto"><div class="a">мотивация и дубли заголовков</div><i>→</i><div class="b">темы, которые залетают сейчас</div></div><p>Каждые 2 недели снимаем срез конкурентов и ваших топ-роликов. В работу идут только проверенные крючки</p></div>
+    <div class="lv"><h3>Шлюз заголовков</h3><div class="fromto"><div class="a">сразу в генерацию / съёмку</div><i>→</i><div class="b">отбор до производства</div></div><p>Каждый заголовок проходит проверку на интригу и конкретную боль до того, как отдел тратит время на монтаж</p></div>
+    <div class="lv"><h3>Проверка тем</h3><div class="fromto"><div class="a">выкладка на базу сразу</div><i>→</i><div class="b">Trial Reels (пробный режим)</div></div><p>Проверяем новые углы и форматы на холодной аудитории, в основную ленту заходят только лидеры</p></div>
+    <div class="lv"><h3>Два аккаунта</h3><div class="fromto"><div class="a">общий поток на всё</div><i>→</i><div class="b">раздельные воронки</div></div><p>@yoga.roggelin ведёт в диагностику живота, отёков и осанки; @telo_znaet.roggelin - в чек-ап для беременных и мам</p></div>
+    <div class="lv"><h3>Оживление Telegram</h3><div class="fromto"><div class="a">17 ссылок на один интенсив</div><i>→</i><div class="b">живой прогрев + микро-польза</div></div><p>Поднимаем ERR с 2,9% за счёт коротких телесных разборов, историй учениц и разных точек входа в мини-продукты</p></div>
+    <div class="lv"><h3>Умная дистрибуция</h3><div class="fromto"><div class="a">ручная адаптация командой</div><i>→</i><div class="b">автопостинг + карусели + SEO</div></div><p>Добавляем дешёвые в производстве форматы (карусели, ленивые рилсы, статьи в Яндекс/Дзен), которые приводят заявки без перегрузки команды</p></div>
+  </div>
+  <div class="panel">
+    <h3>Ориентиры ниши: с кем вы конкурируете за внимание женщины 25-45+</h3>
+    <div class="comp">
+      <div class="cp"><b>FitStars (лидер рынка, ~21% онлайн-фитнеса РФ)</b><span>Подписка + короткие сценарии «10 минут с утра», агрессивный контент-маркетинг на широкую боль без изнуряющих тренировок</span></div>
+      <div class="cp"><b>Елена Волкова / Анастасия Лунегова / Мария Блинова</b><span>Сильная доказательная подача: «внутренний блок», дыхание + диафрагма + тазовое дно, тесты до/после прямо в контенте</span></div>
+      <div class="cp"><b>Bloomcare (Анна Грикевич) и #Sekta</b><span>Бережное восстановление после родов и при диастазе, короткие тематические мини-курсы под одну конкретную проблему</span></div>
+      <div class="cp"><b>Ваше преимущество</b><span>Огромное доверие (574K YouTube, 15 000+ учениц), авторская методика мягкой йоги и уже освоенные нейроаватары - осталось встроить автоворонки</span></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <span class="kicker">3 · Воронки и точки слива</span>
+  <h2>Путь клиентки: сейчас и с вечнозелёной связкой</h2>
+  <div class="flows">
+    <div class="flow">
+      <h3>Сейчас (видно снаружи)</h3>
+      <div class="fstep">Ролик в Instagram / YouTube / VK</div>
+      <div class="down">↓</div>
+      <div class="fstep">Меню из 40+ ссылок или анонс интенсива</div>
+      <div class="down">↓</div>
+      <div class="fstep gap">Нет персональной диагностики за 2 минуты</div>
+      <div class="down">↓</div>
+      <div class="fstep">3-дневный интенсив по расписанию (10:00 / 15:00 / 19:00) <small>занятые выпадают</small></div>
+      <div class="down">↓</div>
+      <div class="fstep gap">Нет недорогого первого шага (мини-продукта)</div>
+      <div class="down">↓</div>
+      <div class="fstep end">Клуб (год) или курс 18 990 - 64 990 ₽</div>
+    </div>
+    <div class="flow">
+      <h3>Предлагаем (параллельно вашим интенсивам)</h3>
+      <div class="fstep">Ролик с крючком под одну боль <small>завод + ваши аватары</small></div>
+      <div class="down">↓</div>
+      <div class="fstep new">Кодовое слово в комментариях → автоответ в директ <small>автоматически</small></div>
+      <div class="down">↓</div>
+      <div class="fstep new">Интерактивная диагностика за 60 секунд в боте <small>работает 24/7</small></div>
+      <div class="down">↓</div>
+      <div class="fstep">Персональный разбор + прогрев в Telegram <small>под её симптом</small></div>
+      <div class="down">↓</div>
+      <div class="fstep new">Мини-продукт (3-5 дней, быстрый телесный эффект) <small>первый лёгкий платёж</small></div>
+      <div class="down">↓</div>
+      <div class="fstep end">Клуб Miss Yoga · «Корсет» · «Тело знает»</div>
+    </div>
+  </div>
+
+  <div class="proto-box">
+    <div>
+      <h3>Мы уже собрали живой прототип диагностики под оба ваших аккаунта</h3>
+      <p>Две вкладки в фирменных цветах школы: экспресс-диагностика «Почему живот выпирает, а тело отекает?» для @yoga.roggelin и чек-ап подготовки и восстановления для @telo_znaet.roggelin</p>
+    </div>
+    <a class="proto-btn" href="kalkulyatory/">Пройти прототип →</a>
+  </div>
+
+  <div class="ideas">
+    <div class="idea lm"><span class="tp">Бесплатный шаг · @yoga.roggelin</span><ul><li>интерактивная диагностика за 60 секунд: отёки, живот, осанка или диафрагма</li><li>персональная 10-минутная практика под выявленную причину сразу в боте</li></ul></div>
+    <div class="idea lm"><span class="tp">Бесплатный шаг · @telo_znaet.roggelin</span><ul><li>чек-ап «Бережная подготовка и восстановление» по этапу (планирование / беременность / после родов)</li><li>карта безопасных упражнений без риска для диастаза и тазового дна</li></ul></div>
+    <div class="idea"><span class="tp">Мини-продукт (обсудим на встрече)</span><ul><li>короткий практикум на 5-7 дней по 10 минут «Убираем утренние отёки и тяжесть»</li><li>тест-драйв «Дыхание и глубокий кор» как мост к клубу и курсу «Корсет»</li></ul></div>
+  </div>
+  <p class="cap">Варианты к обсуждению. Какие лид-магниты и мини-продукты уже есть внутри вашей базы и что усилить первым, решим на встрече</p>
+</section>
+
+<section>
+  <span class="kicker">4 · Что забирает контент-завод</span>
+  <h2>Как наша система усиливает ваш отдел из 9 человек</h2>
+  <p class="sub">Мы не ломаем ваш рабочий видео-продакшн и нейроаватары. Контент-завод встаёт над отделом как система отбора тем, автоворонок, текстов и сквозной аналитики</p>
+  <div class="guess">
+    <div class="gh"><span>Участок</span><span>Как у вас сейчас (по данным и переписке)</span><span></span><span>Что даёт контент-завод</span></div>
+    <div class="gr"><span class="fn">Темы и заголовки</span><div class="now">отдел придумывает 120-180 тем, бывают дубли и общая мотивация</div><span class="ar">→</span><div class="zv">радар конкурентов каждые 2 недели + шлюз заголовков до съёмки</div></div>
+    <div class="gr"><span class="fn">Сценарии и тексты</span><div class="now">пишут редакторы и сценаристы вручную под каждый ролик</div><span class="ar">→</span><div class="zv">обученные нейро-скиллы в голосе Оксаны: сценарии для аватаров, карусели, посты</div></div>
+    <div class="gr"><span class="fn">Адаптация и постинг</span><div class="now">команда вручную разносит ролики по соцсетям</div><span class="ar">→</span><div class="zv">автопостинг по расписанию (IG, YouTube, VK, Дзен, TG) без ручной рутины</div></div>
+    <div class="gr"><span class="fn">Вход в воронку</span><div class="now">меню из 40+ ссылок и 3-дневный интенсив по расписанию</div><span class="ar">→</span><div class="zv">кодовое слово → автоответ → интерактивная диагностика 24/7 → мини-продукт</div></div>
+    <div class="gr"><span class="fn">Telegram-канал</span><div class="now">13 400 подписчиков, 395 просмотров, частые анонсы одного интенсива</div><span class="ar">→</span><div class="zv">регулярный прогрев с живыми разборами, рост ERR и дожим тёплой базы</div></div>
+    <div class="gr"><span class="fn">Сквозная аналитика</span><div class="now">контроль объёма («150-180 видео вышло»)</div><span class="ar">→</span><div class="zv">отчёт по всей цепочке: тема → охват → кодовое слово → бот → оплата</div></div>
+  </div>
+  <div class="rhythm">
+    <div class="rh"><div class="hd">Каждый день</div><ul><li>ролики с аватарами и ленивые рилсы</li><li>кросспост в YouTube, VK, Дзен</li><li>автоответы на кодовые слова 24/7</li></ul></div>
+    <div class="rh"><div class="hd">Каждую неделю</div><ul><li>живые посты и прогрев в Telegram</li><li>карусели и SEO-статьи для Яндекса</li><li>сводка: охват, слова, входы в бот, заявки</li></ul></div>
+    <div class="rh"><div class="hd">Каждые 2 недели</div><ul><li>свежий срез конкурентов по йоге и фитнесу</li><li>разбор ваших лидеров и аутсайдеров</li><li>новый банк проверенных тем и хуков</li></ul></div>
+    <div class="rh"><div class="hd">Каждый месяц</div><ul><li>сквозной разбор воронок по обоим аккаунтам</li><li>усиление связок с лучшей окупаемостью</li><li>тест нового лид-магнита или мини-продукта</li></ul></div>
+  </div>
+  <div class="you"><b>Остаётся за Оксаной и вами:</b><span class="chip">экспертное «да» на готовое</span><span class="chip">живые эфиры и новые практики</span><span class="chip">стратегические решения по продуктам</span></div>
+</section>
+
+<section>
+  <span class="kicker">5 · Нейропомощники и поиск</span>
+  <h2>Что ещё можно автоматизировать внутри школы</h2>
+  <div class="levers">
+    <div class="lv"><h3>Персональный подбор</h3><div class="fromto"><div class="a">40 кнопок на странице</div><i>→</i><div class="b">бот подбирает программу сам</div></div><p>Женщина отмечает 5 симптомов и сразу получает подходящий вход: «Тело знает», «Корсет» или клуб</p></div>
+    <div class="lv"><h3>Ответы на типовые вопросы</h3><div class="fromto"><div class="a">менеджеры и кураторы вручную</div><i>→</i><div class="b">помощник отвечает за 10 секунд</div></div><p>Противопоказания, расписание, рассрочка, как зайти в клуб. Сложные случаи уходят живому специалисту</p></div>
+    <div class="lv"><h3>Реанимация старой базы</h3><div class="fromto"><div class="a">молчат после прошлого эфира</div><i>→</i><div class="b">мягкие цепочки по сегментам</div></div><p>Кто не купил на интенсиве, получает короткий тест и недорогой вход без навязчивых дожимов</p></div>
+  </div>
+  <div class="two">
+    <div class="panel"><h3>Себестоимость автоматизации: два способа</h3>
+      <div class="bars" style="gap:12px">
+        <div class="fstep"><span><b>Сценарии и разборы прописаны заранее</b><br><span class="cap">нейросеть готовит базу один раз, дальше система собирает персональный ответ из блоков</span></span><small>0 ₽ за каждый ответ</small></div>
+        <div class="fstep"><span><b>Живой ИИ-помощник в боте</b><br><span class="cap">отвечает на свободные вопросы по базе знаний школы, оплата только за запросы</span></span><small>копейки за диалог</small></div>
+      </div>
+      <span class="cap">Какой способ выгоднее под ваш объём трафика, посчитаем после встречи</span>
+    </div>
+    <div class="panel"><h3>Поиск Яндекса и Дзен: SEO-движок</h3>
+      <div class="bars" style="gap:8px">
+        <div class="fstep">Замер спроса: «выпирающий живот после родов», «отёки лица утром», «диастаз тест»</div>
+        <div class="down">↓</div>
+        <div class="fstep">Статьи на yoga-roggelin.ru и в Дзен (у вас уже 66,8 тыс. подписчиков)</div>
+        <div class="down">↓</div>
+        <div class="fstep">Внутри каждой статьи - вход в интерактивную диагностику</div>
+        <div class="down">↓</div>
+        <div class="fstep end">Бесплатный поисковый трафик → бот → мини-продукт и клуб</div>
+      </div>
+      <span class="cap">Статья работает годами и не требует ежедневного бюджета на рекламу</span>
+    </div>
+  </div>
+</section>
+
+<section>
+  <span class="kicker">6 · Как мы это строим</span>
+  <h2>Контент-завод под вашу инфраструктуру и команду</h2>
+  <div class="next">
+    <div class="nx"><span class="s">Шаг 1</span><b>Аудит и архитектура</b><span class="cap">разбираем реальные цифры обоих Instagram, бота и отдела из 9 человек</span></div>
+    <div class="nx"><span class="s">Шаг 2</span><b>Воронки и диагностики</b><span class="cap">собираем кодовые слова, тесты и короткие ступеньки к флагманам</span></div>
+    <div class="nx"><span class="s">Шаг 3</span><b>Автоматизация рутины</b><span class="cap">радар тем, шлюз заголовков, автопостинг, сквозная аналитика</span></div>
+    <div class="nx on"><span class="s">Шаг 4</span><b>Обучаем систему</b><span>на голосе и методике Оксаны. Получается единый конвейер, а не разрозненные нейросети</span></div>
+  </div>
+  <h3>Формат работы выбираете вы</h3>
+  <div class="ideas">
+    <div class="idea lm"><span class="tp">Вариант 1</span><b>Внедряем и обучаем ваш отдел</b><span class="cap">передаём систему вашей команде, снижаем рутину и себестоимость контента</span></div>
+    <div class="idea lm"><span class="tp">Вариант 2</span><b>Запускаем воронки и завод под ключ</b><span class="cap">настраиваем всю связку от заголовка до оплаты и передаём на поддержку</span></div>
+    <div class="idea"><span class="tp">Вариант 3</span><b>Ведём как маркетинговое агентство</b><span class="cap">берём на себя радар тем, воронки, прогревы и еженедельную аналитику</span></div>
+  </div>
+</section>
+
+<section>
+  <span class="kicker">7 · На встрече</span>
+  <h2>Что уточним за 30 минут, чтобы собрать точный план</h2>
+  <div class="check">
+    <div class="ck"><span class="bx"></span><span>Роли внутри контент-отдела из 9 человек<small>кто за что отвечает и где сейчас главное узкое место</small></span></div>
+    <div class="ck"><span class="bx"></span><span>Статистика обоих Instagram (@yoga.roggelin и @telo_znaet.roggelin)<small>охваты, сохранения, сколько кодовых слов приходит с ролика</small></span></div>
+    <div class="ck"><span class="bx"></span><span>Сравнение живых видео и нейроаватаров<small>как отличается досматриваемость и конверсия в директ</small></span></div>
+    <div class="ck"><span class="bx"></span><span>Что происходит после кодового слова в директе<small>автоответ, бот, ссылка на лендинг или менеджер</small></span></div>
+    <div class="ck"><span class="bx"></span><span>Как работает бот @yoga_roggelin_bot и база<small>сколько контактов в базе, какая платформа (GetCourse / BotHelp / Salebot)</small></span></div>
+    <div class="ck"><span class="bx"></span><span>Какие продукты сейчас главные по выручке<small>клуб Miss Yoga, «Корсет», «Тело знает» или запуски</small></span></div>
+    <div class="ck"><span class="bx"></span><span>Есть ли уже недорогой мини-продукт<small>или продажи идут только через бесплатные интенсивы</small></span></div>
+    <div class="ck"><span class="bx"></span><span>Как устроена дистрибуция в YouTube, VK и Дзен<small>кто адаптирует и откуда сегодня больше всего оплат</small></span></div>
+  </div>
+</section>
+
+<section>
+  <span class="kicker">Дальше</span>
+  <h2>Следующий шаг - короткий созвон</h2>
+  <div class="next">
+    <div class="nx"><span class="s">Сделано</span><b>Разбор по открытым данным</b><span class="cap">сайт, YouTube, Telegram, воронки, конкуренты, прототип диагностики</span></div>
+    <div class="nx on"><span class="s">Сейчас</span><b>Встреча</b><span>сверяем цифры Instagram, задачи отдела из 9 человек и цели школы</span></div>
+    <div class="nx"><span class="s">После встречи</span><b>Точная стратегия</b><span class="cap">распределение ролей, автоворонки, мини-продукты, план внедрения по неделям</span></div>
+    <div class="nx"><span class="s">Затем</span><b>Запуск системы</b><span class="cap">первые замеры охватов, кодовых слов и переходов в бот</span></div>
+  </div>
+</section>
+
+<footer class="src">
+  <p>Данные: открытый сайт yoga-roggelin.ru (включая /dreambody, /mk_klych, /korsetgormon, /telo_znaet, /8nedeltariffull, /telegram), YouTube @yoga.roggelin (15 последних видео за 30.11-15.12.2026), Telegram @yogaroggelin (43 поста за 27.11-15.12.2026), открытые данные VK и Дзен на 16.12.2026. «Типичный просмотр» - медиана выборки. Данные Instagram уточняются на встрече. Фото Оксаны Роггелин с официального сайта школы</p>
+</footer>
+
+</div>
+</body>
+</html>
