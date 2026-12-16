@@ -267,6 +267,46 @@ input[type=range]{width:100%;accent-color:var(--mint);cursor:pointer;height:8px}
 .cp b{font-size:15px}
 .cp span{font-size:13.5px;color:var(--muted)}
 
+/* Живой анимированный конвейер контент-завода */
+.conv-stage{background:radial-gradient(circle at 18% 15%,#2b2024 0%,#1a1417 55%,#120e10 100%);border:1px solid rgba(255,255,255,.1);border-radius:24px;padding:22px 22px 18px;color:#fff;box-shadow:0 18px 44px rgba(31,26,27,.24);overflow:hidden}
+.conv-top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;margin-bottom:12px}
+.conv-live{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:#7ef5c5;background:rgba(42,157,116,.16);padding:5px 12px;border-radius:999px;border:1px solid rgba(126,245,197,.32)}
+.conv-dot{width:8px;height:8px;border-radius:50%;background:#2dd4bf;box-shadow:0 0 10px #2dd4bf;animation:pulseDot 1.4s infinite}
+.conv-controls{display:flex;gap:6px;flex-wrap:wrap}
+.conv-btn{background:rgba(255,255,255,.08);color:#f3e8e8;border:1px solid rgba(255,255,255,.16);border-radius:10px;padding:6px 11px;font:inherit;font-size:12px;font-weight:700;cursor:pointer;transition:all .16s ease}
+.conv-btn:hover{background:rgba(255,255,255,.16)}
+.conv-btn.active{background:var(--rose);border-color:var(--sand);color:#fff}
+.conv-svg-wrap{width:100%;overflow-x:auto}
+.conv-svg{width:100%;min-width:680px;height:auto;display:block}
+.belt-dash{stroke-dasharray:12 10;animation:beltMove 1.1s linear infinite}
+.return-dash{stroke-dasharray:8 10;animation:returnMove 2.2s linear infinite}
+.conv-stage.paused .belt-dash,.conv-stage.paused .return-dash,.conv-stage.paused .gear-spin{animation-play-state:paused}
+.gear-spin{transform-box:fill-box;transform-origin:center;animation:spinGear 4s linear infinite}
+.station-g{cursor:pointer;transition:opacity .25s ease}
+.station-g .st-box{transition:stroke-width .25s ease,filter .25s ease}
+.station-g.active .st-box{stroke-width:3;filter:drop-shadow(0 0 14px rgba(126,245,197,.45))}
+.conv-ticker{margin-top:12px;padding:13px 16px;border-radius:14px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px}
+.conv-ticker-step{font-size:14px;color:#f8fafc;line-height:1.45;flex:1;min-width:240px}
+.conv-ticker-step b{color:var(--sand)}
+.conv-ticker-out{font-size:12px;font-weight:700;padding:5px 11px;border-radius:8px;background:rgba(42,157,116,.2);color:#7ef5c5;white-space:nowrap}
+@keyframes beltMove{to{stroke-dashoffset:-44}}
+@keyframes returnMove{to{stroke-dashoffset:36}}
+@keyframes spinGear{to{transform:rotate(360deg)}}
+
+/* Визуальная лента примеров каруселей и болей */
+.vstrip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+@media (max-width:720px){.vstrip{grid-template-columns:1fr}}
+.vs-card{background:var(--white);border-radius:20px;overflow:hidden;border:1px solid var(--line);display:flex;flex-direction:column;transition:transform .25s ease}
+.vs-card:hover{transform:translateY(-3px)}
+.vs-card img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:center top;display:block}
+.vs-card .vb{padding:12px 14px;display:flex;flex-direction:column;gap:4px}
+.vs-card .vb b{font-size:14.5px;color:var(--ink)}
+.vs-card .vb span{font-size:13px;color:var(--muted)}
+.vs-badge{display:inline-block;align-self:flex-start;font-size:11px;font-weight:800;padding:3px 9px;border-radius:999px;background:var(--mint-soft);color:#176b4c;margin-bottom:2px}
+
+.proto-pics{display:flex;align-items:center;gap:10px}
+.proto-pics img{width:64px;height:82px;object-fit:cover;object-position:center top;border-radius:12px;border:2px solid var(--sand)}
+
 .src{font-size:12.5px;color:var(--muted);border-top:1px solid var(--line);padding-top:18px}
 
 @media (prefers-reduced-motion:reduce){
@@ -488,6 +528,20 @@ input[type=range]{width:100%;accent-color:var(--mint);cursor:pointer;height:8px}
     <div class="lv"><h3>Оживление Telegram</h3><div class="fromto"><div class="a">17 ссылок на один интенсив</div><i>→</i><div class="b">живой прогрев + микро-польза</div></div><p>Поднимаем ERR с 2,9% за счёт коротких телесных разборов, историй учениц и разных точек входа</p></div>
     <div class="lv"><h3>Умная дистрибуция</h3><div class="fromto"><div class="a">ручная адаптация командой</div><i>→</i><div class="b">автопостинг + карусели + SEO</div></div><p>Масштабируем карусели (они уже дают ×2 лайков), ленивые рилсы и статьи в Яндекс/Дзен без перегрузки команды</p></div>
   </div>
+  <div class="vstrip">
+    <div class="vs-card">
+      <img src="assets/yoga_taz.jpg" alt="Точечная боль ТАЗ">
+      <div class="vb"><span class="vs-badge">CR 1,23% · в 40× выше виралки</span><b>Точечная боль: слово «ТАЗ»</b><span>4 315 просмотров → 53 комментария. Узкая женская проблема даёт живые заявки сразу</span></div>
+    </div>
+    <div class="vs-card">
+      <img src="assets/yoga_car1.jpg" alt="Карусель @yoga.roggelin">
+      <div class="vb"><span class="vs-badge">×1,8 лайков к Reels</span><b>Карусели в @yoga.roggelin</b><span>Медиана лайков 109 против 60 у Reels. Дешёвый формат, который отлично сохраняют и дочитывают</span></div>
+    </div>
+    <div class="vs-card">
+      <img src="assets/telo_car1.jpg" alt="Карусель @telo_znaet.roggelin">
+      <div class="vb"><span class="vs-badge">×1,9 лайков к Reels</span><b>Карусели в @telo_znaet</b><span>Медиана лайков 128 против 68 у Reels - готовая точка масштабирования без съёмок Оксаны</span></div>
+    </div>
+  </div>
   <div class="panel">
     <h3>Ориентиры ниши: с кем вы конкурируете за внимание женщины 25-45+</h3>
     <div class="comp">
@@ -534,9 +588,15 @@ input[type=range]{width:100%;accent-color:var(--mint);cursor:pointer;height:8px}
   </div>
 
   <div class="proto-box">
-    <div>
-      <h3>Мы уже собрали живой прототип диагностики под оба ваших аккаунта</h3>
-      <p>Две вкладки в фирменных цветах школы: экспресс-диагностика «Почему живот выпирает, а тело отекает?» для @yoga.roggelin и чек-ап подготовки и восстановления для @telo_znaet.roggelin</p>
+    <div style="display:flex;align-items:center;gap:16px;flex-wrap:wrap">
+      <div class="proto-pics">
+        <img src="assets/oksana-main.jpg" alt="@yoga.roggelin">
+        <img src="assets/telo_top2_88cm.jpg" alt="@telo_znaet">
+      </div>
+      <div>
+        <h3>Мы уже собрали живой пошаговый квиз-диагностику под оба аккаунта</h3>
+        <p>Две вкладки с фото Оксаны: экспресс-диагностика «Почему живот выпирает, а тело отекает?» для @yoga.roggelin и чек-ап для @telo_znaet.roggelin</p>
+      </div>
     </div>
     <a class="proto-btn" href="kalkulyatory/">Пройти прототип →</a>
   </div>
@@ -552,6 +612,132 @@ input[type=range]{width:100%;accent-color:var(--mint);cursor:pointer;height:8px}
   <span class="kicker">5 · Точка перелома</span>
   <h2>9 человек в ручном конвейере → 1 контент-завод</h2>
   <p class="sub">Ваши нейроаватары уже закрыли съёмку спикера. Следующий шаг - собрать вокруг них единый контент-завод, который заменяет рутину 9 сотрудников и управляется одним оператором</p>
+
+  <!-- ЖИВОЙ АНИМИРОВАННЫЙ КОНВЕЙЕР-МУЛЬТИК КОНТЕНТ-ЗАВОДА -->
+  <div class="conv-stage" id="conv-stage">
+    <div class="conv-top">
+      <div class="conv-live"><span class="conv-dot"></span>Контент-завод в работе · 24/7</div>
+      <div class="conv-controls">
+        <button class="conv-btn active" id="cb-0" onclick="setConvStep(0, true)">1. Мозг</button>
+        <button class="conv-btn" id="cb-1" onclick="setConvStep(1, true)">2. Постинг</button>
+        <button class="conv-btn" id="cb-2" onclick="setConvStep(2, true)">3. Бот и Квиз</button>
+        <button class="conv-btn" id="cb-3" onclick="setConvStep(3, true)">4. Касса</button>
+        <button class="conv-btn" id="cb-4" onclick="setConvStep(4, true)" style="border-color:rgba(232,203,176,.55);color:#f3d7bd">✦ Аватар + Монтаж</button>
+        <button class="conv-btn" id="cb-play" onclick="toggleConvPlay()">⏸ Пауза</button>
+      </div>
+    </div>
+
+    <div class="conv-svg-wrap">
+      <svg class="conv-svg" viewBox="0 0 1000 375" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="beltGrad" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0%" stop-color="#cd7f7f"/>
+            <stop offset="35%" stop-color="#e8cbb0"/>
+            <stop offset="70%" stop-color="#2a9d74"/>
+            <stop offset="100%" stop-color="#10b981"/>
+          </linearGradient>
+          <filter id="glow"><feGaussianBlur stdDeviation="3.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+        </defs>
+
+        <!-- Основная конвейерная лента -->
+        <rect x="45" y="184" width="910" height="24" rx="12" fill="#291f22" stroke="#47373c" stroke-width="2"/>
+        <line x1="65" y1="196" x2="935" y2="196" stroke="url(#beltGrad)" stroke-width="5" stroke-linecap="round" class="belt-dash"/>
+
+        <!-- Вращающиеся ролики конвейера -->
+        <g class="gear-spin"><circle cx="70" cy="196" r="7" fill="#181214" stroke="#d8b293" stroke-width="2"/><line x1="65" y1="196" x2="75" y2="196" stroke="#d8b293" stroke-width="2"/></g>
+        <g class="gear-spin"><circle cx="295" cy="196" r="7" fill="#181214" stroke="#d8b293" stroke-width="2"/><line x1="290" y1="196" x2="300" y2="196" stroke="#d8b293" stroke-width="2"/></g>
+        <g class="gear-spin"><circle cx="525" cy="196" r="7" fill="#181214" stroke="#d8b293" stroke-width="2"/><line x1="520" y1="196" x2="530" y2="196" stroke="#d8b293" stroke-width="2"/></g>
+        <g class="gear-spin"><circle cx="755" cy="196" r="7" fill="#181214" stroke="#d8b293" stroke-width="2"/><line x1="750" y1="196" x2="760" y2="196" stroke="#d8b293" stroke-width="2"/></g>
+        <g class="gear-spin"><circle cx="930" cy="196" r="7" fill="#181214" stroke="#d8b293" stroke-width="2"/><line x1="925" y1="196" x2="935" y2="196" stroke="#d8b293" stroke-width="2"/></g>
+
+        <!-- Обратная ветка аналитики -->
+        <path d="M 865 212 L 865 268 Q 865 280 853 280 L 147 280 Q 135 280 135 268 L 135 212" fill="none" stroke="#47373c" stroke-width="3"/>
+        <path d="M 865 212 L 865 268 Q 865 280 853 280 L 147 280 Q 135 280 135 268 L 135 212" fill="none" stroke="#2dd4bf" stroke-width="2.5" class="return-dash"/>
+        <rect x="352" y="266" width="296" height="26" rx="13" fill="#1a1417" stroke="#2dd4bf" stroke-width="1.2"/>
+        <text x="500" y="283" text-anchor="middle" fill="#7ef5c5" font-size="11.5" font-weight="700" font-family="Montserrat, sans-serif">↺ Аналитика возвращается в Цех 1 (что дало заявки)</text>
+
+        <!-- Едущие капсулы-пакеты -->
+        <g filter="url(#glow)">
+          <rect x="-38" y="-12" width="76" height="24" rx="12" fill="#b8696a" stroke="#f3d7bd" stroke-width="1.5"/>
+          <text x="0" y="4" text-anchor="middle" fill="#fff" font-size="11" font-weight="800" font-family="Montserrat, sans-serif">150 видео</text>
+          <animateMotion dur="5.2s" repeatCount="indefinite" path="M 140 196 L 380 196"/>
+        </g>
+        <g filter="url(#glow)">
+          <rect x="-36" y="-12" width="72" height="24" rx="12" fill="#c98a4b" stroke="#fde68a" stroke-width="1.5"/>
+          <text x="0" y="4" text-anchor="middle" fill="#fff" font-size="11" font-weight="800" font-family="Montserrat, sans-serif">Охваты</text>
+          <animateMotion dur="5.2s" begin="1.3s" repeatCount="indefinite" path="M 380 196 L 620 196"/>
+        </g>
+        <g filter="url(#glow)">
+          <rect x="-36" y="-12" width="72" height="24" rx="12" fill="#2a9d74" stroke="#99f6e4" stroke-width="1.5"/>
+          <text x="0" y="4" text-anchor="middle" fill="#fff" font-size="11" font-weight="800" font-family="Montserrat, sans-serif">Лид в бот</text>
+          <animateMotion dur="5.2s" begin="2.6s" repeatCount="indefinite" path="M 620 196 L 860 196"/>
+        </g>
+
+        <!-- ЦЕХ 1 -->
+        <g class="station-g active" id="st-0" onclick="setConvStep(0, true)">
+          <rect class="st-box" x="28" y="24" width="214" height="142" rx="16" fill="#24191c" stroke="#cd7f7f" stroke-width="2"/>
+          <rect x="44" y="38" width="84" height="20" rx="10" fill="rgba(205,127,127,0.22)"/>
+          <text x="86" y="52" text-anchor="middle" fill="#f3c5c5" font-size="10.5" font-weight="800" font-family="Montserrat, sans-serif">ЦЕХ 1 · МОЗГ</text>
+          <text x="44" y="82" fill="#fff" font-size="15" font-weight="800" font-family="Montserrat, sans-serif">Радар тем +</text>
+          <text x="44" y="101" fill="#fff" font-size="15" font-weight="800" font-family="Montserrat, sans-serif">Шлюз заголовков</text>
+          <text x="44" y="126" fill="#c7b6b8" font-size="11.5" font-family="Montserrat, sans-serif">• Сценарии в голосе Оксаны</text>
+          <text x="44" y="144" fill="#c7b6b8" font-size="11.5" font-family="Montserrat, sans-serif">• Единое кодовое слово</text>
+          <line x1="135" y1="166" x2="135" y2="184" stroke="#cd7f7f" stroke-width="3"/>
+        </g>
+
+        <!-- ЦЕХ 2 -->
+        <g class="station-g" id="st-1" onclick="setConvStep(1, true)">
+          <rect class="st-box" x="270" y="24" width="214" height="142" rx="16" fill="#251e18" stroke="#e8cbb0" stroke-width="2"/>
+          <rect x="286" y="38" width="96" height="20" rx="10" fill="rgba(232,203,176,0.2)"/>
+          <text x="334" y="52" text-anchor="middle" fill="#f3d7bd" font-size="10.5" font-weight="800" font-family="Montserrat, sans-serif">ЦЕХ 2 · ВЫКЛАДКА</text>
+          <text x="286" y="82" fill="#fff" font-size="15" font-weight="800" font-family="Montserrat, sans-serif">Автопостинг →</text>
+          <text x="286" y="101" fill="#fff" font-size="15" font-weight="800" font-family="Montserrat, sans-serif">6 площадок</text>
+          <text x="286" y="126" fill="#c7b6b8" font-size="11.5" font-family="Montserrat, sans-serif">• 2 IG + Trial Reels + карусели</text>
+          <text x="286" y="144" fill="#c7b6b8" font-size="11.5" font-family="Montserrat, sans-serif">• YouTube, VK, Дзен, Telegram</text>
+          <line x1="377" y1="166" x2="377" y2="184" stroke="#e8cbb0" stroke-width="3"/>
+        </g>
+
+        <!-- ЦЕХ 3 -->
+        <g class="station-g" id="st-2" onclick="setConvStep(2, true)">
+          <rect class="st-box" x="512" y="24" width="214" height="142" rx="16" fill="#142420" stroke="#2a9d74" stroke-width="2"/>
+          <rect x="528" y="38" width="94" height="20" rx="10" fill="rgba(42,157,116,0.24)"/>
+          <text x="575" y="52" text-anchor="middle" fill="#7ef5c5" font-size="10.5" font-weight="800" font-family="Montserrat, sans-serif">ЦЕХ 3 · ПЕРЕХВАТ</text>
+          <text x="528" y="82" fill="#fff" font-size="15" font-weight="800" font-family="Montserrat, sans-serif">Автоответ +</text>
+          <text x="528" y="101" fill="#fff" font-size="15" font-weight="800" font-family="Montserrat, sans-serif">Квиз 60 секунд</text>
+          <text x="528" y="126" fill="#c7b6b8" font-size="11.5" font-family="Montserrat, sans-serif">• Кодовое слово → Директ</text>
+          <text x="528" y="144" fill="#c7b6b8" font-size="11.5" font-family="Montserrat, sans-serif">• Персональный разбор 24/7</text>
+          <line x1="619" y1="166" x2="619" y2="184" stroke="#2a9d74" stroke-width="3"/>
+        </g>
+
+        <!-- ЦЕХ 4 -->
+        <g class="station-g" id="st-3" onclick="setConvStep(3, true)">
+          <rect class="st-box" x="754" y="24" width="218" height="142" rx="16" fill="#11241d" stroke="#10b981" stroke-width="2"/>
+          <rect x="770" y="38" width="84" height="20" rx="10" fill="rgba(16,185,129,0.22)"/>
+          <text x="812" y="52" text-anchor="middle" fill="#6ee7b7" font-size="10.5" font-weight="800" font-family="Montserrat, sans-serif">ЦЕХ 4 · КАССА</text>
+          <text x="770" y="82" fill="#fff" font-size="15" font-weight="800" font-family="Montserrat, sans-serif">Мини-продукт →</text>
+          <text x="770" y="101" fill="#fff" font-size="15" font-weight="800" font-family="Montserrat, sans-serif">Флагманы школы</text>
+          <text x="770" y="126" fill="#c7b6b8" font-size="11.5" font-family="Montserrat, sans-serif">• Практикум → Клуб Miss Yoga</text>
+          <text x="770" y="144" fill="#c7b6b8" font-size="11.5" font-family="Montserrat, sans-serif">• «Корсет» и «Тело знает»</text>
+          <line x1="863" y1="166" x2="863" y2="184" stroke="#10b981" stroke-width="3"/>
+        </g>
+
+        <!-- ЦЕХ АВАТАР + МОНТАЖ -->
+        <path d="M 377 208 L 377 308" fill="none" stroke="#e8cbb0" stroke-width="2.5" stroke-dasharray="6 5"/>
+        <g class="station-g" id="st-4" onclick="setConvStep(4, true)">
+          <rect class="st-box" x="130" y="308" width="740" height="56" rx="14" fill="#2a1b20" stroke="#e8cbb0" stroke-width="2" stroke-dasharray="7 4"/>
+          <rect x="148" y="324" width="176" height="24" rx="12" fill="rgba(232,203,176,0.2)"/>
+          <text x="236" y="340" text-anchor="middle" fill="#f3d7bd" font-size="10.5" font-weight="800" font-family="Montserrat, sans-serif">✦ АВАТАР + АВТО-МОНТАЖ</text>
+          <text x="340" y="333" fill="#fff" font-size="14" font-weight="800" font-family="Montserrat, sans-serif">Цифровой двойник Оксаны + B-roll + архив на коврике + субтитры</text>
+          <text x="340" y="351" fill="#d8c7c9" font-size="11.5" font-family="Montserrat, sans-serif">Собирается автоматически вместо ручной связки из 9 человек · управляет 1 оператор</text>
+        </g>
+      </svg>
+    </div>
+
+    <div class="conv-ticker">
+      <div class="conv-ticker-step" id="conv-msg"><b>Цех 1 · Мозг:</b> Каждые 2 недели снимаем срез конкурентов, отсекаем слабые заголовки и пишем сценарии в голосе Оксаны с единым кодовым словом</div>
+      <div class="conv-ticker-out" id="conv-out">Передаёт в Цех 2 → Пакет 150 видео</div>
+    </div>
+  </div>
 
   <!-- Интерактивный калькулятор ФОТ -->
   <div class="calc-fot">
@@ -715,6 +901,41 @@ function updateFot() {
 }
 salRange.addEventListener('input', updateFot);
 updateFot();
+// 5. Анимация живого конвейера (мультик по 4 цехам + цех Аватар/Монтаж)
+const convSteps = [
+  { msg: '<b>Цех 1 · Мозг:</b> Каждые 2 недели снимаем срез конкурентов, отсекаем слабые заголовки и пишем сценарии в голосе Оксаны с единым кодовым словом', out: 'Передаёт в Цех 2 → Пакет 150 видео' },
+  { msg: '<b>Цех 2 · Выкладка:</b> Автопостинг разносит ролики и карусели в 2 Instagram, Trial Reels, YouTube, VK, Дзен и Telegram без ручной адаптации и рассинхрона', out: 'Передаёт в Цех 3 → Холодные охваты' },
+  { msg: '<b>Цех 3 · Перехват:</b> Автоответ за 10 сек ловит кодовое слово, ведёт в Telegram-бот и запускает пошаговую диагностику 60 сек 24/7 (занятые не выпадают)', out: 'Передаёт в Цех 4 → Тёплого лида' },
+  { msg: '<b>Цех 4 · Касса:</b> Женщина пробует короткий мини-продукт и мягко переходит в клуб Miss Yoga, «Корсет» или «Тело знает», а сквозная аналитика уходит в Цех 1', out: '↺ Возврат аналитики → Цех 1' },
+  { msg: '<b>✦ Аватар + Авто-монтаж:</b> Нейродвойник Оксаны автоматически соединяется с нижним B-roll, живым архивом на коврике и субтитрами - 1 оператор вместо 9 сотрудников', out: '⚡ Встраивается в Цех 2' }
+];
+let convIdx = 0, convPlaying = true, convTimer = null;
+function setConvStep(idx, manual) {
+  convIdx = idx;
+  for (let i = 0; i < 5; i++) {
+    const st = document.getElementById('st-' + i);
+    const cb = document.getElementById('cb-' + i);
+    if (st) st.classList.toggle('active', i === idx);
+    if (cb) cb.classList.toggle('active', i === idx);
+  }
+  const m = document.getElementById('conv-msg');
+  const o = document.getElementById('conv-out');
+  if (m) m.innerHTML = convSteps[idx].msg;
+  if (o) o.textContent = convSteps[idx].out;
+  if (manual && convPlaying) { clearInterval(convTimer); startConvLoop(); }
+}
+function startConvLoop() {
+  convTimer = setInterval(() => setConvStep((convIdx + 1) % 5, false), 3400);
+}
+function toggleConvPlay() {
+  convPlaying = !convPlaying;
+  const stg = document.getElementById('conv-stage');
+  const btn = document.getElementById('cb-play');
+  if (stg) stg.classList.toggle('paused', !convPlaying);
+  if (btn) btn.textContent = convPlaying ? '⏸ Пауза' : '▶ Старт';
+  if (convPlaying) startConvLoop(); else clearInterval(convTimer);
+}
+if (!reduced) startConvLoop();
 </script>
 </body>
 </html>
