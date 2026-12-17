@@ -207,6 +207,17 @@ details[open] > .cekh-sum .cekh-plus{transform:rotate(45deg);background:#7ef5c5;
 .quiz-ex-res{margin-top:auto;background:var(--mint-soft);border:1px solid #a9e0cb;border-radius:10px;padding:9px 11px;font-size:12.5px;line-height:1.4;color:#124432}
 .quiz-ex-res b{display:block;font-size:11.5px;text-transform:uppercase;letter-spacing:.04em;margin-bottom:2px}
 @media(max-width:600px){.sk-dl{grid-template-columns:1fr;gap:2px}.sk-dl dt{padding-top:6px}.cekh-sum{flex-direction:column;align-items:flex-start}.cekh-sum-right{width:100%;justify-content:space-between}}
+/* Price justification / ROI box in each module */
+.roi-box{background:linear-gradient(135deg,#171a20 0%,#232833 100%);color:#fff;border-radius:18px;padding:18px 20px;display:flex;flex-direction:column;gap:12px;border:1px solid #343b4a}
+.roi-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px}
+.roi-head span{font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.07em;color:#7ef5c5}
+.roi-head b{font-size:15.5px;color:#fff}
+.roi-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+@media(max-width:820px){.roi-grid{grid-template-columns:1fr}}
+.roi-col{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:13px;padding:12px 14px;display:flex;flex-direction:column;gap:5px;font-size:13px;line-height:1.45;color:rgba(255,255,255,.9)}
+.roi-col.accent{background:rgba(31,138,101,.22);border-color:rgba(126,245,197,.35)}
+.roi-col small{font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.05em;color:#9debd0}
+.roi-col strong{color:#fff;font-size:13.5px}
 </style>
 </head>
 <body>
@@ -2159,6 +2170,27 @@ details[open] > .cekh-sum .cekh-plus{transform:rotate(45deg);background:#7ef5c5;
     <div class="vis-card"><img src="../assets/avatar_frame_15s.jpg" alt="Разбор смысла 15 сек"><div class="vis-cap">15 сек: смена ракурса и субтитры в «Монтажной»</div></div>
     <div class="vis-card"><img src="../assets/avatar_frame_45s.jpg" alt="Финал и CTA 45 сек"><div class="vis-cap">Финал: подводка к кодовому слову и воронке</div></div>
   </div>
+
+  <div class="roi-box">
+    <div class="roi-head"><b>Обоснование стоимости, окупаемость и формат согласования</b><span>Модуль 1 · Операционная система</span></div>
+    <div class="roi-grid">
+      <div class="roi-col">
+        <small>Из чего складывается цена</small>
+        <strong>Сервер + 5 цехов + 93 инструмента + обучение команды</strong>
+        <span>Вы покупаете не «часы работы», а готовую стационарную инфраструктуру, которая остаётся у школы навсегда: развёрнутый сервер, Telegram-пульт, «Монтажную», все базы и регламенты.</span>
+      </div>
+      <div class="roi-col accent">
+        <small>Как окупается и какой результат</small>
+        <strong>Ускорение выпуска в 2-3 раза без расширения штата</strong>
+        <span>Система снимает с команды ручную докрутку 60+ сценариев и монтаж каждый месяц, а также переносится на второй проект (детский или новый курс) без повторной оплаты разработки.</span>
+      </div>
+      <div class="roi-col">
+        <small>О чём договариваемся в цене</small>
+        <strong>Гибкая комплектация под ваш текущий штат</strong>
+        <span>Можно обсуждать: базовый старт на 2-3 приоритетных цехах вместо всех 5 сразу, объём кастомной настройки «Монтажной» и число обучающих сессий с командой.</span>
+      </div>
+    </div>
+  </div>
 </section>
 
 <!-- МОДУЛЬ 2 -->
@@ -2244,6 +2276,27 @@ details[open] > .cekh-sum .cekh-plus{transform:rotate(45deg);background:#7ef5c5;
     <div class="vis-card"><img src="../assets/yoga_taz.jpg" alt="Флагманская воронка Таз"><div class="vis-cap">Сценарий квиза: быстрый тест проблемы вместо длинного меню ссылок</div></div>
     <div class="vis-card"><img src="../assets/telo_top2_88cm.jpg" alt="Флагманская воронка Тело"><div class="vis-cap">Персональный результат квиза сразу ведёт на интенсив или флагман</div></div>
   </div>
+
+  <div class="roi-box">
+    <div class="roi-head"><b>Обоснование стоимости, окупаемость и формат согласования</b><span>Модуль 2 · Квиз-воронки</span></div>
+    <div class="roi-grid">
+      <div class="roi-col">
+        <small>Из чего складывается цена</small>
+        <strong>Аудит сбоев + 3-4 квиза + связка с вашим ботом</strong>
+        <span>Оплачивается проектирование логики, мобильная вёрстка, интеграция тегов и передача ответов в вашего бота вместе с автоворонщицей, чтобы не терялись заявки из директа.</span>
+      </div>
+      <div class="roi-col accent">
+        <small>Как окупается и какой результат</small>
+        <strong>Рост конверсии из просмотра в оплату флагмана</strong>
+        <span>Вместо слива трафика в дешёвые миники по 900 ₽ квиз сразу переводит на интенсив или флагман. Окупается первыми 3-5 дополнительными продажами флагмана с текущего трафика.</span>
+      </div>
+      <div class="roi-col">
+        <small>О чём договариваемся в цене</small>
+        <strong>От 1 пилотного квиза до полного пакета</strong>
+        <span>Можно начать с 1 квиза под главный флагман (чтобы замерить рост конверсии за неделю) или сразу взять серию из 3-4 воронок под все направления со скидкой за объём.</span>
+      </div>
+    </div>
+  </div>
 </section>
 
 <!-- МОДУЛЬ 3 -->
@@ -2292,6 +2345,27 @@ details[open] > .cekh-sum .cekh-plus{transform:rotate(45deg);background:#7ef5c5;
     <div class="tv solid"><span class="tv-badge">Твёрдо на 100%</span><ul><li>Переупаковка до НГ, квиз, миник, бот, ведение всех соцсетей 3 месяца под ключ и отчётность.</li></ul></div>
     <div class="tv var"><span class="tv-badge">Замеряем по факту</span><ul><li>Скорость выхода из 177 просмотров и точная конверсия холодных мам в миник и флагман.</li></ul></div>
   </div>
+
+  <div class="roi-box">
+    <div class="roi-head"><b>Обоснование стоимости, окупаемость и формат согласования</b><span>Модуль 3 · Детский проект под ключ</span></div>
+    <div class="roi-grid">
+      <div class="roi-col">
+        <small>Из чего складывается цена</small>
+        <strong>Полный перезапуск с нуля на 3 месяца без съёмок Оксаны</strong>
+        <span>Мы забираем на себя аналитику, переупаковку, продукт/квиз, автовебинарную воронку ко 2-му месяцу, ежедневный контент и нейрокуратора вместо найма отдельной команды под детский бренд.</span>
+      </div>
+      <div class="roi-col accent">
+        <small>Как окупается и какой результат</small>
+        <strong>Выход в плюс на органике + система остаётся у вас</strong>
+        <span>Даже в консервативном сценарии за 3 месяца модель закладывает ~443 500 ₽ грязной выручки, а развёрнутая система потом бесплатно переносится на основной проект («эффект два зайца»).</span>
+      </div>
+      <div class="roi-col">
+        <small>О чём договариваемся в цене</small>
+        <strong>Поэтапная оплата или формат со старта до НГ</strong>
+        <span>Все цифры и 4 Excel-модели открываются по красной кнопке выше. В чате согласуем удобный график: поэтапный старт (декабрь + 2 месяца) или единый пакет на 3 месяца с фиксацией условий.</span>
+      </div>
+    </div>
+  </div>
 </section>
 
 <!-- МОДУЛЬ 4 -->
@@ -2329,6 +2403,27 @@ details[open] > .cekh-sum .cekh-plus{transform:rotate(45deg);background:#7ef5c5;
   <div class="vis-strip two-col">
     <div class="vis-card"><img src="../assets/yoga_car1.jpg" alt="Сюжетные форматы и карусели"><div class="vis-cap">Визуальный язык и единый стиль героев под бренд школы</div></div>
     <div class="vis-card"><img src="../assets/telo_car1.jpg" alt="Серийная подача смыслов"><div class="vis-cap">Серийный сторителлинг, который досматривают и пересылают</div></div>
+  </div>
+
+  <div class="roi-box">
+    <div class="roi-head"><b>Обоснование стоимости, окупаемость и формат согласования</b><span>Модуль 4 · Тематические сериалы</span></div>
+    <div class="roi-grid">
+      <div class="roi-col">
+        <small>Из чего складывается цена</small>
+        <strong>Библия персонажей + сценарий арки + сборка 5 серий</strong>
+        <span>Основная работа в первом пилоте - фиксация постоянных героев, голосов и стиля под бренд школы. После утверждения Библии следующие серии выходят по конвейеру значительно дешевле.</span>
+      </div>
+      <div class="roi-col accent">
+        <small>Как окупается и какой результат</small>
+        <strong>Виральные охваты и репосты без съёмочных дней</strong>
+        <span>Серийный контент даёт органический прирост новой аудитории за счёт досматриваемости и пересылок («жизненные серии»), прогревая её в ваши воронки без участия спикера.</span>
+      </div>
+      <div class="roi-col">
+        <small>О чём договариваемся в цене</small>
+        <strong>Оценка сразу после разбора вашего черновика</strong>
+        <span>Сначала смотрим тестовую серию мужа: от выбранной технологии (AI-скетчи или 2D-мультфильм) и длины серии (25 или 40 сек) зависит итоговый бюджет пилота и цена за 1 серию на потоке.</span>
+      </div>
+    </div>
   </div>
 </section>
 
