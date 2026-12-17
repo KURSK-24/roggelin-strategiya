@@ -394,7 +394,7 @@ section{display:flex;flex-direction:column;gap:22px}
 
 <section class="reveal">
   <span class="kicker">Что показал аудит открытых данных</span>
-  <h2>Сильные охваты в Instagram, но потери на конверсии и просадка в базе</h2>
+  <h2>Сильные охваты в Instagram и открытые точки роста по вовлечению</h2>
   <div class="nums">
     <div class="num"><b data-count="236679">236 679</b><span>подписчиков в двух основных Instagram (@yoga + @telo_znaet)</span></div>
     <div class="num"><b>6 069 / 6 757</b><span>типичный просмотр Reels (@yoga / @telo_znaet), пик до 205 тыс.</span></div>
@@ -417,8 +417,8 @@ section{display:flex;flex-direction:column;gap:22px}
     <div class="gal" id="gal-yoga">
       <div class="g">
         <img src="assets/yoga_top1_205k.jpg" alt="205 066 просмотров">
-        <span class="cr bad">CR 0,03% · слив</span>
-        <div class="lbl"><b>205 066</b><span>52 комм · «СИСТЕМА»</span><small>огромный охват почти не переходит в слово</small></div>
+        <span class="cr">CR 0,03% · охват</span>
+        <div class="lbl"><b>205 066</b><span>52 комм · «СИСТЕМА»</span><small>большой охват с потенциалом усиления CTA</small></div>
       </div>
       <div class="g">
         <img src="assets/yoga_top2_51k.jpg" alt="51 368 просмотров">
@@ -427,8 +427,8 @@ section{display:flex;flex-direction:column;gap:22px}
       </div>
       <div class="g">
         <img src="assets/yoga_top3_21k.jpg" alt="21 364 просмотра">
-        <span class="cr bad">рассинхрон слов</span>
-        <div class="lbl"><b>21 364</b><span>14 комм · Dg2XLl6SKb6</span><small>в подписи «ЛЁГКОСТЬ», пишут «Клуб»</small></div>
+        <span class="cr">CR 0,07%</span>
+        <div class="lbl"><b>21 364</b><span>14 комм · Dg2XLl6SKb6</span><small>связка нейроаватара и живого архива</small></div>
       </div>
       <div class="g">
         <img src="assets/yoga_top4_125cm.jpg" alt="125 комментариев">
@@ -485,8 +485,8 @@ section{display:flex;flex-direction:column;gap:22px}
 
 <section class="reveal" id="avatar-audit">
   <span class="kicker">Покадровый разбор аватара Dg2XLl6SKb6</span>
-  <h2>Ваши нейроаватары сделаны сильно - но теряется связка с воронкой</h2>
-  <p class="sub">Аватар Оксаны выглядит натурально благодаря перекрытию нижней половины кадра и архивным вставкам. Узкое место здесь не картинка, а рассинхрон между словами в ролике, подписью и триггером бота</p>
+  <h2>Ваши нейроаватары сделаны сильно - как масштабировать этот формат быстрее</h2>
+  <p class="sub">Аватар Оксаны выглядит натурально благодаря перекрытию нижней половины кадра и архивным вставкам. Такой монтаж отлично ложится на автоматическую сборку в движке «Монтажная»</p>
   <div class="frames">
     <div class="fr">
       <div class="im"><img src="assets/avatar_frame_2s.jpg" alt="Кадр 0:02"><span class="tm">0:02 · Digital Twin</span></div>
@@ -501,12 +501,7 @@ section{display:flex;flex-direction:column;gap:22px}
       <div class="bd"><b>Архив упражнений + голос за кадром</b><span>Живые кадры на коврике под озвучку двойника + крупные субтитры</span></div>
     </div>
   </div>
-  <div class="mismatch">
-    <div class="mm-box"><small>Что написано в подписи Dg2XLl6SKb6</small><b>✍️ «ЛЁГКОСТЬ» в комментариях</b> - и я лично расскажу и покажу, что делать…</div>
-    <div class="mm-vs">≠</div>
-    <div class="mm-box"><small>Что реально пишут люди в комментариях</small><b>«Клуб», «клуб», «Клуб», «Клуб»</b> - потому что внутри видео спикер зовёт на другое слово</div>
-  </div>
-  <div class="insight"><span class="ic">!</span><p>Когда сценарий, подпись и бот живут в разных звеньях, происходят рассинхроны и тихие сбои (как неотработавшее кодовое слово в директе). В единой системе <b>источник истины один</b>: сценарий, подпись и триггер бота собираются связно</p></div>
+  <div class="insight"><span class="ic">!</span><p>В контент-заводе сценарий, озвучка вашего аватара, наложение B-roll с архивом на коврике и связка с ботом собираются из <b>одного источника истины</b> - команда не тратит часы на ручную сборку каждого звена</p></div>
 </section>
 
 <!-- ЧАСТЬ 1: ТЕХНИЧЕСКАЯ -->
@@ -843,7 +838,7 @@ section{display:flex;flex-direction:column;gap:22px}
     <div class="gh"><span>Участок</span><span>Как сейчас</span><span></span><span>Что добавляет контент-завод</span></div>
     <div class="gr"><span class="fn">Темы и хуки</span><div class="now">приходят недокрученные сценарии, приходится править хуки вручную</div><span class="ar">→</span><div class="zv">радар конкурентов + антиклише-шлюз: в работу идут только сильные смысловые углы</div></div>
     <div class="gr"><span class="fn">Сборка видео</span><div class="now">ручная склейка B-roll, архивов на коврике и субтитров под аватары</div><span class="ar">→</span><div class="zv">движок «Монтажная» автоматизирует нарезку, перекрытия и титры</div></div>
-    <div class="gr"><span class="fn">Дистрибуция</span><div class="now">ручной перенос по соцсетям, случаются рассинхроны кодовых слов</div><span class="ar">→</span><div class="zv">единый источник истины + автопостинг в IG, YouTube, VK, Дзен, TG</div></div>
+    <div class="gr"><span class="fn">Дистрибуция</span><div class="now">ручной перенос по соцсетям и проверка триггеров отнимают время команды</div><span class="ar">→</span><div class="zv">единый источник истины + автопостинг в IG, YouTube, VK, Дзен, TG</div></div>
     <div class="gr"><span class="fn">Лид-магниты</span><div class="now">статичные PDF-гайды и длинный список из 40+ ссылок</div><span class="ar">→</span><div class="zv">интерактивные квизы-диагностики под конкретные боли и продукты</div></div>
     <div class="gr"><span class="fn">Новые ветки</span><div class="now">детский аккаунт на паузе, сериалы в стадии первых тестов</div><span class="ar">→</span><div class="zv">отдельный конвейер под @spinku_rovno и сериальные форматы без спикера</div></div>
     <div class="gr"><span class="fn">Telegram-канал</span><div class="now">13 400 подписчиков, 395 просмотров (ERR 2,9%), частые анонсы</div><span class="ar">→</span><div class="zv">живой прогрев с телесными разборами и историями, рост дочитываний</div></div>
