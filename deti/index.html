@@ -213,11 +213,11 @@ input[type=range]{width:100%;accent-color:var(--mint);cursor:pointer}
   <div class="tbl-wrap"><table>
     <thead><tr><th>Показатель (совокупно за 3 месяца)</th><th>Пессимистичный</th><th>Реалистичный</th><th>Оптимистичный</th></tr></thead>
     <tbody>
-      <tr><td>Охваты за 3 месяца (150-180 роликов)</td><td>100 000 (осторожный разгон)</td><td><b>180 000 (разгон + прострелы)</b></td><td>350 000 (прострел в праздники)</td></tr>
-      <tr><td>CR в кодовое слово → активация бота (70-75%)</td><td>1,2% → 840 лидов</td><td><b>1,5% → 1 890 лидов</b></td><td>1,8% → 4 725 лидов</td></tr>
-      <tr><td>Покупки мини-продукта (чек 2 900 ₽)</td><td>42 шт. (121 800 ₽)</td><td><b>76 шт. (220 400 ₽)</b></td><td>236 шт. (684 400 ₽)</td></tr>
-      <tr><td>Покупки флагмана «Растём ровно» (чек 19 900 ₽)</td><td>12 шт. (238 800 ₽)</td><td><b>22 шт. (437 800 ₽)</b></td><td>59 шт. (1 174 100 ₽)</td></tr>
-      <tr><td><b>ИТОГО ВАЛОВАЯ ВЫРУЧКА (грязный доход)</b></td><td><b>360 600 ₽</b></td><td><b style="color:#176b4c">658 200 ₽</b></td><td><b style="color:#176b4c">1 858 500 ₽</b></td></tr>
+      <tr><td>Охваты за 3 месяца (165-180 роликов)</td><td>120 000 (осторожный разгон)</td><td><b>200 000 (разгон + прострелы)</b></td><td>380 000 (прострел в праздники)</td></tr>
+      <tr><td>CR в кодовое слово → активация бота (70-75%)</td><td>1,2% → 1 008 лидов</td><td><b>1,5% → 2 100 лидов</b></td><td>1,8% → 5 130 лидов</td></tr>
+      <tr><td>Покупки мини-продукта (чек 2 900 ₽)</td><td>50 шт. (145 000 ₽)</td><td><b>84 шт. (243 600 ₽)</b></td><td>257 шт. (745 300 ₽)</td></tr>
+      <tr><td>Покупки флагмана «Растём ровно» (чек 19 900 ₽)</td><td>15 шт. (298 500 ₽)</td><td><b>25 шт. (497 500 ₽)</b></td><td>64 шт. (1 273 600 ₽)</td></tr>
+      <tr><td><b>ИТОГО ВАЛОВАЯ ВЫРУЧКА (грязный доход)</b></td><td><b>443 500 ₽</b></td><td><b style="color:#176b4c">741 100 ₽</b></td><td><b style="color:#176b4c">2 018 900 ₽</b></td></tr>
     </tbody>
   </table></div>
 
@@ -225,7 +225,7 @@ input[type=range]{width:100%;accent-color:var(--mint);cursor:pointer}
   <div class="calc-box">
     <div>
       <h3>Интерактивный расчёт валовой выручки (подвиньте чеки)</h3>
-      <p style="font-size:13.5px;opacity:.88">Расчёт построен на реалистичном сценарии (180 000 охватов совокупно за 3 месяца = 1 890 лидов в боте).</p>
+      <p style="font-size:13.5px;opacity:.88">Расчёт построен на реалистичном сценарии (200 000 охватов совокупно за 3 месяца = 2 100 лидов в боте).</p>
       <div class="sl-group">
         <div>
           <div class="sl-row"><span>Чек мини-продукта:</span><b id="vMini">2 900 ₽</b></div>
@@ -238,9 +238,9 @@ input[type=range]{width:100%;accent-color:var(--mint);cursor:pointer}
       </div>
     </div>
     <div class="calc-out">
-      <div class="co-tile"><small>Выручка с миников (76 шт.)</small><b id="oMini">220 400 ₽</b></div>
-      <div class="co-tile"><small>Выручка с флагмана (22 шт.)</small><b id="oFlag">437 800 ₽</b></div>
-      <div class="co-tile hi" style="grid-column:1/-1"><small>Совокупная валовая выручка за 3 мес. (до вычета расходов)</small><b id="oTot">658 200 ₽</b></div>
+      <div class="co-tile"><small>Выручка с миников (84 шт.)</small><b id="oMini">243 600 ₽</b></div>
+      <div class="co-tile"><small>Выручка с флагмана (25 шт.)</small><b id="oFlag">497 500 ₽</b></div>
+      <div class="co-tile hi" style="grid-column:1/-1"><small>Совокупная валовая выручка за 3 мес. (до вычета расходов)</small><b id="oTot">741 100 ₽</b></div>
     </div>
   </div>
 
@@ -297,8 +297,8 @@ const rFlag = document.getElementById('rFlag');
 function updCalc() {
   const cm = parseInt(rMini.value, 10);
   const cf = parseInt(rFlag.value, 10);
-  const revM = 76 * cm;
-  const revF = 22 * cf;
+  const revM = 84 * cm;
+  const revF = 25 * cf;
   const tot = revM + revF;
   document.getElementById('vMini').textContent = cm.toLocaleString('ru-RU') + ' ₽';
   document.getElementById('vFlag').textContent = cf.toLocaleString('ru-RU') + ' ₽';
