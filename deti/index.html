@@ -10,9 +10,9 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap">
 <style>
 :root{
-  --rose:#b8696a; --rose-deep:#8e4546; --cream:#fdf7f6; --blush:#f7e9e8; --line:#ebd5d4;
-  --mint:#2a9d74; --mint-soft:#dff5ec; --sand:#e8cbb0; --ink:#1f1a1b; --muted:#615354; --white:#ffffff;
-  --amber:#c98a4b; --amber-soft:#fdf3e7; --alert:#c83e4d;
+  --rose:#2c313b; --rose-deep:#181a1f; --cream:#f4f5f7; --blush:#eceef2; --line:#dfe3ea;
+  --mint:#1f8a65; --mint-soft:#e6f5ef; --sand:#d5dae3; --ink:#16181d; --muted:#5c6370; --white:#ffffff;
+  --amber:#b87a38; --amber-soft:#fbf3e8; --alert:#d90429;
   --display:"Playfair Display",Georgia,"Times New Roman",serif;
   --body:"Montserrat",system-ui,-apple-system,"Segoe UI",sans-serif;
   color-scheme:light;
@@ -32,7 +32,7 @@ section{display:flex;flex-direction:column;gap:18px}
 .sub{color:var(--muted);max-width:74ch}
 
 /* Hero */
-.hero{background:linear-gradient(135deg,#1f1a1b 0%,#293532 55%,#205b47 100%);color:var(--white);border-radius:0 0 32px 32px;margin:0 -16px;padding:42px 28px 36px;display:flex;flex-direction:column;gap:16px;box-shadow:0 18px 44px rgba(31,26,27,.22)}
+.hero{background:linear-gradient(135deg,#111317 0%,#1f262b 55%,#184235 100%);color:var(--white);border-radius:0 0 32px 32px;margin:0 -16px;padding:40px 28px 36px;display:flex;flex-direction:column;gap:16px;box-shadow:0 18px 44px rgba(17,19,23,.25)}
 .hero .top-row{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px}
 .hero .brand{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:6px 14px;font-weight:800;letter-spacing:.07em;font-size:12px}
 .hero .dot{width:8px;height:8px;border-radius:50%;background:#7ef5c5}
@@ -98,7 +98,7 @@ td{padding:11px 14px;border-top:1px solid var(--line);vertical-align:top}
 tr:nth-child(even) td{background:var(--cream)}
 
 /* Интерактивный калькулятор экономики */
-.calc-box{background:linear-gradient(135deg,#241c1e 0%,#191415 100%);color:#fff;border-radius:24px;padding:24px;display:grid;grid-template-columns:1fr 1.15fr;gap:22px;align-items:center}
+.calc-box{background:linear-gradient(135deg,#14161b 0%,#222732 100%);color:#fff;border-radius:24px;padding:24px;display:grid;grid-template-columns:1fr 1.15fr;gap:22px;align-items:center}
 @media (max-width:800px){.calc-box{grid-template-columns:1fr}}
 .calc-box h3{color:var(--sand);font-size:18px;margin-bottom:6px}
 .sl-group{display:flex;flex-direction:column;gap:12px;margin-top:10px}
@@ -133,12 +133,47 @@ input[type=range]{width:100%;accent-color:var(--mint);cursor:pointer}
 .x-btn .dl{background:var(--mint-soft);color:#176b4c;font-weight:800;font-size:13px;padding:6px 12px;border-radius:999px;white-space:nowrap}
 
 /* Условия оплаты */
-.offer-box{background:linear-gradient(135deg,#251d1f 0%,#3a2529 100%);color:#fff;border-radius:26px;padding:26px;display:grid;grid-template-columns:1.2fr 1fr;gap:20px;align-items:center}
+.offer-box{background:linear-gradient(135deg,#14161b 0%,#232934 100%);color:#fff;border-radius:26px;padding:26px;display:grid;grid-template-columns:1.2fr 1fr;gap:20px;align-items:center}
 @media (max-width:760px){.offer-box{grid-template-columns:1fr}}
 .offer-box h2{color:var(--sand)}
 .pay-steps{display:flex;flex-direction:column;gap:8px}
 .ps{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.15);border-radius:14px;padding:12px 16px;display:flex;justify-content:space-between;align-items:center;font-size:14px}
 .ps b{color:#7ef5c5;font-size:17px}
+
+/* Интерактивные графики, Гант и диаграммы */
+.viz-panel{background:var(--white);border:1.5px solid var(--line);border-radius:22px;padding:20px;display:flex;flex-direction:column;gap:14px;box-shadow:0 8px 24px rgba(17,19,23,.05)}
+.viz-panel.dark{background:linear-gradient(135deg,#161920 0%,#232834 100%);color:#fff;border-color:#323947}
+.viz-top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px}
+.viz-top h3{margin:0;font-size:16.5px}
+.viz-tabs{display:flex;flex-wrap:wrap;gap:6px}
+.vtab{border:1px solid var(--line);background:var(--cream);color:var(--ink);border-radius:999px;padding:6px 13px;font:inherit;font-size:12px;font-weight:800;cursor:pointer;transition:all .15s}
+.vtab.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.viz-panel.dark .vtab{background:rgba(255,255,255,.09);border-color:rgba(255,255,255,.18);color:#fff}
+.viz-panel.dark .vtab.on{background:#1f8a65;border-color:#7ef5c5}
+.gantt-wrap{overflow-x:auto;padding-bottom:4px}
+.gantt-tbl{min-width:740px;display:flex;flex-direction:column;gap:6px}
+.gantt-hdr{display:grid;grid-template-columns:220px repeat(14,1fr);gap:3px;font-size:10.5px;font-weight:800;text-transform:uppercase;color:var(--muted);padding-bottom:6px;border-bottom:1px solid var(--line)}
+.gantt-hdr div{text-align:center}
+.gantt-hdr div:first-child{text-align:left}
+.gantt-row{display:grid;grid-template-columns:220px repeat(14,1fr);gap:3px;align-items:center;padding:5px 0;border-bottom:1px dashed var(--line);cursor:pointer;transition:background .15s;border-radius:8px}
+.gantt-row:hover{background:#f7f8fa}
+.gantt-lbl{font-size:12.5px;font-weight:700;padding-right:8px;line-height:1.25}
+.gantt-lbl small{display:block;font-size:10.5px;font-weight:600;color:var(--muted)}
+.gantt-bar{height:22px;border-radius:999px;background:linear-gradient(90deg,#1f8a65,#35b98b);display:flex;align-items:center;justify-content:center;color:#fff;font-size:10.5px;font-weight:800;box-shadow:0 3px 10px rgba(31,138,101,.28);white-space:nowrap;padding:0 8px}
+.gantt-bar.prep{background:linear-gradient(90deg,#2c313b,#495163);box-shadow:0 3px 10px rgba(44,49,59,.25)}
+.gantt-bar.auto{background:linear-gradient(90deg,#b87a38,#df9b51);box-shadow:0 3px 10px rgba(184,122,56,.25)}
+.gantt-info{background:var(--mint-soft);border:1px solid #a9e0cb;border-radius:12px;padding:10px 14px;font-size:13px;color:#124432}
+.charts-2{display:grid;grid-template-columns:1.2fr .8fr;gap:16px}
+@media(max-width:820px){.charts-2{grid-template-columns:1fr}}
+.svg-box{width:100%;overflow-x:auto}
+.svg-box svg{display:block;width:100%;height:auto}
+.flow-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;align-items:stretch}
+@media(max-width:820px){.flow-grid{grid-template-columns:1fr}}
+.flow-node{background:var(--cream);border:1px solid var(--line);border-radius:14px;padding:12px;display:flex;flex-direction:column;gap:4px;position:relative}
+.flow-node.hi{background:var(--mint-soft);border-color:#a5dec9}
+.flow-node small{font-size:10.5px;font-weight:800;text-transform:uppercase;color:var(--mint)}
+.flow-node b{font-size:13.5px;line-height:1.25}
+.flow-node span{font-size:12px;color:var(--muted)}
 
 .src{font-size:12.5px;color:var(--muted);border-top:1px solid var(--line);padding-top:16px}
 </style>
@@ -261,6 +296,50 @@ input[type=range]{width:100%;accent-color:var(--mint);cursor:pointer}
       </tr>
     </tbody>
   </table></div>
+
+  <div class="viz-panel">
+    <div class="viz-top">
+      <h3>Карта позиционирования на рынке: средний чек vs глубина системы</h3>
+      <span style="font-size:12px;color:var(--muted)">Нажмите на любую точку на графике</span>
+    </div>
+    <div class="svg-box">
+      <svg viewBox="0 0 760 250" xmlns="http://www.w3.org/2000/svg" style="font-family:Montserrat,sans-serif">
+        <rect x="60" y="18" width="670" height="186" rx="12" fill="#f7f8fa" stroke="#dfe3ea"/>
+        <line x1="60" y1="64" x2="730" y2="64" stroke="#e4e7ed" stroke-dasharray="4 4"/>
+        <line x1="60" y1="111" x2="730" y2="111" stroke="#e4e7ed" stroke-dasharray="4 4"/>
+        <line x1="60" y1="158" x2="730" y2="158" stroke="#e4e7ed" stroke-dasharray="4 4"/>
+        <line x1="227" y1="18" x2="227" y2="204" stroke="#e4e7ed" stroke-dasharray="4 4"/>
+        <line x1="395" y1="18" x2="395" y2="204" stroke="#e4e7ed" stroke-dasharray="4 4"/>
+        <line x1="562" y1="18" x2="562" y2="204" stroke="#e4e7ed" stroke-dasharray="4 4"/>
+        <text x="52" y="24" text-anchor="end" font-size="11" fill="#5c6370">25 000 ₽</text>
+        <text x="52" y="115" text-anchor="end" font-size="11" fill="#5c6370">12 000 ₽</text>
+        <text x="52" y="204" text-anchor="end" font-size="11" fill="#5c6370">1 500 ₽</text>
+        <text x="145" y="226" text-anchor="middle" font-size="11" fill="#5c6370">Разовые Reels / гайд</text>
+        <text x="395" y="226" text-anchor="middle" font-size="11" fill="#5c6370">Трипваер + чат-бот</text>
+        <text x="645" y="226" text-anchor="middle" font-size="11" fill="#5c6370">Квиз + Нейрокуратор + Автовеб</text>
+        <!-- Точки -->
+        <g style="cursor:pointer" onclick="showComp('Локальные реабилитологи: чек 1 500 - 4 900 ₽, только кодовое слово без автовебинаров и дожима.')">
+          <circle cx="155" cy="178" r="14" fill="#9aa3b2" opacity=".85"/>
+          <text x="155" y="156" text-anchor="middle" font-size="11" font-weight="700" fill="#16181d">Реабилитологи IG</text>
+        </g>
+        <g style="cursor:pointer" onclick="showComp('Юлия Краузе (Блюм): чеки 1 900 - 7 490 ₽, сильные тесты-узнавания, но без врача-реабилитолога в паре и нейрокуратора 24/7.')">
+          <circle cx="345" cy="155" r="22" fill="#4f596b" opacity=".9"/>
+          <text x="345" y="126" text-anchor="middle" font-size="11.5" font-weight="700" fill="#16181d">Ю. Краузе (до 7,5К)</text>
+        </g>
+        <g style="cursor:pointer" onclick="showComp('Комплексные школы (osankadetyam и др.): чек 14 900 - 24 900 ₽ за счёт врачей и ручной проверки фото/видео.')">
+          <circle cx="485" cy="54" r="24" fill="#b87a38" opacity=".88"/>
+          <text x="485" y="25" text-anchor="middle" font-size="11.5" font-weight="700" fill="#16181d">Комплексные школы (15-25К)</text>
+        </g>
+        <g style="cursor:pointer" onclick="showComp('Наша целевая позиция @spinku_rovno: дуэт Оксана + врач Г. Темичев (чек 19 900 ₽) + миник 2 900 ₽ + квиз + нейрокуратор 24/7 + автовебинар.')">
+          <circle cx="645" cy="60" r="30" fill="#1f8a65"/>
+          <circle cx="645" cy="60" r="38" fill="none" stroke="#1f8a65" stroke-width="2" stroke-dasharray="4 3"/>
+          <text x="645" y="57" text-anchor="middle" font-size="11.5" font-weight="800" fill="#fff">@spinku_rovno</text>
+          <text x="645" y="71" text-anchor="middle" font-size="10" font-weight="700" fill="#d6ffef">19 900 ₽ + автовеб</text>
+        </g>
+      </svg>
+    </div>
+    <div class="gantt-info" id="compInfo">Кликните на точку на графике, чтобы увидеть разбор позиции конкурента и наше преимущество.</div>
+  </div>
 </section>
 
 <!-- АВТОМАТИЗАЦИЯ И ПЛАН 3 МЕСЯЦА -->
@@ -273,12 +352,69 @@ input[type=range]{width:100%;accent-color:var(--mint);cursor:pointer}
     <div class="tile"><small>Поддержка и сервер</small><b>Сервер + Нейрокуратор 24/7</b><span>Разворачиваем систему на сервере и подключаем <b>нейрокуратора 24/7</b> внутрь курса для ответов мамам без перегруза эксперта и врача.</span></div>
   </div>
 
-  <h3>График на 3 месяца: работаем в праздники и запускаем автовебинар ко 2-му месяцу</h3>
-  <div class="weeks">
-    <div class="wk now"><small>Декабрь + Месяц 1 (Янв)</small><b>Подготовка + Разгон в НГ</b><span>Сервер, переупаковка лендинга, квиз-чек-ап, бот, миник 2 900 ₽. Работаем в новогодние праздники, обучаем алгоритмы на пике телефонов.</span></div>
-    <div class="wk"><small>Месяц 2 · Февраль</small><b>Прострелы + Автовебинар</b><span>Масштабируем связки-лидеры, копим базу мам в боте и к концу 2-го месяца запускаем <b>автовебинарную воронку</b> на флагман «Растём ровно» (19 900 ₽).</span></div>
-    <div class="wk"><small>Месяц 3 · Март</small><b>Автоворонка и итог</b><span>Весь холодный трафик крутится через автовебинар, дожимаем накопленную базу и подводим совокупный итог 3 месяцев.</span></div>
-    <div class="wk"><small>Передача актива</small><b>Система остаётся у вас</b><span>На этой же развёрнутой системе можно подключить паспорт основного проекта (@yoga.roggelin и @telo_znaet) и забрать все скиллы туда.</span></div>
+  <div class="viz-panel">
+    <div class="viz-top">
+      <h3>Архитектура автоматизации воронки «от ролика до оплаты»</h3>
+    </div>
+    <div class="flow-grid">
+      <div class="flow-node"><small>1 · Трафик</small><b>Аватар + 2D-мультики</b><span>1,5-2 ролика/день в IG, Shorts, VK, TG без съёмок Оксаны</span></div>
+      <div class="flow-node"><small>2 · Вход</small><b>Квиз-чек-ап осанки</b><span>Вместо старого PDF: 4 вопроса за 45 сек + кодовое слово</span></div>
+      <div class="flow-node"><small>3 · Миник</small><b>Мини-продукт 2 900 ₽</b><span>Быстрая окупаемость трафика и тест вовлечённости мам</span></div>
+      <div class="flow-node"><small>4 · Дожим (Мес. 2)</small><b>Автовебинарная воронка</b><span>Вечнозелёный эфир Оксана + Г. Темичев на холодный трафик</span></div>
+      <div class="flow-node hi"><small>5 · Флагман + Поддержка</small><b>«Растём ровно» 19 900 ₽</b><span>Нейрокуратор 24/7 внутри курса снимает нагрузку с врачей</span></div>
+    </div>
+  </div>
+
+  <div class="viz-panel" id="ganttPanel">
+    <div class="viz-top">
+      <h3>Диаграмма Ганта на 14 недель (Декабрь - Март)</h3>
+      <div class="viz-tabs">
+        <button type="button" class="vtab on" onclick="filterGantt('all', this)">Все задачи</button>
+        <button type="button" class="vtab" onclick="filterGantt('tech', this)">Сервер и воронка</button>
+        <button type="button" class="vtab" onclick="filterGantt('content', this)">Контент и охваты</button>
+        <button type="button" class="vtab" onclick="filterGantt('scale', this)">Автовебинар и масштаб</button>
+      </div>
+    </div>
+    <div class="gantt-wrap">
+      <div class="gantt-tbl">
+        <div class="gantt-hdr">
+          <div>Этап / Задача</div>
+          <div>Д1</div><div>Д2</div>
+          <div>Я1</div><div>Я2</div><div>Я3</div><div>Я4</div>
+          <div>Ф1</div><div>Ф2</div><div>Ф3</div><div>Ф4</div>
+          <div>М1</div><div>М2</div><div>М3</div><div>М4</div>
+        </div>
+        <div class="gantt-row" data-cat="tech" onclick="showGantt('Недели Д1-Д2: разворачиваем сервер, паспорт детского проекта, подключаем аватара, настраиваем радар и переупаковываем лендинг с июльских дат.')">
+          <div class="gantt-lbl">Сервер, паспорт, переупаковка<small>Декабрь (до НГ)</small></div>
+          <div style="grid-column:2/4"><div class="gantt-bar prep">Д1-Д2</div></div>
+        </div>
+        <div class="gantt-row" data-cat="tech" onclick="showGantt('Недели Д2-Я1: запускаем интерактивный квиз-чек-ап осанки и стоп, связку кодового слова в боте и мини-продукт за 2 900 ₽.')">
+          <div class="gantt-lbl">Квиз, бот и миник 2 900 ₽<small>Старт до НГ</small></div>
+          <div style="grid-column:3/5"><div class="gantt-bar prep">Д2-Я1</div></div>
+        </div>
+        <div class="gantt-row" data-cat="content" onclick="showGantt('Недели Я1-Я4 (работаем в праздники!): выкладываем по 1,5-2 ролика/день (аватар + 2D-мультики), забираем пик телефонов в январе и обучаем сброшенные алгоритмы.')">
+          <div class="gantt-lbl">Разгон @spinku_rovno в НГ<small>Аватар + 2D-мультики</small></div>
+          <div style="grid-column:4/8"><div class="gantt-bar">Янв: разгон с нуля</div></div>
+        </div>
+        <div class="gantt-row" data-cat="tech" onclick="showGantt('Недели Я2-Ф1: подключаем нейрокуратора 24/7 внутрь курса для ответов мамам без перегруза Оксаны и врача Г. Темичева.')">
+          <div class="gantt-lbl">Нейрокуратор 24/7 в курсе<small>Автоматизация кураторства</small></div>
+          <div style="grid-column:5/9"><div class="gantt-bar prep">Внедрение и тесты</div></div>
+        </div>
+        <div class="gantt-row" data-cat="scale" onclick="showGantt('Недели Ф2-Ф4: собираем и запускаем автовебинарную воронку на флагман «Растём ровно» (19 900 ₽) к концу 2-го месяца.')">
+          <div class="gantt-lbl">Сборка и старт автовебинара<small>Конец 2-го месяца</small></div>
+          <div style="grid-column:9/12"><div class="gantt-bar auto">Сборка → Автовеб</div></div>
+        </div>
+        <div class="gantt-row" data-cat="content" onclick="showGantt('Недели Ф1-М4: масштабируем связки-лидеры, замеряем конверсию на каждом шаге, крутим холодный трафик в автовебинар.')">
+          <div class="gantt-lbl">Масштаб охватов и дожим<small>Месяц 2 и Месяц 3</small></div>
+          <div style="grid-column:8/16"><div class="gantt-bar">Поток лидов и автопродажи</div></div>
+        </div>
+        <div class="gantt-row" data-cat="scale" onclick="showGantt('Недели М3-М4: подводим совокупный итог 3 месяцев, передаём готовую систему и переносим её на основной проект школы (@yoga.roggelin и @telo_znaet).')">
+          <div class="gantt-lbl">Итоги и перенос «два зайца»<small>Финал 3-го месяца</small></div>
+          <div style="grid-column:14/16"><div class="gantt-bar auto">Передача</div></div>
+        </div>
+      </div>
+    </div>
+    <div class="gantt-info" id="ganttInfo">Нажмите на любую полосу на диаграмме Ганта, чтобы увидеть конкретный результат этого этапа.</div>
   </div>
 </section>
 
@@ -298,6 +434,22 @@ input[type=range]{width:100%;accent-color:var(--mint);cursor:pointer}
       <tr><td><b>ИТОГО ВАЛОВАЯ ВЫРУЧКА (грязный доход)</b></td><td><b>443 500 ₽</b></td><td><b style="color:#176b4c">741 100 ₽</b></td><td><b style="color:#176b4c">2 018 900 ₽</b></td></tr>
     </tbody>
   </table></div>
+
+  <!-- Интерактивные графики сценариев -->
+  <div class="viz-panel">
+    <div class="viz-top">
+      <h3>Динамика выручки по месяцам и структура дохода</h3>
+      <div class="viz-tabs">
+        <button type="button" class="vtab" onclick="setScenario('pess', this)">Пессимистичный (443 500 ₽)</button>
+        <button type="button" class="vtab on" onclick="setScenario('real', this)">Реалистичный (741 100 ₽)</button>
+        <button type="button" class="vtab" onclick="setScenario('opt', this)">Оптимистичный (2 018 900 ₽)</button>
+      </div>
+    </div>
+    <div class="charts-2">
+      <div class="svg-box" id="barChartBox"></div>
+      <div class="svg-box" id="donutBox"></div>
+    </div>
+  </div>
 
   <!-- Калькулятор -->
   <div class="calc-box">
@@ -387,6 +539,73 @@ function updCalc() {
 rMini.addEventListener('input', updCalc);
 rFlag.addEventListener('input', updCalc);
 updCalc();
+
+function showComp(txt) {
+  document.getElementById('compInfo').textContent = txt;
+}
+function showGantt(txt) {
+  document.getElementById('ganttInfo').textContent = txt;
+}
+function filterGantt(cat, btn) {
+  btn.parentElement.querySelectorAll('.vtab').forEach(b => b.classList.remove('on'));
+  btn.classList.add('on');
+  document.querySelectorAll('#ganttPanel .gantt-row').forEach(r => {
+    r.style.display = (cat === 'all' || r.dataset.cat === cat) ? 'grid' : 'none';
+  });
+}
+
+const scenarios = {
+  pess: { name: 'Пессимистичный', m: [68500, 145000, 230000], mini: 145000, flag: 298500, tot: 443500, reach: '120 000 охватов' },
+  real: { name: 'Реалистичный', m: [112000, 245000, 384100], mini: 243600, flag: 497500, tot: 741100, reach: '200 000 охватов' },
+  opt:  { name: 'Оптимистичный', m: [320000, 680000, 1018900], mini: 745300, flag: 1273600, tot: 2018900, reach: '380 000 охватов' }
+};
+
+function setScenario(key, btn) {
+  if (btn) {
+    btn.parentElement.querySelectorAll('.vtab').forEach(b => b.classList.remove('on'));
+    btn.classList.add('on');
+  }
+  const s = scenarios[key];
+  const maxVal = Math.max(...s.m);
+  const labels = ['Месяц 1 (Янв · Разгон)', 'Месяц 2 (Фев · Автовеб)', 'Месяц 3 (Мар · Масштаб)'];
+  const colors = ['#495163', '#2c313b', '#1f8a65'];
+  let barsSvg = `<svg viewBox="0 0 460 220" xmlns="http://www.w3.org/2000/svg" style="font-family:Montserrat,sans-serif">
+    <rect x="0" y="0" width="460" height="220" rx="14" fill="#f7f8fa"/>
+    <text x="18" y="26" font-size="12" font-weight="800" fill="#16181d">Рост валовой выручки по месяцам (${s.reach})</text>`;
+  s.m.forEach((val, i) => {
+    const h = Math.max(24, Math.round((val / maxVal) * 120));
+    const x = 36 + i * 140;
+    const y = 175 - h;
+    barsSvg += `<rect x="${x}" y="${y}" width="88" height="${h}" rx="10" fill="${colors[i]}"/>
+      <text x="${x + 44}" y="${y - 8}" text-anchor="middle" font-size="12" font-weight="800" fill="#16181d">${val.toLocaleString('ru-RU')} ₽</text>
+      <text x="${x + 44}" y="198" text-anchor="middle" font-size="10.5" font-weight="700" fill="#5c6370">${labels[i].split(' ')[0]} ${labels[i].split(' ')[1]}</text>`;
+  });
+  barsSvg += `</svg>`;
+  document.getElementById('barChartBox').innerHTML = barsSvg;
+
+  const pctFlag = Math.round((s.flag / s.tot) * 100);
+  const pctMini = 100 - pctFlag;
+  const r = 56, c = 2 * Math.PI * r;
+  const dashFlag = (pctFlag / 100) * c;
+  const donutSvg = `<svg viewBox="0 0 320 220" xmlns="http://www.w3.org/2000/svg" style="font-family:Montserrat,sans-serif">
+    <rect x="0" y="0" width="320" height="220" rx="14" fill="#f7f8fa"/>
+    <text x="18" y="26" font-size="12" font-weight="800" fill="#16181d">Доля выручки: Миник vs Флагман</text>
+    <g transform="translate(95,122)">
+      <circle r="${r}" fill="none" stroke="#2c313b" stroke-width="20"/>
+      <circle r="${r}" fill="none" stroke="#1f8a65" stroke-width="20" stroke-dasharray="${dashFlag} ${c}" transform="rotate(-90)"/>
+      <text y="-4" text-anchor="middle" font-size="13" font-weight="800" fill="#16181d">${s.tot.toLocaleString('ru-RU')} ₽</text>
+      <text y="13" text-anchor="middle" font-size="10" font-weight="700" fill="#5c6370">всего за 3 мес.</text>
+    </g>
+    <rect x="178" y="76" width="12" height="12" rx="3" fill="#1f8a65"/>
+    <text x="196" y="86" font-size="11.5" font-weight="800" fill="#16181d">Флагман (${pctFlag}%)</text>
+    <text x="196" y="102" font-size="11.5" fill="#5c6370">${s.flag.toLocaleString('ru-RU')} ₽</text>
+    <rect x="178" y="128" width="12" height="12" rx="3" fill="#2c313b"/>
+    <text x="196" y="138" font-size="11.5" font-weight="800" fill="#16181d">Миник (${pctMini}%)</text>
+    <text x="196" y="154" font-size="11.5" fill="#5c6370">${s.mini.toLocaleString('ru-RU')} ₽</text>
+  </svg>`;
+  document.getElementById('donutBox').innerHTML = donutSvg;
+}
+setScenario('real');
 </script>
 </body>
 </html>
