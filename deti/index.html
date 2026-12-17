@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>Детский проект «Растём ровно» · Бизнес-план и КП под ключ</title>
+<title>Детский проект «Растём ровно» · Полная стратегия, рынок и КП под ключ</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap">
@@ -21,7 +21,7 @@
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--cream);color:var(--ink);font-family:var(--body);font-size:15px;line-height:1.55;overflow-x:hidden}
 .progress-top{position:fixed;top:0;left:0;height:4px;width:0;background:linear-gradient(90deg,var(--rose),var(--mint));z-index:999;transition:width .12s linear}
-.wrap{max-width:1080px;margin:0 auto;padding:0 16px 80px;display:flex;flex-direction:column;gap:50px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 16px 80px;display:flex;flex-direction:column;gap:52px}
 h1,h2,h3{margin:0;text-wrap:balance;line-height:1.18}
 h2{font-weight:800;font-size:clamp(21px,3.1vw,30px);letter-spacing:-.015em}
 h3{font-weight:800;font-size:15.5px}
@@ -58,6 +58,21 @@ section{display:flex;flex-direction:column;gap:18px}
 .bar .fl.warn{background:var(--alert)}
 .bar .v{font-weight:800;text-align:right;font-variant-numeric:tabular-nums}
 
+/* Рынок и сегменты ЦА */
+.market-nums{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+@media (max-width:820px){.market-nums{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.mn{background:var(--white);border:1px solid var(--line);border-radius:18px;padding:16px;display:flex;flex-direction:column;gap:4px}
+.mn b{font-size:26px;font-weight:800;color:var(--rose);line-height:1.1}
+.mn span{font-size:12.5px;color:var(--muted)}
+
+.seg-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+@media (max-width:760px){.seg-grid{grid-template-columns:1fr}}
+.seg{background:var(--white);border:1px solid var(--line);border-left:6px solid var(--mint);border-radius:18px;padding:16px 18px;display:flex;flex-direction:column;gap:6px}
+.seg small{font-size:11px;font-weight:800;text-transform:uppercase;color:#176b4c;letter-spacing:.05em}
+.seg b{font-size:15px}
+.seg p{font-size:13.5px;color:var(--muted)}
+.seg .pain{background:var(--cream);border-radius:10px;padding:8px 11px;font-size:13px;color:var(--ink)}
+
 .grid-3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
 @media (max-width:820px){.grid-3{grid-template-columns:1fr}}
 .tile{background:var(--white);border:1px solid var(--line);border-radius:18px;padding:16px;display:flex;flex-direction:column;gap:6px}
@@ -77,7 +92,7 @@ section{display:flex;flex-direction:column;gap:18px}
 .wk span{font-size:12.5px;color:var(--muted)}
 
 .tbl-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:18px;background:var(--white)}
-table{width:100%;border-collapse:collapse;font-size:13.5px;min-width:620px}
+table{width:100%;border-collapse:collapse;font-size:13.5px;min-width:660px}
 th{background:var(--ink);color:var(--sand);text-align:left;padding:11px 14px;font-size:11.5px;text-transform:uppercase;letter-spacing:.05em}
 td{padding:11px 14px;border-top:1px solid var(--line);vertical-align:top}
 tr:nth-child(even) td{background:var(--cream)}
@@ -139,12 +154,12 @@ input[type=range]{width:100%;accent-color:var(--mint);cursor:pointer}
     <a class="back-link" href="../moduli/">← К общему КП по модулям</a>
   </div>
   <h1>Перезапуск @spinku_rovno и системы продаж курса «Растём ровно»</h1>
-  <p class="lead">Аккаунт стоял на паузе с февраля 2026 года, алгоритмы сброшены - по факту это запуск с нуля. Мы забираем проект под ключ на 3 месяца: 1-2 месяца уходят на оживление, обучение алгоритмов и сбор базы, а результат оценивается в совокупности к концу 3-го месяца. Старт сейчас, чтобы работать в новогодние праздники, пока конкуренты молчат, и забрать пик телефонов.</p>
+  <p class="lead">Аккаунт стоял на паузе с февраля 2026 года, алгоритмы сброшены - по факту это запуск с нуля. Мы забираем проект под ключ на 3 месяца: от анализа рынка, ЦА и апгрейда продукта до аватара, мультиков, квиза, нейрокуратора и автовебинарной воронки к концу 2-го месяца. Старт сейчас, чтобы работать в праздники, пока конкуренты спят.</p>
   <div class="hero-metrics">
     <div class="hm"><b>3 месяца</b><span>полный цикл запуска с нуля под ключ</span></div>
     <div class="hm"><b>Работаем в НГ</b><span>забираем пик телефонов, пока другие спят</span></div>
-    <div class="hm"><b>100% органика</b><span>без бюджета на платный трафик</span></div>
-    <div class="hm"><b>4 Excel-модели</b><span>бизнес-план, юнит, декомпозиция, рынок</span></div>
+    <div class="hm"><b>Автовебинар</b><span>запуск вечнозелёной воронки к концу 2-го мес.</span></div>
+    <div class="hm"><b>4 Excel-модели</b><span>бизнес-план, юнит, декомпозиция, конкуренты</span></div>
   </div>
 </header>
 
@@ -174,41 +189,104 @@ input[type=range]{width:100%;accent-color:var(--mint);cursor:pointer}
   </div>
 </section>
 
-<!-- АНАЛИЗ РЫНКА -->
+<!-- ОБЪЁМ РЫНКА И СЕГМЕНТЫ ЦА -->
 <section>
-  <span class="kicker">2 · Анализ рынка детской осанки и ЛФК в РФ</span>
-  <h2>Как забирают холодных мам конкуренты</h2>
-  <div class="grid-3">
-    <div class="tile"><small>Сегмент 1 · Школы стоп</small><b>«Анти-вальгус» (Ю. Краузе и аналоги)</b><span>Заходят через 10-сек тесты дома и идею «стопа - фундамент тела». Вход через кодовое слово в Директ на чек-лист.</span></div>
-    <div class="tile"><small>Сегмент 2 · Комплексные школы</small><b>«Здоровая осанка и стопы»</b><span>Добавляют разбор по фото/видео кураторами-реабилитологами и смежных врачей - за счёт этого держат чек 15 000 - 29 000 ₽.</span></div>
-    <div class="tile"><small>Сегмент 3 · Форматы для детей</small><b>Игры «мама + ребёнок»</b><span>Скучную ЛФК дети не делают. Конкуренты упаковывают короткие 15-мин блоки в игры, сказки и 2D-истории.</span></div>
+  <span class="kicker">2 · Объём рынка в РФ и сегменты целевой аудитории (проблемы и запросы)</span>
+  <h2>Масштаб проблемы и 4 конкретных сегмента детей, с которыми приходят родители</h2>
+  <div class="market-nums">
+    <div class="mn"><b>40-80%</b><span>школьников в РФ имеют нарушения осанки и деформации спины (по данным Минздрава и клин. осмотров)</span></div>
+    <div class="mn"><b>50%+</b><span>подростков к выпускным классам имеют уже выраженные изменения позвоночника</span></div>
+    <div class="mn"><b>Топ-3</b><span>болезни костно-мышечной системы входят в тройку самых частых диагнозов у детей в РФ</span></div>
+    <div class="mn"><b>2-14 лет</b><span>рабочий возрастной охват вашей программы с врачом-реабилитологом Г. Темичевым</span></div>
+  </div>
+
+  <div class="seg-grid">
+    <div class="seg">
+      <small>Сегмент 1 · Дошкольники 2-7 лет</small>
+      <b>Вальгус, плоскостопие, Х/О-ножки, косолапость</b>
+      <p>Ребёнок быстро устаёт на прогулке, просится на руки, стирает обувь на одну сторону, «гусиная походка».</p>
+      <div class="pain"><b>Запрос родителя:</b> врачи говорят «перерастёт», а ноги заваливаются сильнее; массажи и стельки дают временный эффект.</div>
+    </div>
+    <div class="seg">
+      <small>Сегмент 2 · Младшие школьники 7-11 лет</small>
+      <b>Сутулость, кривая спина, «компьютерная шея»</b>
+      <p>Сидит за партой и в гаджетах крючком, торчат лопатки, одно плечо выше другого, жалуется на боль в спине.</p>
+      <div class="pain"><b>Запрос родителя:</b> «не сиди криво» не работает - нужна игровая система, которую ребёнок будет делать без слёз и уговоров.</div>
+    </div>
+    <div class="seg">
+      <small>Сегмент 3 · Школьники и подростки 10-14 лет</small>
+      <b>Головные боли, утомляемость, сколиоз, плохой сон</b>
+      <p>Ребёнок приходит из школы разбитый, болит голова и шея, не хочет гулять, падает концентрация и успеваемость.</p>
+      <div class="pain"><b>Запрос родителя:</b> ищут причину усталости и головных болей, не всегда связывая их с зажимами в шее, спине и тазу.</div>
+    </div>
+    <div class="seg">
+      <small>Сегмент 4 · Дети 4-10 лет со слабым мышечным корсетом</small>
+      <b>Торчащий живот при нормальном весе, боль в животе, речь</b>
+      <p>Ребёнок худой, но живот вываливается вперёд (гиперлордоз), часто капризничает, бывают сложности с дыханием и речью.</p>
+      <div class="pain"><b>Запрос родителя:</b> «вроде не толстый, а живот торчит и спина колесом - с чего начать дома?»</div>
+    </div>
   </div>
 </section>
 
-<!-- СОСТАВ РАБОТ ПОД КЛЮЧ -->
+<!-- АНАЛИЗ КОНКУРЕНТОВ -->
 <section>
-  <span class="kicker">3 · Что делаем под ключ за 3 месяца</span>
-  <h2>Полная инфраструктура вокруг «Растём ровно»</h2>
+  <span class="kicker">3 · Анализ конкурентов (кто лидеры, что продают, какие воронки и что забираем)</span>
+  <h2>Разбор реальных игроков рынка детской осанки и стоп в РФ</h2>
+  <div class="tbl-wrap"><table>
+    <thead><tr><th>Конкурент / Игрок</th><th>Что продают и чеки</th><th>Какая воронка и как ведут</th><th>Что забираем себе и чем бьём</th></tr></thead>
+    <tbody>
+      <tr>
+        <td><b>Юлия Краузе (Блюм)</b><br><span style="font-size:12px;color:var(--muted)">«Биомеханика.Дети» · КМН, врач ЛФК, 18+ лет стажа (`osankadeti` / `osanka-rebenka.ru`)</span></td>
+        <td>«Анти-вальгус», «Ровная спина 2.0», «Зоо-зарядка».<br>Самостоятельно: <b>1 900 - 2 290 ₽</b><br>С тренером (2 мес.): <b>5 500 - 7 490 ₽</b></td>
+        <td>Reels с визуальными проблемами («узнаете своего ребёнка?») → бесплатный тест/урок → трипваер «3 курса по цене 1» с таймером → апселл на куратора.</td>
+        <td><b>Забираем:</b> короткие домашние тесты-узнавания.<br><b>Бьём:</b> не просто видео в записи за 2К, а живой дуэт <b>Оксана + врач Г. Темичев</b> + квиз + нейрокуратор 24/7.</td>
+      </tr>
+      <tr>
+        <td><b>Комплексные школы осанки</b><br><span style="font-size:12px;color:var(--muted)">`osankadetyam.com`, `osankadeti.com`</span></td>
+        <td>4-8 недельные курсы с проверкой техники по видео и смежными врачами (остеопат, логопед, нутрициолог). Чеки <b>14 900 - 24 900 ₽</b>.</td>
+        <td>Диагностика осанки по фото на входе → вебинар/марафон → продажа тарифа с кураторами-реабилитологами.</td>
+        <td><b>Забираем:</b> диагностику на входе (наш интерактивный квиз) и высокий чек <b>19 900 ₽</b> за счёт врачебного статуса и проверки.</td>
+      </tr>
+      <tr>
+        <td><b>Соня Стретч и фитнес-блоги</b><br><span style="font-size:12px;color:var(--muted)">Детские и семейные форматы в IG/YouTube</span></td>
+        <td>Игровые марафоны и зарядки 15-20 мин/день «мама + ребёнок» (<b>3 000 - 9 900 ₽</b>).</td>
+        <td>Игровые Reels, «путешествия и сказки» для детей, чтобы ребёнок повторял сам.</td>
+        <td><b>Забираем:</b> геймификацию и 2D/мультики, чтобы дети смотрели и повторяли без уговоров.</td>
+      </tr>
+      <tr>
+        <td><b>Локальные детские реабилитологи IG</b><br><span style="font-size:12px;color:var(--muted)">Кинезиотерапевты и детские массажисты</span></td>
+        <td>Мини-гайды и разовые консультации (<b>1 500 - 4 900 ₽</b>).</td>
+        <td>Reels «До/После», тесты перекоса таза за 10 сек, слово ОСАНКА в Директ. Но нет автовебинаров и дожима.</td>
+        <td><b>Забираем:</b> механику слова ОСАНКА в Директ, но ставим за ней полноценную автоворонку и автовебинар.</td>
+      </tr>
+    </tbody>
+  </table></div>
+</section>
+
+<!-- АВТОМАТИЗАЦИЯ И ПЛАН 3 МЕСЯЦА -->
+<section>
+  <span class="kicker">4 · Как автоматизируем процессы и план работы под ключ (3 месяца)</span>
+  <h2>Все средства в деле: аватар, мультики, квиз, нейрокуратор и автовебинар</h2>
   <div class="grid-3">
-    <div class="tile"><small>Упаковка и продукт</small><b>Позиционирование и методология</b><span>Обновляем лендинг (убираем июль, выводим врача Г. Темичева), усиливаем продукт до целевого чека 19 900 ₽ + собираем новый мини-продукт (2 900 ₽).</span></div>
-    <div class="tile"><small>Воронки</small><b>Интерактивные лид-магниты (квизы)</b><span>Меняем старый PDF на живой квиз-чек-ап осанки и стоп ребёнка → сегментация мам в боте → прогрев к миникам и флагману.</span></div>
-    <div class="tile"><small>Контент и автоматизация</small><b>Все соцсети под ключ + замеры</b><span>1,5-2 ролика в день (IG, Shorts, VK Клипы), карусели, посты в ТГ, 2D/нейро-форматы без съёмок Оксаны + сквозная аналитика каждого шага.</span></div>
+    <div class="tile"><small>Контент и охваты</small><b>Аватар + Мультики + B-roll</b><span>Используем готового AI-аватара Оксаны (без её съёмок) + 2D-мультики для детей + бытовые сценки. Радар рынка, автосборка и автопостинг в IG, Shorts, VK и TG.</span></div>
+    <div class="tile"><small>Воронка и продукт</small><b>Квиз + Миник + Автовебинар</b><span>Меняем старый июльский лендинг и PDF на квиз-чек-ап, собираем мини-продукт (2 900 ₽) и к концу 2-го месяца запускаем <b>автовебинарную воронку</b> на флагман 19 900 ₽.</span></div>
+    <div class="tile"><small>Поддержка и сервер</small><b>Сервер + Нейрокуратор 24/7</b><span>Разворачиваем систему на сервере и подключаем <b>нейрокуратора 24/7</b> внутрь курса для ответов мамам без перегруза эксперта и врача.</span></div>
   </div>
 
-  <h3>График: почему старт в декабре и как считаем результат через 3 месяца</h3>
+  <h3>График на 3 месяца: работаем в праздники и запускаем автовебинар ко 2-му месяцу</h3>
   <div class="weeks">
-    <div class="wk now"><small>Декабрь + Месяц 1 (Янв)</small><b>Система с нуля + разгон</b><span>Разворачиваем сервер, нейронки, квиз, переупаковку и работаем в праздники, обучая алгоритмы на пике телефонов.</span></div>
-    <div class="wk"><small>Месяц 2 · Февраль</small><b>Прострелы и база</b><span>Выходим на первые системные прострелы, копим базу мам в боте, докручиваем связку квиза и апселл во флагман.</span></div>
-    <div class="wk"><small>Месяц 3 · Март</small><b>Совокупный итог</b><span>Монетизируем накопленную базу, подводим итог всех 3 месяцев в совокупности и передаём живой актив.</span></div>
-    <div class="wk"><small>Передача актива</small><b>Система остаётся у вас навсегда</b><span>На этой же системе вы сможете развернуть паспорт основного проекта (@yoga.roggelin и @telo_znaet) и забрать туда все движки и скиллы.</span></div>
+    <div class="wk now"><small>Декабрь + Месяц 1 (Янв)</small><b>Подготовка + Разгон в НГ</b><span>Сервер, переупаковка лендинга, квиз-чек-ап, бот, миник 2 900 ₽. Работаем в новогодние праздники, обучаем алгоритмы на пике телефонов.</span></div>
+    <div class="wk"><small>Месяц 2 · Февраль</small><b>Прострелы + Автовебинар</b><span>Масштабируем связки-лидеры, копим базу мам в боте и к концу 2-го месяца запускаем <b>автовебинарную воронку</b> на флагман «Растём ровно» (19 900 ₽).</span></div>
+    <div class="wk"><small>Месяц 3 · Март</small><b>Автоворонка и итог</b><span>Весь холодный трафик крутится через автовебинар, дожимаем накопленную базу и подводим совокупный итог 3 месяцев.</span></div>
+    <div class="wk"><small>Передача актива</small><b>Система остаётся у вас</b><span>На этой же развёрнутой системе можно подключить паспорт основного проекта (@yoga.roggelin и @telo_znaet) и забрать все скиллы туда.</span></div>
   </div>
 </section>
 
 <!-- ЭКОНОМИКА И ДЕКОМПОЗИЦИЯ -->
 <section>
-  <span class="kicker">4 · Декомпозиция, математика и юнит-экономика</span>
+  <span class="kicker">5 · Декомпозиция, математика и юнит-экономика</span>
   <h2>3 сценария по валовой выручке за 3 месяца (до вычета расходов)</h2>
-  <p class="sub">Показываем именно грязный доход проекта за 3 месяца в совокупности, чтобы вы видели, как проект зарабатывает и перекрывает вложения даже в осторожном сценарии. Целевые чеки: <b>мини-продукт 2 900 ₽</b> + <b>усиленный флагман 19 900 ₽</b>.</p>
+  <p class="sub">Показываем грязный доход проекта за 3 месяца в совокупности, чтобы вы видели, как проект зарабатывает и перекрывает вложения даже в пессимистичном сценарии. Целевые чеки: <b>мини-продукт 2 900 ₽</b> + <b>усиленный флагман 19 900 ₽</b>.</p>
 
   <div class="tbl-wrap"><table>
     <thead><tr><th>Показатель (совокупно за 3 месяца)</th><th>Пессимистичный</th><th>Реалистичный</th><th>Оптимистичный</th></tr></thead>
@@ -245,20 +323,20 @@ input[type=range]{width:100%;accent-color:var(--mint);cursor:pointer}
   </div>
 
   <div class="tv-grid">
-    <div class="tv solid"><span class="tv-badge">Твёрдо · За что отвечаем на 100%</span><ul><li>Полная переупаковка аккаунта, лендинга и продуктовой линейки до Нового года.</li><li>Создание квиз-воронки, мини-продуктов, бота и выпуск контента во все соцсети 3 месяца под ключ.</li><li>Прозрачные замеры и отчётность на каждом шаге воронки каждую неделю.</li></ul></div>
-    <div class="tv var"><span class="tv-badge">Гипотезы · Что замеряем по факту</span><ul><li>Фактическая скорость выхода @spinku_rovno с 177 просмотров к 5 000+ в медиане.</li><li>Точная конверсия холодных мам в покупку миника (план 4%) и апселл во флагман (план 20%) - замер с 1-й недели.</li></ul></div>
+    <div class="tv solid"><span class="tv-badge">Твёрдо · За что отвечаем на 100%</span><ul><li>Переупаковка аккаунта, лендинга и продуктовой линейки до НГ + работа в праздники.</li><li>Квиз-чек-ап, миник, нейрокуратор 24/7, автовебинарная воронка к концу 2-го месяца, ведение всех соцсетей 3 месяца под ключ и отчётность.</li></ul></div>
+    <div class="tv var"><span class="tv-badge">Гипотезы · Что замеряем по факту</span><ul><li>Скорость выхода @spinku_rovno со 177 просмотров после сброса алгоритмов.</li><li>Точная конверсия холодных мам в миник и в автовебинарную воронку (замер с 1-й недели).</li></ul></div>
   </div>
 </section>
 
 <!-- EXCEL ДОКУМЕНТЫ -->
 <section>
-  <span class="kicker">5 · Финансовые модели и таблицы (можно скачать)</span>
-  <h2>Все расчёты открываются с живыми формулами</h2>
+  <span class="kicker">6 · Финансовые модели и шаблоны (можно скачать)</span>
+  <h2>Все расчёты в многолистных Excel-шаблонах с формулами и дашбордами</h2>
   <div class="xlsx-grid">
-    <a class="x-btn" href="files/00-biznes-plan-deti.xlsx" download><div><b>00. Бизнес-план (валовая выручка)</b><span>Прогноз грязного дохода по месяцам за 3 месяца</span></div><span class="dl">Скачать .xlsx ↓</span></a>
-    <a class="x-btn" href="files/01-unit-ekonomika-deti.xlsx" download><div><b>01. Юнит-экономика</b><span>Охваты → слово → бот → миник → флагман в 3 сценариях</span></div><span class="dl">Скачать .xlsx ↓</span></a>
-    <a class="x-btn" href="files/05-dekompoziciya-deti.xlsx" download><div><b>05. Декомпозиция от цели</b><span>Сколько роликов и лидов нужно под каждую выручку</span></div><span class="dl">Скачать .xlsx ↓</span></a>
-    <a class="x-btn" href="files/16-konkurenty-deti.xlsx" download><div><b>16. Анализ рынка РФ</b><span>Срез конкурентов детской осанки, их лид-магниты и цены</span></div><span class="dl">Скачать .xlsx ↓</span></a>
+    <a class="x-btn" href="files/00-biznes-plan-deti.xlsx" download><div><b>00. Бизнес-план (3 листа)</b><span>План на 2027 год, детальный бюджет (сервер, аватар, нейрокуратор), каналы</span></div><span class="dl">Скачать .xlsx ↓</span></a>
+    <a class="x-btn" href="files/01-unit-ekonomika-deti.xlsx" download><div><b>01. Юнит-экономика (3 листа)</b><span>CPL, CAC, LTV, ROMI + 4 сценария за 3 мес. + помесячный план</span></div><span class="dl">Скачать .xlsx ↓</span></a>
+    <a class="x-btn" href="files/05-dekompoziciya-deti.xlsx" download><div><b>05. Декомпозиция от цели</b><span>Обратная воронка от выручки к охватам и лидам по 4 сценариям</span></div><span class="dl">Скачать .xlsx ↓</span></a>
+    <a class="x-btn" href="files/16-konkurenty-deti.xlsx" download><div><b>16. Анализ конкурентов (2 листа)</b><span>Юлия Краузе, комплексные школы и др. + автоматический дашборд «Итог»</span></div><span class="dl">Скачать .xlsx ↓</span></a>
   </div>
 </section>
 
@@ -267,20 +345,20 @@ input[type=range]{width:100%;accent-color:var(--mint);cursor:pointer}
   <div>
     <span class="kicker" style="background:rgba(42,157,116,.24);color:#7ef5c5;border-color:rgba(126,245,197,.4)">Итог и условия старта</span>
     <h2 style="margin-top:8px">Целый отдел под ключ на 3 месяца по цене ниже 1 месяца найма</h2>
-    <p style="font-size:14px;opacity:.92;margin-top:10px">Собрать такой же цикл с нуля через штат или подрядчиков (стратег, сценарист, дизайнер, монтажёр, техспец по квизам/ботам, выкладка и аналитик) стоит на рынке <b>от 900 000 до 1 500 000 ₽ за 3 месяца</b>, плюс недели на подбор и контроль.</p>
+    <p style="font-size:14px;opacity:.92;margin-top:10px">Собрать такой же цикл с нуля через штат или подрядчиков (стратег, сценарист, дизайнер, монтажёр, техспец по квизам/ботам/автовебу, выкладка и аналитик) стоит на рынке <b>от 900 000 до 1 500 000 ₽ за 3 месяца</b>, плюс недели на подбор и контроль.</p>
     <p style="font-size:14px;opacity:.92;margin-top:8px">Мы закрываем весь этот объём вдвоём на нашей операционной системе - стартуем до Нового года, работаем в праздники и отдаём вам готовый, разогнанный проект.</p>
     <p style="font-size:14px;color:#7ef5c5;font-weight:700;margin-top:8px">Бонус «два в одном»: развёрнутая операционная система остаётся у вас - на ней же можно подключить паспорт основного проекта школы и забрать все движки и скиллы в @yoga.roggelin и @telo_znaet.</p>
   </div>
   <div class="pay-steps">
     <div class="ps"><span>Старт до НГ + Мес. 1 (система, сервер, квиз, бот)</span><b>150 000 ₽</b></div>
-    <div class="ps"><span>Месяц 2 (Февраль · ведение под ключ)</span><b>100 000 ₽</b></div>
-    <div class="ps"><span>Месяц 3 (Март · ведение и передача)</span><b>100 000 ₽</b></div>
+    <div class="ps"><span>Месяц 2 (Февраль · автовебинар и прострелы)</span><b>100 000 ₽</b></div>
+    <div class="ps"><span>Месяц 3 (Март · ведение и передача актива)</span><b>100 000 ₽</b></div>
     <div class="ps" style="background:rgba(42,157,116,.24);border-color:rgba(126,245,197,.45)"><span>Единым платежом до НГ (вместо 350 000 ₽)</span><b>300 000 ₽</b></div>
   </div>
 </section>
 
 <footer class="src">
-  <p>Источники: выгрузка @spinku_rovno через Apify (17.12.2026), разбор лендинга yoga-roggelin.ru/6shagov-deti, открытый срез рынка детской осанки/ЛФК в РФ. Целевые чеки в модели подобраны под точку окупаемости и закрепляются при апгрейде продукта.</p>
+  <p>Источники: выгрузка @spinku_rovno через Apify (17.12.2026), разбор лендинга yoga-roggelin.ru/6shagov-deti, статистика Минздрава РФ и клинических осмотров школьников, открытый срез конкурентов (Юлия Краузе «Биомеханика.Дети», osankadetyam.com, osankadeti.com и др.).</p>
 </footer>
 
 </div>
