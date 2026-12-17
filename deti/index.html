@@ -1,642 +1,724 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="robots" content="noindex, nofollow">
-<title>Детский проект «Растём ровно» · Полная стратегия, рынок и КП под ключ</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap">
+<title>Детский проект «Растём ровно» · Бизнес-план, рынок и КП под ключ</title>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
 <style>
-:root{
-  --rose:#2c313b; --rose-deep:#181a1f; --cream:#f4f5f7; --blush:#eceef2; --line:#dfe3ea;
-  --mint:#1f8a65; --mint-soft:#e6f5ef; --sand:#d5dae3; --ink:#16181d; --muted:#5c6370; --white:#ffffff;
-  --amber:#b87a38; --amber-soft:#fbf3e8; --alert:#d90429;
-  --display:"Playfair Display",Georgia,"Times New Roman",serif;
-  --body:"Montserrat",system-ui,-apple-system,"Segoe UI",sans-serif;
-  color-scheme:light;
-}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--cream);color:var(--ink);font-family:var(--body);font-size:15px;line-height:1.55;overflow-x:hidden}
-.progress-top{position:fixed;top:0;left:0;height:4px;width:0;background:linear-gradient(90deg,var(--rose),var(--mint));z-index:999;transition:width .12s linear}
-.wrap{max-width:1080px;margin:0 auto;padding:0 16px 80px;display:flex;flex-direction:column;gap:52px}
-h1,h2,h3{margin:0;text-wrap:balance;line-height:1.18}
-h2{font-weight:800;font-size:clamp(21px,3.1vw,30px);letter-spacing:-.015em}
-h3{font-weight:800;font-size:15.5px}
-p{margin:0}
-section{display:flex;flex-direction:column;gap:18px}
-.kicker{display:inline-flex;align-self:flex-start;background:var(--mint-soft);color:var(--ink);font-weight:800;font-size:12px;padding:5px 12px;border-radius:999px;border:1px solid #b5e4d2;text-transform:uppercase;letter-spacing:.05em}
-.kicker.rose{background:var(--blush);border-color:var(--line);color:var(--rose-deep)}
-.sub{color:var(--muted);max-width:74ch}
+  :root {
+    --bg: #faf9f7;
+    --surface: #ffffff;
+    --surface-2: #f3f1ed;
+    --ink: #18181b;
+    --muted: #52525b;
+    --line: #e4e4e7;
+    --accent: #0f766e;
+    --accent-soft: #ccfbf1;
+    --amber: #b45309;
+    --amber-soft: #fef3c7;
+    --rose: #be123c;
+    --rose-soft: #ffe4e6;
+    --indigo: #3730a3;
+    --indigo-soft: #e0e7ff;
+    --radius: 16px;
+    --shadow: 0 8px 30px rgba(24, 24, 27, 0.05);
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Arial, sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    line-height: 1.55;
+    font-size: 16px;
+  }
+  .topbar {
+    position: sticky; top: 0; z-index: 40;
+    background: rgba(250, 249, 247, 0.94);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--line);
+  }
+  .topbar-inner {
+    max-width: 1160px; margin: 0 auto; padding: 12px 20px;
+    display: flex; align-items: center; justify-content: space-between; gap: 16px; overflow-x: auto;
+  }
+  .brand { font-weight: 800; font-size: 14px; white-space: nowrap; color: var(--ink); }
+  .nav { display: flex; gap: 14px; font-size: 13px; white-space: nowrap; align-items: center; }
+  .nav a { color: var(--ink); text-decoration: none; font-weight: 600; opacity: 0.78; }
+  .nav a:hover { color: var(--accent); opacity: 1; }
+  .wrap { max-width: 1160px; margin: 0 auto; padding: 28px 20px 80px; }
 
-/* Hero */
-.hero{background:linear-gradient(135deg,#111317 0%,#1f262b 55%,#184235 100%);color:var(--white);border-radius:0 0 32px 32px;margin:0 -16px;padding:40px 28px 36px;display:flex;flex-direction:column;gap:16px;box-shadow:0 18px 44px rgba(17,19,23,.25)}
-.hero .top-row{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px}
-.hero .brand{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:6px 14px;font-weight:800;letter-spacing:.07em;font-size:12px}
-.hero .dot{width:8px;height:8px;border-radius:50%;background:#7ef5c5}
-.hero .back-link{color:var(--sand);font-size:13px;font-weight:700;text-decoration:none;border:1px solid rgba(232,203,176,.35);padding:6px 14px;border-radius:999px}
-.hero h1{font-family:var(--display);font-size:clamp(27px,4.3vw,44px);font-weight:800}
-.hero .lead{font-size:15.5px;opacity:.93;max-width:68ch}
-.hero-metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:4px}
-@media (max-width:760px){.hero-metrics{grid-template-columns:repeat(2,minmax(0,1fr))}}
-.hm{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);border-radius:16px;padding:12px 14px}
-.hm b{display:block;font-size:20px;color:#7ef5c5;font-weight:800}
-.hm span{font-size:12px;opacity:.88}
+  .hero {
+    background: linear-gradient(135deg, #18181b 0%, #27272a 100%);
+    color: #fff; border-radius: 24px; padding: 36px 32px; margin-bottom: 40px;
+    display: grid; grid-template-columns: 1.35fr 0.85fr; gap: 24px; align-items: center;
+    box-shadow: 0 20px 50px rgba(24,24,27,0.14);
+  }
+  @media (max-width: 820px) { .hero { grid-template-columns: 1fr; } }
+  .kicker {
+    display: inline-block; font-size: 12px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase;
+    padding: 4px 10px; border-radius: 999px; background: rgba(255,255,255,0.12); color: #5eead4; margin-bottom: 12px;
+  }
+  .hero h1 { margin: 0 0 12px; font-size: clamp(24px, 3.6vw, 36px); line-height: 1.15; letter-spacing: -0.02em; }
+  .hero p { margin: 0 0 20px; color: #e4e4e7; font-size: 16px; }
+  .hero-photos { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .hero-photos img { width: 100%; height: 190px; object-fit: cover; object-position: center 20%; border-radius: 14px; border: 1px solid rgba(255,255,255,0.18); }
 
-/* Карточки и таблицы */
-.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
-@media (max-width:760px){.two{grid-template-columns:1fr}}
-.box{background:var(--white);border:1px solid var(--line);border-radius:20px;padding:18px 20px;display:flex;flex-direction:column;gap:10px}
-.box.hi{background:var(--mint-soft);border-color:#a5dec9}
-.box ul{margin:0;padding-left:18px;font-size:13.5px;display:flex;flex-direction:column;gap:6px}
-.bars{display:flex;flex-direction:column;gap:10px}
-.bar{display:grid;grid-template-columns:145px 1fr 78px;gap:8px;align-items:center;font-size:13px}
-.bar .tr{height:20px;background:var(--blush);border-radius:999px;overflow:hidden}
-.bar .fl{height:100%;border-radius:999px;display:block;background:var(--mint)}
-.bar .fl.warn{background:var(--alert)}
-.bar .v{font-weight:800;text-align:right;font-variant-numeric:tabular-nums}
+  .hero-stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; }
+  .h-stat { background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.14); border-radius: 12px; padding: 12px 14px; }
+  .h-stat b { display: block; font-size: 19px; color: #5eead4; }
+  .h-stat span { font-size: 12px; color: #d4d4d8; }
 
-/* Рынок и сегменты ЦА */
-.market-nums{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
-@media (max-width:820px){.market-nums{grid-template-columns:repeat(2,minmax(0,1fr))}}
-.mn{background:var(--white);border:1px solid var(--line);border-radius:18px;padding:16px;display:flex;flex-direction:column;gap:4px}
-.mn b{font-size:26px;font-weight:800;color:var(--rose);line-height:1.1}
-.mn span{font-size:12.5px;color:var(--muted)}
+  section { margin-bottom: 52px; padding-top: 8px; }
+  .sec-head {
+    display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 12px;
+    margin-bottom: 20px; padding-bottom: 12px; border-bottom: 2px solid var(--line);
+  }
+  .sec-tag {
+    display: inline-block; font-size: 12px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.06em;
+    background: var(--ink); color: #5eead4; padding: 5px 12px; border-radius: 999px; margin-bottom: 8px;
+  }
+  .sec-head h2 { margin: 0 0 6px; font-size: clamp(22px, 3vw, 28px); letter-spacing: -0.015em; color: var(--ink); }
+  .sec-head p { margin: 0; color: var(--ink); opacity: 0.8; max-width: 780px; font-size: 15px; }
 
-.seg-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
-@media (max-width:760px){.seg-grid{grid-template-columns:1fr}}
-.seg{background:var(--white);border:1px solid var(--line);border-left:6px solid var(--mint);border-radius:18px;padding:16px 18px;display:flex;flex-direction:column;gap:6px}
-.seg small{font-size:11px;font-weight:800;text-transform:uppercase;color:#176b4c;letter-spacing:.05em}
-.seg b{font-size:15px}
-.seg p{font-size:13.5px;color:var(--muted)}
-.seg .pain{background:var(--cream);border-radius:10px;padding:8px 11px;font-size:13px;color:var(--ink)}
+  .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(310px, 1fr)); gap: 18px; }
+  .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+  .grid-4 { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 14px; }
 
-.grid-3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
-@media (max-width:820px){.grid-3{grid-template-columns:1fr}}
-.tile{background:var(--white);border:1px solid var(--line);border-radius:18px;padding:16px;display:flex;flex-direction:column;gap:6px}
-.tile small{font-size:11px;font-weight:800;text-transform:uppercase;color:var(--rose-deep)}
-.tile b{font-size:15px}
-.tile span{font-size:13px;color:var(--muted)}
+  .card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px; box-shadow: var(--shadow); }
+  .card.teal { border-top: 5px solid var(--accent); background: #f4fbf9; }
+  .card.amber { border-top: 5px solid var(--amber); background: #fffcf5; }
+  .card.rose { border-top: 5px solid var(--rose); background: #fff7f8; }
+  .card.indigo { border-top: 5px solid var(--indigo); background: #f6f7ff; }
+  .card h3 { margin: 0 0 10px; font-size: 17.5px; color: var(--ink); }
+  .card p, .card li { color: var(--ink); font-size: 14.5px; }
 
-.weeks{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
-@media (max-width:820px){.weeks{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media (max-width:480px){.weeks{grid-template-columns:1fr}}
-.wk{background:var(--blush);border-radius:16px;padding:14px;display:flex;flex-direction:column;gap:5px}
-.wk.now{background:var(--ink);color:#fff}
-.wk.now small{color:#7ef5c5}
-.wk.now span{color:#d8c7c9}
-.wk small{font-size:11px;font-weight:800;text-transform:uppercase;color:var(--rose-deep)}
-.wk b{font-size:14px}
-.wk span{font-size:12.5px;color:var(--muted)}
+  .badge { display: inline-block; font-size: 11.5px; font-weight: 800; padding: 4px 10px; border-radius: 999px; margin-bottom: 10px; text-transform: uppercase; letter-spacing: 0.04em; }
+  .badge.teal { background: var(--accent-soft); color: #0f766e; }
+  .badge.amber { background: var(--amber-soft); color: #92400e; }
+  .badge.rose { background: var(--rose-soft); color: #9f1239; }
+  .badge.indigo { background: var(--indigo-soft); color: #3730a3; }
 
-.tbl-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:18px;background:var(--white)}
-table{width:100%;border-collapse:collapse;font-size:13.5px;min-width:660px}
-th{background:var(--ink);color:var(--sand);text-align:left;padding:11px 14px;font-size:11.5px;text-transform:uppercase;letter-spacing:.05em}
-td{padding:11px 14px;border-top:1px solid var(--line);vertical-align:top}
-tr:nth-child(even) td{background:var(--cream)}
+  ul.clean { margin: 0; padding-left: 18px; }
+  ul.clean li { margin-bottom: 8px; }
 
-/* Интерактивный калькулятор экономики */
-.calc-box{background:linear-gradient(135deg,#14161b 0%,#222732 100%);color:#fff;border-radius:24px;padding:24px;display:grid;grid-template-columns:1fr 1.15fr;gap:22px;align-items:center}
-@media (max-width:800px){.calc-box{grid-template-columns:1fr}}
-.calc-box h3{color:var(--sand);font-size:18px;margin-bottom:6px}
-.sl-group{display:flex;flex-direction:column;gap:12px;margin-top:10px}
-.sl-row{display:flex;justify-content:space-between;font-size:13px;margin-bottom:4px}
-.sl-row b{color:#7ef5c5;font-size:15px}
-input[type=range]{width:100%;accent-color:var(--mint);cursor:pointer}
-.calc-out{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
-.co-tile{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:16px;padding:14px}
-.co-tile.hi{background:rgba(42,157,116,.22);border-color:rgba(126,245,197,.4)}
-.co-tile small{display:block;font-size:11.5px;opacity:.82}
-.co-tile b{font-size:21px;color:var(--sand);font-variant-numeric:tabular-nums}
-.co-tile.hi b{color:#7ef5c5}
+  /* Bar indicator inside Point A */
+  .bar-row { display: grid; grid-template-columns: 145px 1fr 80px; gap: 10px; align-items: center; margin-bottom: 10px; font-size: 14px; font-weight: 600; }
+  .bar-tr { height: 14px; background: var(--surface-2); border-radius: 999px; overflow: hidden; border: 1px solid var(--line); }
+  .bar-fl { display: block; height: 100%; border-radius: 999px; background: var(--accent); }
+  .bar-fl.warn { background: var(--rose); }
+  .bar-val { text-align: right; font-weight: 800; color: var(--ink); }
 
-/* Твёрдо / Гипотезы */
-.tv-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
-@media (max-width:700px){.tv-grid{grid-template-columns:1fr}}
-.tv{border-radius:18px;padding:16px 18px;display:flex;flex-direction:column;gap:6px}
-.tv.solid{background:var(--mint-soft);border:1px solid #a9e0cb}
-.tv.var{background:var(--amber-soft);border:1px solid #f0d0a8}
-.tv-badge{display:inline-block;align-self:flex-start;font-size:11px;font-weight:800;text-transform:uppercase;padding:4px 10px;border-radius:999px;background:var(--white)}
-.tv.solid .tv-badge{color:#176b4c}
-.tv.var .tv-badge{color:#9a5b18}
-.tv ul{margin:0;padding-left:17px;font-size:13.5px;display:flex;flex-direction:column;gap:4px}
+  /* Competitor photo cards */
+  .comp-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 16px; margin-bottom: 18px; }
+  .comp-card { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; box-shadow: var(--shadow); display: flex; flex-direction: column; }
+  .comp-card.our { border: 2px solid var(--accent); background: #f2fbf8; }
+  .comp-head { display: flex; align-items: center; gap: 12px; padding: 14px 16px; border-bottom: 1px solid var(--line); background: var(--surface-2); }
+  .comp-card.our .comp-head { background: var(--accent-soft); }
+  .comp-head img { width: 54px; height: 54px; border-radius: 50%; object-fit: cover; object-position: center 20%; border: 2px solid #fff; box-shadow: 0 2px 8px rgba(0,0,0,0.12); flex-shrink: 0; }
+  .comp-head b { display: block; font-size: 15px; line-height: 1.25; color: var(--ink); }
+  .comp-head span { font-size: 12px; color: var(--muted); font-weight: 600; }
+  .comp-body { padding: 14px 16px; font-size: 13.5px; display: flex; flex-direction: column; gap: 8px; flex: 1; }
+  .comp-tag { display: inline-block; font-size: 11px; font-weight: 800; text-transform: uppercase; padding: 2px 8px; border-radius: 6px; margin-right: 6px; }
+  .comp-tag.str { background: var(--accent-soft); color: #0f766e; }
+  .comp-tag.weak { background: var(--rose-soft); color: #9f1239; }
 
-/* Скачивание Excel */
-.xlsx-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
-@media (max-width:700px){.xlsx-grid{grid-template-columns:1fr}}
-.x-btn{background:var(--white);border:1.5px solid var(--line);border-radius:16px;padding:14px 16px;display:flex;justify-content:space-between;align-items:center;gap:12px;text-decoration:none;color:var(--ink);transition:border-color .18s,transform .18s}
-.x-btn:hover{border-color:var(--mint);transform:translateY(-2px)}
-.x-btn b{display:block;font-size:14.5px}
-.x-btn span{font-size:12.5px;color:var(--muted)}
-.x-btn .dl{background:var(--mint-soft);color:#176b4c;font-weight:800;font-size:13px;padding:6px 12px;border-radius:999px;white-space:nowrap}
+  /* Tables */
+  .tbl-scroll { overflow-x: auto; background: var(--surface); border: 1px solid var(--line); border-radius: 16px; box-shadow: var(--shadow); }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; min-width: 680px; }
+  th, td { padding: 12px 14px; text-align: left; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { font-size: 12px; text-transform: uppercase; letter-spacing: 0.04em; color: #fff; background: var(--ink); font-weight: 700; }
+  tr:nth-child(even) td { background: #faf9f7; }
+  .num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; font-weight: 700; }
+  .pos { color: #0f766e; font-weight: 800; }
 
-/* Условия оплаты */
-.offer-box{background:linear-gradient(135deg,#14161b 0%,#232934 100%);color:#fff;border-radius:26px;padding:26px;display:grid;grid-template-columns:1.2fr 1fr;gap:20px;align-items:center}
-@media (max-width:760px){.offer-box{grid-template-columns:1fr}}
-.offer-box h2{color:var(--sand)}
-.pay-steps{display:flex;flex-direction:column;gap:8px}
-.ps{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.15);border-radius:14px;padding:12px 16px;display:flex;justify-content:space-between;align-items:center;font-size:14px}
-.ps b{color:#7ef5c5;font-size:17px}
+  /* Interactive pills & dark callout */
+  .seg-bar { display: flex; flex-wrap: wrap; gap: 6px; background: var(--surface-2); padding: 6px; border-radius: 12px; border: 1px solid var(--line); }
+  .seg-btn { border: 0; background: transparent; padding: 8px 14px; border-radius: 9px; font-size: 13px; font-weight: 700; color: var(--ink); cursor: pointer; transition: all 0.15s ease; }
+  .seg-btn.active { background: var(--ink); color: #fff; box-shadow: 0 2px 8px rgba(0,0,0,0.12); }
 
-/* Интерактивные графики, Гант и диаграммы */
-.viz-panel{background:var(--white);border:1.5px solid var(--line);border-radius:22px;padding:20px;display:flex;flex-direction:column;gap:14px;box-shadow:0 8px 24px rgba(17,19,23,.05)}
-.viz-panel.dark{background:linear-gradient(135deg,#161920 0%,#232834 100%);color:#fff;border-color:#323947}
-.viz-top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px}
-.viz-top h3{margin:0;font-size:16.5px}
-.viz-tabs{display:flex;flex-wrap:wrap;gap:6px}
-.vtab{border:1px solid var(--line);background:var(--cream);color:var(--ink);border-radius:999px;padding:6px 13px;font:inherit;font-size:12px;font-weight:800;cursor:pointer;transition:all .15s}
-.vtab.on{background:var(--ink);color:#fff;border-color:var(--ink)}
-.viz-panel.dark .vtab{background:rgba(255,255,255,.09);border-color:rgba(255,255,255,.18);color:#fff}
-.viz-panel.dark .vtab.on{background:#1f8a65;border-color:#7ef5c5}
-.gantt-wrap{overflow-x:auto;padding-bottom:4px}
-.gantt-tbl{min-width:740px;display:flex;flex-direction:column;gap:6px}
-.gantt-hdr{display:grid;grid-template-columns:220px repeat(14,1fr);gap:3px;font-size:10.5px;font-weight:800;text-transform:uppercase;color:var(--muted);padding-bottom:6px;border-bottom:1px solid var(--line)}
-.gantt-hdr div{text-align:center}
-.gantt-hdr div:first-child{text-align:left}
-.gantt-row{display:grid;grid-template-columns:220px repeat(14,1fr);gap:3px;align-items:center;padding:5px 0;border-bottom:1px dashed var(--line);cursor:pointer;transition:background .15s;border-radius:8px}
-.gantt-row:hover{background:#f7f8fa}
-.gantt-lbl{font-size:12.5px;font-weight:700;padding-right:8px;line-height:1.25}
-.gantt-lbl small{display:block;font-size:10.5px;font-weight:600;color:var(--muted)}
-.gantt-bar{height:22px;border-radius:999px;background:linear-gradient(90deg,#1f8a65,#35b98b);display:flex;align-items:center;justify-content:center;color:#fff;font-size:10.5px;font-weight:800;box-shadow:0 3px 10px rgba(31,138,101,.28);white-space:nowrap;padding:0 8px}
-.gantt-bar.prep{background:linear-gradient(90deg,#2c313b,#495163);box-shadow:0 3px 10px rgba(44,49,59,.25)}
-.gantt-bar.auto{background:linear-gradient(90deg,#b87a38,#df9b51);box-shadow:0 3px 10px rgba(184,122,56,.25)}
-.gantt-info{background:#191d24;border-left:4px solid #28b485;border-radius:12px;padding:13px 16px;font-size:13.5px;font-weight:600;line-height:1.45;color:#fff;box-shadow:0 6px 18px rgba(17,19,23,.12)}
-.proof-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
-@media(max-width:740px){.proof-grid{grid-template-columns:1fr}}
-.proof-card{position:relative;border-radius:16px;overflow:hidden;border:1px solid var(--line);background:#16181d;aspect-ratio:16/10;box-shadow:0 8px 20px rgba(17,19,23,.08)}
-.proof-card img{width:100%;height:100%;object-fit:cover;object-position:center 20%;display:block;transition:transform .45s ease}
-.proof-card:hover img{transform:scale(1.04)}
-.proof-cap{position:absolute;left:0;right:0;bottom:0;padding:28px 12px 10px;background:linear-gradient(180deg,transparent,rgba(14,16,20,.92));color:#fff;font-size:12px;font-weight:700;line-height:1.35}
-.proof-cap b{display:inline-block;background:rgba(255,255,255,.16);padding:2px 7px;border-radius:999px;font-size:10.5px;margin-bottom:4px;color:#7ef5c5}
-.charts-2{display:grid;grid-template-columns:1.2fr .8fr;gap:16px}
-@media(max-width:820px){.charts-2{grid-template-columns:1fr}}
-.svg-box{width:100%;overflow-x:auto}
-.svg-box svg{display:block;width:100%;height:auto}
-.flow-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;align-items:stretch}
-@media(max-width:820px){.flow-grid{grid-template-columns:1fr}}
-.flow-node{background:var(--cream);border:1px solid var(--line);border-radius:14px;padding:12px;display:flex;flex-direction:column;gap:4px;position:relative}
-.flow-node.hi{background:var(--mint-soft);border-color:#a5dec9}
-.flow-node small{font-size:10.5px;font-weight:800;text-transform:uppercase;color:var(--mint)}
-.flow-node b{font-size:13.5px;line-height:1.25}
-.flow-node span{font-size:12px;color:var(--muted)}
+  .dark-callout {
+    margin-top: 14px; background: #18181b; color: #ffffff; border-left: 5px solid #2dd4bf;
+    border-radius: 12px; padding: 14px 18px; font-size: 14.5px; font-weight: 500; line-height: 1.45;
+  }
+  .dark-callout b { color: #5eead4; text-transform: uppercase; font-size: 12px; letter-spacing: 0.05em; display: block; margin-bottom: 4px; }
 
-.src{font-size:12.5px;color:var(--muted);border-top:1px solid var(--line);padding-top:16px}
+  /* Visual cards with image on top + CAPS text */
+  .vis-card { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; box-shadow: var(--shadow); display: flex; flex-direction: column; }
+  .vis-card img { width: 100%; height: 210px; object-fit: cover; object-position: center 20%; display: block; }
+  .vis-card-body { padding: 16px 18px; display: flex; flex-direction: column; gap: 8px; flex: 1; }
+  .vis-card-body h3 { margin: 0; font-size: 16px; text-transform: uppercase; letter-spacing: 0.02em; color: var(--ink); font-weight: 800; }
+  .vis-card-body p { margin: 0; font-size: 14px; color: var(--ink); line-height: 1.45; }
+
+  /* Mini quiz demo inside card */
+  .quiz-demo { margin-top: 8px; background: var(--surface-2); border: 1px solid var(--line); border-radius: 12px; padding: 12px; }
+  .quiz-q { font-size: 13px; font-weight: 700; margin-bottom: 8px; color: var(--ink); }
+  .quiz-opts { display: flex; flex-wrap: wrap; gap: 6px; }
+  .q-opt { border: 1px solid var(--accent); background: #fff; color: var(--ink); border-radius: 8px; padding: 6px 10px; font-size: 12px; font-weight: 700; cursor: pointer; }
+  .q-opt.picked { background: var(--accent); color: #fff; }
+  .quiz-ans { margin-top: 8px; font-size: 12.5px; font-weight: 700; color: #0f766e; display: none; }
+
+  /* Gantt (.kg-box style from kp-b2c) */
+  .kg-legend { display: flex; flex-wrap: wrap; gap: 10px 18px; font-size: 13px; margin-bottom: 12px; }
+  .kg-legend span { display: inline-flex; align-items: center; gap: 6px; font-weight: 700; }
+  .kg-legend i { width: 12px; height: 12px; border-radius: 3px; display: inline-block; }
+  .kg-box { overflow-x: auto; background: var(--surface); border: 1px solid var(--line); border-radius: 16px; box-shadow: var(--shadow); }
+  .kg-grid { display: grid; grid-template-columns: 205px repeat(14, minmax(48px, 1fr)); min-width: 900px; font-size: 12px; }
+  .kg-hd { background: var(--surface-2); text-align: center; padding: 8px 2px; border-bottom: 1px solid var(--line); border-left: 1px solid var(--line); font-weight: 700; color: var(--muted); }
+  .kg-hd b { display: block; color: var(--ink); font-size: 12.5px; }
+  .kg-lbl { position: sticky; left: 0; background: var(--surface); z-index: 2; padding: 10px 12px; border-right: 1px solid var(--line); border-top: 1px solid var(--line); font-weight: 700; display: flex; align-items: center; gap: 8px; font-size: 13px; cursor: pointer; }
+  .kg-lbl i { width: 9px; height: 9px; border-radius: 50%; flex-shrink: 0; }
+  .kg-cell { border-top: 1px solid var(--line); border-left: 1px solid var(--line); min-height: 38px; }
+  .kg-bar { margin: 6px 3px; border-radius: 7px; padding: 5px 8px; color: #fff; font-size: 11.5px; font-weight: 700; line-height: 1.3; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; align-self: center; cursor: pointer; }
+
+  /* Calculator & charts */
+  .calc-box { background: #18181b; color: #fff; border-radius: 18px; padding: 26px; margin-top: 20px; }
+  .calc-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 18px; margin-bottom: 18px; }
+  .slider-row label { display: flex; justify-content: space-between; font-size: 14px; color: #e4e4e7; margin-bottom: 6px; font-weight: 600; }
+  .slider-row label b { color: #5eead4; }
+  .slider-row input[type=range] { width: 100%; accent-color: #2dd4bf; cursor: pointer; }
+  .calc-res { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px; padding-top: 16px; border-top: 1px solid rgba(255,255,255,0.14); }
+  .calc-res div b { display: block; font-size: 22px; color: #5eead4; }
+  .calc-res div span { font-size: 12.5px; color: #d4d4d8; }
+
+  .btn-row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
+  .btn { display: inline-flex; align-items: center; gap: 8px; padding: 12px 18px; border-radius: 11px; font-weight: 700; font-size: 13.5px; text-decoration: none; cursor: pointer; border: 0; white-space: nowrap; transition: transform 0.12s ease; }
+  .btn:hover { transform: translateY(-1px); }
+  .btn-primary { background: var(--accent); color: #fff; box-shadow: 0 4px 14px rgba(15,118,110,0.28); }
+  .btn-indigo { background: var(--indigo); color: #fff; box-shadow: 0 4px 14px rgba(55,48,163,0.25); }
+  .btn-amber { background: var(--amber); color: #fff; box-shadow: 0 4px 14px rgba(180,83,9,0.25); }
+  .btn-dark { background: var(--ink); color: #fff; }
+
+  .offer-box { background: linear-gradient(135deg, #18181b 0%, #27272a 100%); color: #fff; border-radius: 22px; padding: 28px; display: grid; grid-template-columns: 1.2fr 1fr; gap: 24px; align-items: center; }
+  @media (max-width: 780px) { .offer-box { grid-template-columns: 1fr; } }
+  .ps { background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.16); border-radius: 12px; padding: 12px 16px; display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 8px; font-size: 14px; }
+  .ps b { color: #5eead4; font-size: 17px; white-space: nowrap; }
 </style>
 </head>
 <body>
-<div class="progress-top" id="progressTop"></div>
+
+<div class="topbar">
+  <div class="topbar-inner">
+    <div class="brand">ДЕТСКИЙ ПРОЕКТ «РАСТЁМ РОВНО» · КП ПОД КЛЮЧ</div>
+    <nav class="nav">
+      <a href="#point-a">1. Дано на сегодня</a>
+      <a href="#market">2. Рынок и ЦА</a>
+      <a href="#competitors">3. Конкуренты</a>
+      <a href="#system">4. Что делаем</a>
+      <a href="#gantt">5. Гант 14 недель</a>
+      <a href="#economy">6. Экономика и Excel</a>
+      <a href="#offer">7. Условия</a>
+      <a href="../moduli/" style="color:var(--accent);font-weight:800;">← Назад к модулям</a>
+    </nav>
+  </div>
+</div>
 
 <div class="wrap">
 
-<header class="hero">
-  <div class="top-row">
-    <span class="brand"><i class="dot"></i>ДЕТСКИЙ ПРОЕКТ · ПОЛНЫЙ ЦИКЛ ПОД КЛЮЧ НА 3 МЕСЯЦА</span>
-    <a class="back-link" href="../moduli/">← К общему КП по модулям</a>
-  </div>
-  <h1>Перезапуск @spinku_rovno и системы продаж курса «Растём ровно»</h1>
-  <p class="lead">Аккаунт стоял на паузе с февраля 2026 года, алгоритмы сброшены - по факту это запуск с нуля. Мы забираем проект под ключ на 3 месяца: от анализа рынка, ЦА и апгрейда продукта до аватара, мультиков, квиза, нейрокуратора и автовебинарной воронки к концу 2-го месяца. Старт сейчас, чтобы работать в праздники, пока конкуренты спят.</p>
-  <div class="hero-metrics">
-    <div class="hm"><b>3 месяца</b><span>полный цикл запуска с нуля под ключ</span></div>
-    <div class="hm"><b>Работаем в НГ</b><span>забираем пик телефонов, пока другие спят</span></div>
-    <div class="hm"><b>Автовебинар</b><span>запуск вечнозелёной воронки к концу 2-го мес.</span></div>
-    <div class="hm"><b>4 Excel-модели</b><span>бизнес-план, юнит, декомпозиция, конкуренты</span></div>
-  </div>
-</header>
-
-<!-- ТОЧКА А -->
-<section>
-  <span class="kicker rose">1 · Аудит текущей точки А (факты)</span>
-  <h2>Сильный продукт с врачом-реабилитологом, но «замороженная» упаковка</h2>
-  <div class="two">
-    <div class="box">
-      <h3>Что происходит в @spinku_rovno (по Apify)</h3>
-      <div class="bars">
-        <div class="bar"><span>Подписчики</span><span class="tr"><span class="fl" style="width:22%"></span></span><span class="v">493</span></div>
-        <div class="bar"><span>Медиана Reels</span><span class="tr"><span class="fl warn" style="width:8%"></span></span><span class="v">177</span></div>
-        <div class="bar"><span>Лайки / Комм</span><span class="tr"><span class="fl warn" style="width:2%"></span></span><span class="v">0 / 0</span></div>
-        <div class="bar"><span>Кодовые слова</span><span class="tr"><span class="fl warn" style="width:2%"></span></span><span class="v">0 в постах</span></div>
-      </div>
-      <p style="font-size:13px;color:var(--muted)">Заход через диагнозы-пугалки («ожирение, сколиоз, плоскостопие») и отсутствие кодовых слов блокируют холодные охваты.</p>
-    </div>
-    <div class="box hi">
-      <h3>Что мы нашли на лендинге yoga-roggelin.ru/6shagov-deti</h3>
-      <ul>
-        <li><b>Скрытый козырь:</b> 4-недельный курс разработан в паре <b>Оксана Роггелин + врач-реабилитолог Георгий Темичев</b> (дети 2-14 лет) - в аккаунте этот статус не используется.</li>
-        <li><b>Устаревшая воронка:</b> на лендинге до сих пор висят летние даты <b>05-07 июля</b> и статичный PDF-гайд «6 ошибок мам».</li>
-        <li><b>Подтверждённый спрос:</b> внутри тёплой базы курс покупают хорошо - значит, проблема не в продукте, а в отсутствии холодного конвейера и новой воронки.</li>
-      </ul>
-    </div>
-  </div>
-
-  <div class="proof-grid">
-    <div class="proof-card"><img src="../assets/spinku_proof_1.jpg" alt="Пруф 1 @spinku_rovno"><div class="proof-cap"><b>Факт @spinku_rovno · 169 просм.</b>Текущая подача «детский спорт»: нет крючка боли родителя и нет кодового слова</div></div>
-    <div class="proof-card"><img src="../assets/spinku_proof_2.jpg" alt="Пруф 2 @spinku_rovno"><div class="proof-cap"><b>Факт @spinku_rovno · 124 просм.</b>Сутулость и боли в коленях поданы текстом-диагнозом, алгоритмы не толкают</div></div>
-    <div class="proof-card"><img src="../assets/spinku_proof_3.jpg" alt="Пруф 3 @spinku_rovno"><div class="proof-cap"><b>Факт @spinku_rovno · 224 просм.</b>Хорошая тема («дышит ртом»), но без квиза и автоворонки за постом</div></div>
-  </div>
-</section>
-
-<!-- ОБЪЁМ РЫНКА И СЕГМЕНТЫ ЦА -->
-<section>
-  <span class="kicker">2 · Объём рынка в РФ и сегменты целевой аудитории (проблемы и запросы)</span>
-  <h2>Масштаб проблемы и 4 конкретных сегмента детей, с которыми приходят родители</h2>
-  <div class="market-nums">
-    <div class="mn"><b>40-80%</b><span>школьников в РФ имеют нарушения осанки и деформации спины (по данным Минздрава и клин. осмотров)</span></div>
-    <div class="mn"><b>50%+</b><span>подростков к выпускным классам имеют уже выраженные изменения позвоночника</span></div>
-    <div class="mn"><b>Топ-3</b><span>болезни костно-мышечной системы входят в тройку самых частых диагнозов у детей в РФ</span></div>
-    <div class="mn"><b>2-14 лет</b><span>рабочий возрастной охват вашей программы с врачом-реабилитологом Г. Темичевым</span></div>
-  </div>
-
-  <div class="seg-grid">
-    <div class="seg">
-      <small>Сегмент 1 · Дошкольники 2-7 лет</small>
-      <b>Вальгус, плоскостопие, Х/О-ножки, косолапость</b>
-      <p>Ребёнок быстро устаёт на прогулке, просится на руки, стирает обувь на одну сторону, «гусиная походка».</p>
-      <div class="pain"><b>Запрос родителя:</b> врачи говорят «перерастёт», а ноги заваливаются сильнее; массажи и стельки дают временный эффект.</div>
-    </div>
-    <div class="seg">
-      <small>Сегмент 2 · Младшие школьники 7-11 лет</small>
-      <b>Сутулость, кривая спина, «компьютерная шея»</b>
-      <p>Сидит за партой и в гаджетах крючком, торчат лопатки, одно плечо выше другого, жалуется на боль в спине.</p>
-      <div class="pain"><b>Запрос родителя:</b> «не сиди криво» не работает - нужна игровая система, которую ребёнок будет делать без слёз и уговоров.</div>
-    </div>
-    <div class="seg">
-      <small>Сегмент 3 · Школьники и подростки 10-14 лет</small>
-      <b>Головные боли, утомляемость, сколиоз, плохой сон</b>
-      <p>Ребёнок приходит из школы разбитый, болит голова и шея, не хочет гулять, падает концентрация и успеваемость.</p>
-      <div class="pain"><b>Запрос родителя:</b> ищут причину усталости и головных болей, не всегда связывая их с зажимами в шее, спине и тазу.</div>
-    </div>
-    <div class="seg">
-      <small>Сегмент 4 · Дети 4-10 лет со слабым мышечным корсетом</small>
-      <b>Торчащий живот при нормальном весе, боль в животе, речь</b>
-      <p>Ребёнок худой, но живот вываливается вперёд (гиперлордоз), часто капризничает, бывают сложности с дыханием и речью.</p>
-      <div class="pain"><b>Запрос родителя:</b> «вроде не толстый, а живот торчит и спина колесом - с чего начать дома?»</div>
-    </div>
-  </div>
-</section>
-
-<!-- АНАЛИЗ КОНКУРЕНТОВ -->
-<section>
-  <span class="kicker">3 · Анализ конкурентов (кто лидеры, что продают, какие воронки и что забираем)</span>
-  <h2>Разбор реальных игроков рынка детской осанки и стоп в РФ</h2>
-  <div class="tbl-wrap"><table>
-    <thead><tr><th>Конкурент / Игрок</th><th>Что продают и чеки</th><th>Какая воронка и как ведут</th><th>Что забираем себе и чем бьём</th></tr></thead>
-    <tbody>
-      <tr>
-        <td><b>Юлия Краузе (Блюм)</b><br><span style="font-size:12px;color:var(--muted)">«Биомеханика.Дети» · КМН, врач ЛФК, 18+ лет стажа (`osankadeti` / `osanka-rebenka.ru`)</span></td>
-        <td>«Анти-вальгус», «Ровная спина 2.0», «Зоо-зарядка».<br>Самостоятельно: <b>1 900 - 2 290 ₽</b><br>С тренером (2 мес.): <b>5 500 - 7 490 ₽</b></td>
-        <td>Reels с визуальными проблемами («узнаете своего ребёнка?») → бесплатный тест/урок → трипваер «3 курса по цене 1» с таймером → апселл на куратора.</td>
-        <td><b>Забираем:</b> короткие домашние тесты-узнавания.<br><b>Бьём:</b> не просто видео в записи за 2К, а живой дуэт <b>Оксана + врач Г. Темичев</b> + квиз + нейрокуратор 24/7.</td>
-      </tr>
-      <tr>
-        <td><b>Комплексные школы осанки</b><br><span style="font-size:12px;color:var(--muted)">`osankadetyam.com`, `osankadeti.com`</span></td>
-        <td>4-8 недельные курсы с проверкой техники по видео и смежными врачами (остеопат, логопед, нутрициолог). Чеки <b>14 900 - 24 900 ₽</b>.</td>
-        <td>Диагностика осанки по фото на входе → вебинар/марафон → продажа тарифа с кураторами-реабилитологами.</td>
-        <td><b>Забираем:</b> диагностику на входе (наш интерактивный квиз) и высокий чек <b>19 900 ₽</b> за счёт врачебного статуса и проверки.</td>
-      </tr>
-      <tr>
-        <td><b>Соня Стретч и фитнес-блоги</b><br><span style="font-size:12px;color:var(--muted)">Детские и семейные форматы в IG/YouTube</span></td>
-        <td>Игровые марафоны и зарядки 15-20 мин/день «мама + ребёнок» (<b>3 000 - 9 900 ₽</b>).</td>
-        <td>Игровые Reels, «путешествия и сказки» для детей, чтобы ребёнок повторял сам.</td>
-        <td><b>Забираем:</b> геймификацию и 2D/мультики, чтобы дети смотрели и повторяли без уговоров.</td>
-      </tr>
-      <tr>
-        <td><b>Локальные детские реабилитологи IG</b><br><span style="font-size:12px;color:var(--muted)">Кинезиотерапевты и детские массажисты</span></td>
-        <td>Мини-гайды и разовые консультации (<b>1 500 - 4 900 ₽</b>).</td>
-        <td>Reels «До/После», тесты перекоса таза за 10 сек, слово ОСАНКА в Директ. Но нет автовебинаров и дожима.</td>
-        <td><b>Забираем:</b> механику слова ОСАНКА в Директ, но ставим за ней полноценную автоворонку и автовебинар.</td>
-      </tr>
-    </tbody>
-  </table></div>
-
-  <div class="viz-panel">
-    <div class="viz-top">
-      <h3>Карта позиционирования на рынке: средний чек vs глубина воронки</h3>
-      <div class="viz-tabs">
-        <button type="button" class="vtab" onclick="showComp('Локальные реабилитологи IG: чек 1 500 - 4 900 ₽. Берут кодовым словом в Директ, но нет квиза, нейрокуратора и автовебинара - трафик быстро сгорает.', this)">Реабилитологи IG</button>
-        <button type="button" class="vtab" onclick="showComp('Юлия Краузе (Блюм): чеки 1 900 - 7 490 ₽. Сильные домашние тесты-узнавания и трипваер, но нет врача-реабилитолога в паре и нейрокуратора 24/7.', this)">Ю. Краузе</button>
-        <button type="button" class="vtab" onclick="showComp('Комплексные школы (osankadetyam и др.): чек 14 900 - 24 900 ₽. Высокий чек за счёт врачей и ручной проверки видео кураторами.', this)">Комплексные школы</button>
-        <button type="button" class="vtab on" onclick="showComp('Целевая позиция @spinku_rovno: дуэт Оксана + врач Г. Темичев (чек 19 900 ₽) + миник 2 900 ₽ + квиз + нейрокуратор 24/7 + автовебинар во 2-м месяце.', this)">@spinku_rovno (Наша цель)</button>
-      </div>
-    </div>
-    <div class="svg-box">
-      <svg viewBox="0 0 760 270" xmlns="http://www.w3.org/2000/svg" style="font-family:Montserrat,sans-serif">
-        <rect x="65" y="22" width="665" height="198" rx="14" fill="#f4f5f7" stroke="#dfe3ea"/>
-        <line x1="65" y1="72" x2="730" y2="72" stroke="#e2e5ec" stroke-dasharray="4 4"/>
-        <line x1="65" y1="122" x2="730" y2="122" stroke="#e2e5ec" stroke-dasharray="4 4"/>
-        <line x1="65" y1="172" x2="730" y2="172" stroke="#e2e5ec" stroke-dasharray="4 4"/>
-        <line x1="230" y1="22" x2="230" y2="220" stroke="#e2e5ec" stroke-dasharray="4 4"/>
-        <line x1="398" y1="22" x2="398" y2="220" stroke="#e2e5ec" stroke-dasharray="4 4"/>
-        <line x1="565" y1="22" x2="565" y2="220" stroke="#e2e5ec" stroke-dasharray="4 4"/>
-        <text x="56" y="28" text-anchor="end" font-size="11.5" font-weight="700" fill="#5c6370">25 000 ₽</text>
-        <text x="56" y="126" text-anchor="end" font-size="11.5" font-weight="700" fill="#5c6370">12 000 ₽</text>
-        <text x="56" y="218" text-anchor="end" font-size="11.5" font-weight="700" fill="#5c6370">1 500 ₽</text>
-        <text x="148" y="244" text-anchor="middle" font-size="11.5" font-weight="700" fill="#5c6370">Разовые Reels / гайд</text>
-        <text x="398" y="244" text-anchor="middle" font-size="11.5" font-weight="700" fill="#5c6370">Трипваер + бот</text>
-        <text x="646" y="244" text-anchor="middle" font-size="11.5" font-weight="700" fill="#16181d">Квиз + Нейрокуратор + Автовеб</text>
-        <!-- Точки без текста внутри кружков -->
-        <g style="cursor:pointer" onclick="showComp('Локальные реабилитологи IG: чек 1 500 - 4 900 ₽. Берут кодовым словом в Директ, но нет квиза, нейрокуратора и автовебинара - трафик быстро сгорает.')">
-          <circle cx="155" cy="186" r="14" fill="#8b94a5"/>
-          <text x="155" y="162" text-anchor="middle" font-size="12" font-weight="800" fill="#16181d">Реабилитологи IG</text>
-          <text x="155" y="212" text-anchor="middle" font-size="11" font-weight="600" fill="#5c6370">1,5 - 4,9К ₽</text>
-        </g>
-        <g style="cursor:pointer" onclick="showComp('Юлия Краузе (Блюм): чеки 1 900 - 7 490 ₽. Сильные домашние тесты-узнавания и трипваер, но нет врача-реабилитолога в паре и нейрокуратора 24/7.')">
-          <circle cx="335" cy="160" r="20" fill="#3a4150"/>
-          <text x="335" y="130" text-anchor="middle" font-size="12.5" font-weight="800" fill="#16181d">Ю. Краузе</text>
-          <text x="335" y="195" text-anchor="middle" font-size="11" font-weight="600" fill="#5c6370">1,9 - 7,5К ₽</text>
-        </g>
-        <g style="cursor:pointer" onclick="showComp('Комплексные школы (osankadetyam и др.): чек 14 900 - 24 900 ₽. Высокий чек за счёт врачей и ручной проверки видео кураторами.')">
-          <circle cx="455" cy="70" r="22" fill="#b87a38"/>
-          <text x="455" y="38" text-anchor="middle" font-size="12.5" font-weight="800" fill="#16181d">Комплексные школы</text>
-          <text x="455" y="108" text-anchor="middle" font-size="11" font-weight="600" fill="#5c6370">15 - 25К ₽</text>
-        </g>
-        <g style="cursor:pointer" onclick="showComp('Целевая позиция @spinku_rovno: дуэт Оксана + врач Г. Темичев (чек 19 900 ₽) + миник 2 900 ₽ + квиз + нейрокуратор 24/7 + автовебинар во 2-м месяце.')">
-          <circle cx="646" cy="74" r="26" fill="#1f8a65"/>
-          <circle cx="646" cy="74" r="34" fill="none" stroke="#1f8a65" stroke-width="2" stroke-dasharray="5 4"/>
-          <text x="646" y="30" text-anchor="middle" font-size="13" font-weight="800" fill="#1f8a65">@spinku_rovno (Наша цель)</text>
-          <text x="646" y="124" text-anchor="middle" font-size="11.5" font-weight="800" fill="#16181d">Миник 2 900 ₽ + Флагман 19 900 ₽</text>
-        </g>
-      </svg>
-    </div>
-    <div class="gantt-info" id="compInfo">Целевая позиция @spinku_rovno: дуэт Оксана + врач Г. Темичев (чек 19 900 ₽) + миник 2 900 ₽ + квиз + нейрокуратор 24/7 + автовебинар во 2-м месяце.</div>
-  </div>
-</section>
-
-<!-- АВТОМАТИЗАЦИЯ И ПЛАН 3 МЕСЯЦА -->
-<section>
-  <span class="kicker">4 · Как автоматизируем процессы и план работы под ключ (3 месяца)</span>
-  <h2>Все средства в деле: аватар, мультики, квиз, нейрокуратор и автовебинар</h2>
-  <div class="grid-3">
-    <div class="tile"><small>Контент и охваты</small><b>Аватар + Мультики + B-roll</b><span>Используем готового AI-аватара Оксаны (без её съёмок) + 2D-мультики для детей + бытовые сценки. Радар рынка, автосборка и автопостинг в IG, Shorts, VK и TG.</span></div>
-    <div class="tile"><small>Воронка и продукт</small><b>Квиз + Миник + Автовебинар</b><span>Меняем старый июльский лендинг и PDF на квиз-чек-ап, собираем мини-продукт (2 900 ₽) и к концу 2-го месяца запускаем <b>автовебинарную воронку</b> на флагман 19 900 ₽.</span></div>
-    <div class="tile"><small>Поддержка и сервер</small><b>Сервер + Нейрокуратор 24/7</b><span>Разворачиваем систему на сервере и подключаем <b>нейрокуратора 24/7</b> внутрь курса для ответов мамам без перегруза эксперта и врача.</span></div>
-  </div>
-
-  <div class="viz-panel">
-    <div class="viz-top">
-      <h3>Архитектура автоматизации воронки «от ролика до оплаты»</h3>
-    </div>
-    <div class="flow-grid">
-      <div class="flow-node"><small>1 · Трафик</small><b>Аватар + 2D-мультики</b><span>1,5-2 ролика/день в IG, Shorts, VK, TG без съёмок Оксаны</span></div>
-      <div class="flow-node"><small>2 · Вход</small><b>Квиз-чек-ап осанки</b><span>Вместо старого PDF: 4 вопроса за 45 сек + кодовое слово</span></div>
-      <div class="flow-node"><small>3 · Миник</small><b>Мини-продукт 2 900 ₽</b><span>Быстрая окупаемость трафика и тест вовлечённости мам</span></div>
-      <div class="flow-node"><small>4 · Дожим (Мес. 2)</small><b>Автовебинарная воронка</b><span>Вечнозелёный эфир Оксана + Г. Темичев на холодный трафик</span></div>
-      <div class="flow-node hi"><small>5 · Флагман + Поддержка</small><b>«Растём ровно» 19 900 ₽</b><span>Нейрокуратор 24/7 внутри курса снимает нагрузку с врачей</span></div>
-    </div>
-  </div>
-
-  <div class="viz-panel" id="ganttPanel">
-    <div class="viz-top">
-      <h3>Диаграмма Ганта на 14 недель (Декабрь - Март)</h3>
-      <div class="viz-tabs">
-        <button type="button" class="vtab on" onclick="filterGantt('all', this)">Все задачи</button>
-        <button type="button" class="vtab" onclick="filterGantt('tech', this)">Сервер и воронка</button>
-        <button type="button" class="vtab" onclick="filterGantt('content', this)">Контент и охваты</button>
-        <button type="button" class="vtab" onclick="filterGantt('scale', this)">Автовебинар и масштаб</button>
-      </div>
-    </div>
-    <div class="gantt-wrap">
-      <div class="gantt-tbl">
-        <div class="gantt-hdr">
-          <div>Этап / Задача</div>
-          <div>Д1</div><div>Д2</div>
-          <div>Я1</div><div>Я2</div><div>Я3</div><div>Я4</div>
-          <div>Ф1</div><div>Ф2</div><div>Ф3</div><div>Ф4</div>
-          <div>М1</div><div>М2</div><div>М3</div><div>М4</div>
-        </div>
-        <div class="gantt-row" data-cat="tech" onclick="showGantt('Недели Д1-Д2: разворачиваем сервер, паспорт детского проекта, подключаем аватара, настраиваем радар и переупаковываем лендинг с июльских дат.')">
-          <div class="gantt-lbl">Сервер, паспорт, переупаковка<small>Декабрь (до НГ)</small></div>
-          <div style="grid-column:2/4"><div class="gantt-bar prep">Д1-Д2</div></div>
-        </div>
-        <div class="gantt-row" data-cat="tech" onclick="showGantt('Недели Д2-Я1: запускаем интерактивный квиз-чек-ап осанки и стоп, связку кодового слова в боте и мини-продукт за 2 900 ₽.')">
-          <div class="gantt-lbl">Квиз, бот и миник 2 900 ₽<small>Старт до НГ</small></div>
-          <div style="grid-column:3/5"><div class="gantt-bar prep">Д2-Я1</div></div>
-        </div>
-        <div class="gantt-row" data-cat="content" onclick="showGantt('Недели Я1-Я4 (работаем в праздники!): выкладываем по 1,5-2 ролика/день (аватар + 2D-мультики), забираем пик телефонов в январе и обучаем сброшенные алгоритмы.')">
-          <div class="gantt-lbl">Разгон @spinku_rovno в НГ<small>Аватар + 2D-мультики</small></div>
-          <div style="grid-column:4/8"><div class="gantt-bar">Янв: разгон с нуля</div></div>
-        </div>
-        <div class="gantt-row" data-cat="tech" onclick="showGantt('Недели Я2-Ф1: подключаем нейрокуратора 24/7 внутрь курса для ответов мамам без перегруза Оксаны и врача Г. Темичева.')">
-          <div class="gantt-lbl">Нейрокуратор 24/7 в курсе<small>Автоматизация кураторства</small></div>
-          <div style="grid-column:5/9"><div class="gantt-bar prep">Внедрение и тесты</div></div>
-        </div>
-        <div class="gantt-row" data-cat="scale" onclick="showGantt('Недели Ф2-Ф4: собираем и запускаем автовебинарную воронку на флагман «Растём ровно» (19 900 ₽) к концу 2-го месяца.')">
-          <div class="gantt-lbl">Сборка и старт автовебинара<small>Конец 2-го месяца</small></div>
-          <div style="grid-column:9/12"><div class="gantt-bar auto">Сборка → Автовеб</div></div>
-        </div>
-        <div class="gantt-row" data-cat="content" onclick="showGantt('Недели Ф1-М4: масштабируем связки-лидеры, замеряем конверсию на каждом шаге, крутим холодный трафик в автовебинар.')">
-          <div class="gantt-lbl">Масштаб охватов и дожим<small>Месяц 2 и Месяц 3</small></div>
-          <div style="grid-column:8/16"><div class="gantt-bar">Поток лидов и автопродажи</div></div>
-        </div>
-        <div class="gantt-row" data-cat="scale" onclick="showGantt('Недели М3-М4: подводим совокупный итог 3 месяцев, передаём готовую систему и переносим её на основной проект школы (@yoga.roggelin и @telo_znaet).')">
-          <div class="gantt-lbl">Итоги и перенос «два зайца»<small>Финал 3-го месяца</small></div>
-          <div style="grid-column:14/16"><div class="gantt-bar auto">Передача</div></div>
-        </div>
-      </div>
-    </div>
-    <div class="gantt-info" id="ganttInfo">Нажмите на любую полосу на диаграмме Ганта, чтобы увидеть конкретный результат этого этапа.</div>
-  </div>
-
-  <div class="proof-grid">
-    <div class="proof-card"><img src="../assets/avatar_frame_15s.jpg" alt="AI-аватар Оксаны"><div class="proof-cap"><b>Формат 1 · AI-аватар</b>Готовый аватар Оксаны работает без съёмочных дней</div></div>
-    <div class="proof-card"><img src="../assets/deti_2d_hero.jpg" alt="Детский 2D-мультфильм про осанку"><div class="proof-cap"><b>Формат 2 · 2D-мультфильм</b>Сериал для детей, чтобы смотрели и повторяли без уговоров</div></div>
-    <div class="proof-card"><img src="../assets/deti_quiz_checkup.jpg" alt="Интерактивный квиз-чекап осанки"><div class="proof-cap"><b>Формат 3 · Квиз-чекап</b>Живая проверка осанки и стоп вместо старого PDF</div></div>
-  </div>
-</section>
-
-<!-- ЭКОНОМИКА И ДЕКОМПОЗИЦИЯ -->
-<section>
-  <span class="kicker">5 · Декомпозиция, математика и юнит-экономика</span>
-  <h2>3 сценария по валовой выручке за 3 месяца (до вычета расходов)</h2>
-  <p class="sub">Показываем грязный доход проекта за 3 месяца в совокупности, чтобы вы видели, как проект зарабатывает и перекрывает вложения даже в пессимистичном сценарии. Целевые чеки: <b>мини-продукт 2 900 ₽</b> + <b>усиленный флагман 19 900 ₽</b>.</p>
-
-  <div class="tbl-wrap"><table>
-    <thead><tr><th>Показатель (совокупно за 3 месяца)</th><th>Пессимистичный</th><th>Реалистичный</th><th>Оптимистичный</th></tr></thead>
-    <tbody>
-      <tr><td>Охваты за 3 месяца (165-180 роликов)</td><td>120 000 (осторожный разгон)</td><td><b>200 000 (разгон + прострелы)</b></td><td>380 000 (прострел в праздники)</td></tr>
-      <tr><td>CR в кодовое слово → активация бота (70-75%)</td><td>1,2% → 1 008 лидов</td><td><b>1,5% → 2 100 лидов</b></td><td>1,8% → 5 130 лидов</td></tr>
-      <tr><td>Покупки мини-продукта (чек 2 900 ₽)</td><td>50 шт. (145 000 ₽)</td><td><b>84 шт. (243 600 ₽)</b></td><td>257 шт. (745 300 ₽)</td></tr>
-      <tr><td>Покупки флагмана «Растём ровно» (чек 19 900 ₽)</td><td>15 шт. (298 500 ₽)</td><td><b>25 шт. (497 500 ₽)</b></td><td>64 шт. (1 273 600 ₽)</td></tr>
-      <tr><td><b>ИТОГО ВАЛОВАЯ ВЫРУЧКА (грязный доход)</b></td><td><b>443 500 ₽</b></td><td><b style="color:#176b4c">741 100 ₽</b></td><td><b style="color:#176b4c">2 018 900 ₽</b></td></tr>
-    </tbody>
-  </table></div>
-
-  <!-- Интерактивные графики сценариев -->
-  <div class="viz-panel">
-    <div class="viz-top">
-      <h3>Динамика выручки по месяцам и структура дохода</h3>
-      <div class="viz-tabs">
-        <button type="button" class="vtab" onclick="setScenario('pess', this)">Пессимистичный (443 500 ₽)</button>
-        <button type="button" class="vtab on" onclick="setScenario('real', this)">Реалистичный (741 100 ₽)</button>
-        <button type="button" class="vtab" onclick="setScenario('opt', this)">Оптимистичный (2 018 900 ₽)</button>
-      </div>
-    </div>
-    <div class="charts-2">
-      <div class="svg-box" id="barChartBox"></div>
-      <div class="svg-box" id="donutBox"></div>
-    </div>
-  </div>
-
-  <!-- Калькулятор -->
-  <div class="calc-box">
+  <!-- HERO -->
+  <div class="hero">
     <div>
-      <h3>Интерактивный расчёт валовой выручки (подвиньте чеки)</h3>
-      <p style="font-size:13.5px;opacity:.88">Расчёт построен на реалистичном сценарии (200 000 охватов совокупно за 3 месяца = 2 100 лидов в боте).</p>
-      <div class="sl-group">
+      <span class="kicker">Запуск с нуля под ключ · 3 месяца · Старт до Нового года</span>
+      <h1>Перезапуск @spinku_rovno и системы продаж курса «Растём ровно»</h1>
+      <p>Аккаунт на стопе с февраля 2026 года, алгоритмы сброшены. Забираем проект под ключ: от переупаковки лендинга и квиза до аватара, 2D-мультиков, нейрокуратора 24/7 и автовебинарной воронки к концу 2-го месяца.</p>
+      <div class="hero-stats">
+        <div class="h-stat"><b>3 месяца</b><span>полный цикл под ключ</span></div>
+        <div class="h-stat"><b>Работаем в НГ</b><span>забираем пик телефонов</span></div>
+        <div class="h-stat"><b>Автовебинар</b><span>к концу 2-го месяца</span></div>
+        <div class="h-stat"><b>4 Excel-модели</b><span>внутри блоков ниже</span></div>
+      </div>
+    </div>
+    <div class="hero-photos">
+      <img src="../assets/oksana-main.jpg" alt="Оксана Роггелин">
+      <img src="../assets/deti_2d_hero.jpg" alt="Детский 2D-формат">
+    </div>
+  </div>
+
+  <!-- 1. ДАНО НА СЕГОДНЯ -->
+  <section id="point-a">
+    <div class="sec-head">
+      <div>
+        <span class="sec-tag">Блок 1 · Дано на сегодня (Точка А)</span>
+        <h2>Сильный продукт с врачом-реабилитологом сейчас на стопе</h2>
+        <p>Фиксируем текущее состояние аккаунта @spinku_rovno и действующего лендинга без лишних домыслов.</p>
+      </div>
+    </div>
+
+    <div class="grid-2">
+      <div class="card rose">
+        <span class="badge rose">Аккаунт @spinku_rovno · на стопе с февраля 2026</span>
+        <h3>Что происходит в Instagram</h3>
+        <div class="bar-row"><span>Подписчики</span><div class="bar-tr"><span class="bar-fl" style="width:24%"></span></div><span class="bar-val">493</span></div>
+        <div class="bar-row"><span>Медиана Reels</span><div class="bar-tr"><span class="bar-fl warn" style="width:9%"></span></div><span class="bar-val">177 просм.</span></div>
+        <div class="bar-row"><span>Лайки / Комм</span><div class="bar-tr"><span class="bar-fl warn" style="width:3%"></span></div><span class="bar-val">0 / 0</span></div>
+        <div class="bar-row"><span>Кодовые слова</span><div class="bar-tr"><span class="bar-fl warn" style="width:2%"></span></div><span class="bar-val">0 в постах</span></div>
+        <p style="margin-top:10px;">Алгоритмы сброшены из-за паузы более 9 месяцев. Посты без кодовых слов и с заходом через сухие диагнозы не получают холодного охвата.</p>
+      </div>
+
+      <div class="card teal">
+        <span class="badge teal">Лендинг и продукт · yoga-roggelin.ru/6shagov-deti</span>
+        <h3>Что есть в продукте уже сейчас</h3>
+        <ul class="clean">
+          <li><b>СИЛЬНЫЙ ВРАЧЕБНЫЙ СТАТУС:</b> 4-недельный курс разработан совместно <b>Оксана Роггелин + врач-реабилитолог Георгий Темичев</b> для детей 2-14 лет.</li>
+          <li><b>УСТАРЕВШАЯ ВОРОНКА:</b> на странице до сих пор стоят летние даты <b>05-07 июля</b> и статичный PDF-гайд «6 ошибок мам».</li>
+          <li><b>ПОДТВЕРЖДЁННЫЙ СПРОС:</b> внутри тёплой базы курс покупают стабильно - продукт рабочий, не хватает холодного трафика и новой воронки.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. ОБЪЁМ РЫНКА И СЕГМЕНТЫ ЦА -->
+  <section id="market">
+    <div class="sec-head">
+      <div>
+        <span class="sec-tag">Блок 2 · Объём рынка в РФ и сегменты ЦА</span>
+        <h2>Масштаб проблемы и 4 конкретных сегмента родителей</h2>
+        <p>Почему холодная аудитория мам ищет решения каждый день и с какими запросами они приходят в поиск.</p>
+      </div>
+    </div>
+
+    <div class="grid-4" style="margin-bottom:18px;">
+      <div class="card"><span class="badge teal">Осанка в РФ</span><div style="font-size:28px;font-weight:800;color:var(--accent);">40-80%</div><p style="margin:6px 0 0;font-size:13.5px;">школьников имеют нарушения осанки и деформации спины (данные Минздрава РФ).</p></div>
+      <div class="card"><span class="badge amber">Подростки</span><div style="font-size:28px;font-weight:800;color:var(--amber);">50%+</div><p style="margin:6px 0 0;font-size:13.5px;">учеников к выпускным классам имеют уже выраженные изменения позвоночника.</p></div>
+      <div class="card"><span class="badge rose">Частота</span><div style="font-size:28px;font-weight:800;color:var(--rose);">ТОП-3</div><p style="margin:6px 0 0;font-size:13.5px;">болезни костно-мышечной системы в тройке самых частых диагнозов у детей.</p></div>
+      <div class="card"><span class="badge indigo">Охват курса</span><div style="font-size:28px;font-weight:800;color:var(--indigo);">2-14 лет</div><p style="margin:6px 0 0;font-size:13.5px;">возрастная линейка программы Оксаны Роггелин и врача Г. Темичева.</p></div>
+    </div>
+
+    <div class="grid-2">
+      <div class="card teal">
+        <span class="badge teal">Сегмент 1 · Дошкольники 2-7 лет</span>
+        <h3>Вальгус, плоскостопие, Х/О-ножки, косолапость</h3>
+        <p>Ребёнок быстро устаёт на прогулке, просится на руки, стирает обувь на одну сторону.</p>
+        <p><b>ЗАПРОС РОДИТЕЛЯ:</b> врачи говорят «перерастёт», а стопы заваливаются сильнее; массажи и стельки дают временный эффект.</p>
+      </div>
+      <div class="card amber">
+        <span class="badge amber">Сегмент 2 · Младшие школьники 7-11 лет</span>
+        <h3>Сутулость, кривая спина, «компьютерная шея»</h3>
+        <p>Сидит за партой и телефоном крючком, торчат лопатки, одно плечо выше другого, жалуется на спину.</p>
+        <p><b>ЗАПРОС РОДИТЕЛЯ:</b> одёргивания «не сиди криво» не работают - нужна игровая система, которую ребёнок делает без слёз.</p>
+      </div>
+      <div class="card rose">
+        <span class="badge rose">Сегмент 3 · Школьники 10-14 лет</span>
+        <h3>Головные боли, утомляемость, сколиоз, плохой сон</h3>
+        <p>Приходит из школы разбитый, болит голова и шея, падает концентрация и успеваемость.</p>
+        <p><b>ЗАПРОС РОДИТЕЛЯ:</b> ищут причину усталости и головных болей, не связывая их с зажимами в шее, спине и тазу.</p>
+      </div>
+      <div class="card indigo">
+        <span class="badge indigo">Сегмент 4 · Дети 4-10 лет со слабым корсетом</span>
+        <h3>Торчащий живот при худом теле, дыхание и речь</h3>
+        <p>Ребёнок худой, но живот вываливается вперёд (гиперлордоз), быстро устаёт, бывают сложности с речью.</p>
+        <p><b>ЗАПРОС РОДИТЕЛЯ:</b> «вроде не толстый, а живот торчит и спина колесом - с чего начать дома?»</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. АНАЛИЗ КОНКУРЕНТОВ -->
+  <section id="competitors">
+    <div class="sec-head">
+      <div>
+        <span class="sec-tag">Блок 3 · Анализ конкурентов (с фото и Excel)</span>
+        <h2>Топ игроков ниши: фото, сильные/слабые стороны и карта позиционирования</h2>
+        <p>Реальный срез рынка детской осанки и стоп: забираем лучшие механики и бьём за счёт врача, квиза и автовебинара.</p>
+      </div>
+    </div>
+
+    <!-- Карточки с реальными фото -->
+    <div class="comp-grid">
+      <div class="comp-card">
+        <div class="comp-head">
+          <img src="../assets/comp_krauze.jpg" alt="Юлия Краузе">
+          <div><b>Юлия Краузе (Блюм)</b><span>osanka-rebenka.ru · КМН, стаж 18+ лет</span></div>
+        </div>
+        <div class="comp-body">
+          <div><span class="comp-tag str">Сильное</span>Короткие домашние тесты-узнавания в Reels + трипваер «3 курса по цене 1».</div>
+          <div><span class="comp-tag weak">Слабое</span>Низкие чеки в записи (1 900 - 7 490 ₽), нет нейрокуратора 24/7 и автовебинара.</div>
+        </div>
+      </div>
+
+      <div class="comp-card">
+        <div class="comp-head">
+          <img src="../assets/comp_dvizgenie_deti.jpg" alt="Движение Дети">
+          <div><b>Движение Дети</b><span>@dvizgenie_deti · 1,25M подписчиков</span></div>
+        </div>
+        <div class="comp-body">
+          <div><span class="comp-tag str">Сильное</span>Огромный виральный охват за счёт простых игровых упражнений для детей.</div>
+          <div><span class="comp-tag weak">Слабое</span>Широкий трафик без глубокого врачебного протокола и точной квиз-диагностики.</div>
+        </div>
+      </div>
+
+      <div class="comp-card">
+        <div class="comp-head">
+          <img src="../assets/comp_sonyastretch.jpg" alt="Соня Стретч">
+          <div><b>Соня Стретч</b><span>@sonyastretch · Игровые марафоны</span></div>
+        </div>
+        <div class="comp-body">
+          <div><span class="comp-tag str">Сильное</span>Формат «мама + ребёнок» в сказках и играх - высокая досматриваемость роликов.</div>
+          <div><span class="comp-tag weak">Слабое</span>Фитнес-подход без врача-реабилитолога и среднего чека 19 900 ₽.</div>
+        </div>
+      </div>
+
+      <div class="comp-card our">
+        <div class="comp-head">
+          <img src="../assets/oksana-main.jpg" alt="Оксана Роггелин">
+          <div><b>@spinku_rovno (Наша цель)</b><span>Оксана Роггелин + врач Г. Темичев</span></div>
+        </div>
+        <div class="comp-body">
+          <div><span class="comp-tag str">Чем бьём</span>Врачебный статус + квиз-чекап + 2D-мультики + нейрокуратор 24/7 + автовебинар.</div>
+          <div><span class="comp-tag str">Экономика</span>Миник 2 900 ₽ окупает трафик, автовебинар продаёт флагман за 19 900 ₽.</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Сравнительная таблица -->
+    <div class="tbl-scroll" style="margin-bottom:20px;">
+      <table>
+        <thead>
+          <tr><th>Игрок рынка</th><th>Продукты и чеки</th><th>Воронка</th><th>Сильное / Слабое</th><th>Что внедряем у нас</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><b>Юлия Краузе</b></td><td>1 900 - 7 490 ₽</td><td>Reels-тест → трипваер → апселл</td><td>Сильные тесты-узнавания / низкий чек</td><td>Берём тесты, поднимаем чек до 19 900 ₽</td></tr>
+          <tr><td><b>@dvizgenie_deti</b></td><td>Массовые марафоны</td><td>Виральные Reels → подписка</td><td>Огромный охват 1,25M / нет глубины</td><td>Берём виральные детские связки + 2D</td></tr>
+          <tr><td><b>Комплексные школы</b></td><td>14 900 - 24 900 ₽</td><td>Фото-диагностика → вебинар</td><td>Высокий чек / ручные кураторы</td><td>Ставим квиз + нейрокуратора 24/7</td></tr>
+          <tr><td><b>Соня Стретч</b></td><td>3 000 - 9 900 ₽</td><td>Игровые челленджи мама+ребёнок</td><td>Вовлечение детей / нет ортопедии</td><td>Добавляем 2D-сериал с врачебной базой</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- Карта позиционирования с явной подсказкой -->
+    <div class="card">
+      <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;margin-bottom:14px;">
         <div>
-          <div class="sl-row"><span>Чек мини-продукта:</span><b id="vMini">2 900 ₽</b></div>
+          <h3 style="margin:0 0 4px;">Карта позиционирования: средний чек vs глубина воронки</h3>
+          <p style="margin:0;font-size:13.5px;color:var(--accent);font-weight:800;">👇 НАЖМИТЕ НА ЛЮБОЙ КРУЖОК НА ГРАФИКЕ ИЛИ КНОПКУ ИГРОКА — РАЗБОР ВНИЗУ ОБНОВИТСЯ:</p>
+        </div>
+        <div class="seg-bar" id="compBtns">
+          <button type="button" class="seg-btn" onclick="pickComp(0, this)">Реабилитологи</button>
+          <button type="button" class="seg-btn" onclick="pickComp(1, this)">Ю. Краузе</button>
+          <button type="button" class="seg-btn" onclick="pickComp(2, this)">Комплексные школы</button>
+          <button type="button" class="seg-btn active" onclick="pickComp(3, this)">@spinku_rovno (Мы)</button>
+        </div>
+      </div>
+      <div style="height:260px;"><canvas id="compChart"></canvas></div>
+      <div class="dark-callout" id="compCallout">
+        <b>Выбрано: @spinku_rovno (Целевая позиция)</b>
+        Дуэт Оксана + врач-реабилитолог Г. Темичев (чек 19 900 ₽) + миник 2 900 ₽ + квиз на входе + нейрокуратор 24/7 + автовебинар во 2-м месяце.
+      </div>
+    </div>
+
+    <div class="btn-row">
+      <a class="btn btn-primary" href="files/16-konkurenty-deti.xlsx" download>📊 Скачать Excel: Анализ конкурентов (2 листа, .xlsx) ↓</a>
+    </div>
+  </section>
+
+  <!-- 4. ЧТО КОНКРЕТНО ДЕЛАЕМ -->
+  <section id="system">
+    <div class="sec-head">
+      <div>
+        <span class="sec-tag">Блок 4 · Что конкретно делаем и визуал форматов</span>
+        <h2>5 инструментов запуска: контент, квиз, нейрокуратор и автовебинар</h2>
+        <p>Чёткий список работ под ключ без участия Оксаны в съёмках.</p>
+      </div>
+    </div>
+
+    <div class="grid-3" style="margin-bottom:18px;">
+      <div class="vis-card">
+        <img src="../assets/avatar_frame_15s.jpg" alt="AI-аватар Оксаны">
+        <div class="vis-card-body">
+          <h3>1. АВАТАР ОКСАНЫ + КОНВЕЙЕР</h3>
+          <p><b>ЧТО ДЕЛАЕМ:</b> выпускаем по 1,5-2 ролика в день в IG, Shorts, VK и TG с готовым AI-аватаром Оксаны. Без съёмочных дней - всё собирается на сервере.</p>
+        </div>
+      </div>
+
+      <div class="vis-card">
+        <img src="../assets/deti_2d_hero.jpg" alt="2D-мультфильмы">
+        <div class="vis-card-body">
+          <h3>2. 2D-МУЛЬТИКИ ДЛЯ ДЕТЕЙ</h3>
+          <p><b>ЧТО ДЕЛАЕМ:</b> создаём сериал с 2D-персонажем про осанку и стопы. Дети смотрят и повторяют упражнения сами, родители активно сохраняют и пересылают.</p>
+        </div>
+      </div>
+
+      <div class="vis-card">
+        <img src="../assets/deti_quiz_checkup.jpg" alt="Интерактивный квиз-чекап">
+        <div class="vis-card-body">
+          <h3>3. ИНТЕРАКТИВНЫЙ КВИЗ-ЧЕКАП</h3>
+          <p><b>ЧТО ДЕЛАЕМ:</b> меняем старый PDF на 4-шаговый квиз осанки и стоп за 45 сек. Сразу выдаёт разбор родителю и переводит в миник 2 900 ₽.</p>
+          <div class="quiz-demo">
+            <div class="quiz-q">Демо шага квиза: что замечаете у ребёнка чаще?</div>
+            <div class="quiz-opts">
+              <button type="button" class="q-opt" onclick="pickQuiz(this, 'Показываем тест на вальгус и переводим на блок «Стопы 2-7 лет» + миник 2 900 ₽')">Стирает обувь набок</button>
+              <button type="button" class="q-opt" onclick="pickQuiz(this, 'Показываем карту сутулости и ведём на автовебинар с врачом Г. Темичевым')">Сидит крючком</button>
+            </div>
+            <div class="quiz-ans" id="quizAns"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="grid-2">
+      <div class="card teal">
+        <span class="badge teal">4. Поддержка внутри курса</span>
+        <h3>НЕЙРОКУРАТОР 24/7</h3>
+        <p><b>ЧТО ДЕЛАЕМ:</b> подключаем обученного ИИ-куратора внутрь курса «Растём ровно». Мамы получают ответы по технике и графику в любое время суток без перегруза Оксаны и врача.</p>
+      </div>
+      <div class="card indigo">
+        <span class="badge indigo">5. Продажи флагмана на автомате</span>
+        <h3>АВТОВЕБИНАРНАЯ ВОРОНКА (КОНЕЦ 2-ГО МЕСЯЦА)</h3>
+        <p><b>ЧТО ДЕЛАЕМ:</b> собираем вечнозелёный автовебинар «Оксана + врач Г. Темичев», на который стекается весь холодный трафик после разгона в январе и дожимается до оплаты 19 900 ₽.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. ДИАГРАММА ГАНТА -->
+  <section id="gantt">
+    <div class="sec-head">
+      <div>
+        <span class="sec-tag">Блок 5 · График запуска (Гант на 14 недель)</span>
+        <h2>Понедельный план работ: от старта до автовебинара и передачи актива</h2>
+        <p>Работаем в новогодние праздники, пока конкуренты стоят, и выводим проект на автопродажи ко 2-му месяцу.</p>
+      </div>
+    </div>
+
+    <div class="kg-legend">
+      <span><i style="background:#18181b"></i>Подготовка и техничка (Декабрь)</span>
+      <span><i style="background:#0f766e"></i>Разгон трафика и охватов</span>
+      <span><i style="background:#b45309"></i>Автовебинар и передача актива</span>
+    </div>
+
+    <div class="kg-box">
+      <div class="kg-grid">
+        <div class="kg-hd" style="text-align:left;padding-left:12px;">Этап / Поток</div>
+        <div class="kg-hd"><b>Д1</b>дек</div><div class="kg-hd"><b>Д2</b>дек</div>
+        <div class="kg-hd"><b>Я1</b>НГ</div><div class="kg-hd"><b>Я2</b>янв</div><div class="kg-hd"><b>Я3</b>янв</div><div class="kg-hd"><b>Я4</b>янв</div>
+        <div class="kg-hd"><b>Ф1</b>фев</div><div class="kg-hd"><b>Ф2</b>фев</div><div class="kg-hd"><b>Ф3</b>фев</div><div class="kg-hd"><b>Ф4</b>фев</div>
+        <div class="kg-hd"><b>М1</b>мар</div><div class="kg-hd"><b>М2</b>мар</div><div class="kg-hd"><b>М3</b>мар</div><div class="kg-hd"><b>М4</b>мар</div>
+
+        <div class="kg-lbl" onclick="showGanttNote('Д1-Д2: сервер, паспорт детского проекта, аватары, переупаковка лендинга с июльских дат.')"><i style="background:#18181b"></i>Сервер + Лендинг</div>
+        <div class="kg-bar" style="grid-column:2/4;background:#18181b;" onclick="showGanttNote('Д1-Д2: сервер, паспорт детского проекта, аватары, переупаковка лендинга с июльских дат.')">Д1-Д2</div>
+        <div class="kg-cell" style="grid-column:4/16"></div>
+
+        <div class="kg-lbl" onclick="showGanttNote('Д2-Я1: квиз-чекап осанки, связка кодового слова в боте и мини-продукт за 2 900 ₽.')"><i style="background:#18181b"></i>Квиз + Миник 2 900 ₽</div>
+        <div class="kg-cell"></div>
+        <div class="kg-bar" style="grid-column:3/5;background:#18181b;" onclick="showGanttNote('Д2-Я1: квиз-чекап осанки, связка кодового слова в боте и мини-продукт за 2 900 ₽.')">Квиз + Бот</div>
+        <div class="kg-cell" style="grid-column:5/16"></div>
+
+        <div class="kg-lbl" onclick="showGanttNote('Я1-Я4 (включая праздники!): 1,5-2 ролика/день (аватар + 2D-мультики), забираем пик телефонов и разгоняем алгоритмы.')"><i style="background:#0f766e"></i>Разгон в праздники</div>
+        <div class="kg-cell" style="grid-column:2/4"></div>
+        <div class="kg-bar" style="grid-column:4/8;background:#0f766e;" onclick="showGanttNote('Я1-Я4 (включая праздники!): 1,5-2 ролика/день (аватар + 2D-мультики), забираем пик телефонов и разгоняем алгоритмы.')">Январь: разгон охватов с нуля</div>
+        <div class="kg-cell" style="grid-column:8/16"></div>
+
+        <div class="kg-lbl" onclick="showGanttNote('Я2-Ф1: внедрение и настройка нейрокуратора 24/7 внутрь курса для ответов мамам.')"><i style="background:#0f766e"></i>Нейрокуратор 24/7</div>
+        <div class="kg-cell" style="grid-column:2/5"></div>
+        <div class="kg-bar" style="grid-column:5/9;background:#0f766e;" onclick="showGanttNote('Я2-Ф1: внедрение и настройка нейрокуратора 24/7 внутрь курса для ответов мамам.')">Обучение и тест в курсе</div>
+        <div class="kg-cell" style="grid-column:9/16"></div>
+
+        <div class="kg-lbl" onclick="showGanttNote('Ф2-Ф4: сборка и запуск автовебинарной воронки на флагман 19 900 ₽ к концу 2-го месяца.')"><i style="background:#b45309"></i>Автовебинар</div>
+        <div class="kg-cell" style="grid-column:2/9"></div>
+        <div class="kg-bar" style="grid-column:9/12;background:#b45309;" onclick="showGanttNote('Ф2-Ф4: сборка и запуск автовебинарной воронки на флагман 19 900 ₽ к концу 2-го месяца.')">Сборка и старт (М2)</div>
+        <div class="kg-cell" style="grid-column:12/16"></div>
+
+        <div class="kg-lbl" onclick="showGanttNote('Ф1-М4: масштабирование связок-лидеров, дожим базы и передача работающей системы на основной проект («два зайца»).')"><i style="background:#b45309"></i>Масштаб + Передача</div>
+        <div class="kg-cell" style="grid-column:2/8"></div>
+        <div class="kg-bar" style="grid-column:8/16;background:#0f766e;" onclick="showGanttNote('Ф1-М4: масштабирование связок-лидеров, дожим базы и передача работающей системы на основной проект («два зайца»).')">Системный трафик, автопродажи и перенос на основу</div>
+      </div>
+    </div>
+    <div class="dark-callout" id="ganttNote">
+      <b>Детали этапа (нажмите на любую строку на диаграмме выше)</b>
+      Старт в декабре позволяет не терять новогодние праздники, а к концу февраля перевести весь поток на вечнозелёный автовебинар.
+    </div>
+  </section>
+
+  <!-- 6. ЭКОНОМИКА, ГРАФИКИ И EXCEL -->
+  <section id="economy">
+    <div class="sec-head">
+      <div>
+        <span class="sec-tag">Блок 6 · 3 сценария выручки, графики и Excel</span>
+        <h2>Декомпозиция валовой выручки за 3 месяца (до вычета расходов)</h2>
+        <p>Целевые чеки: <b>мини-продукт 2 900 ₽</b> + <b>усиленный флагман «Растём ровно» 19 900 ₽</b>.</p>
+      </div>
+    </div>
+
+    <div class="tbl-scroll" style="margin-bottom:20px;">
+      <table>
+        <thead>
+          <tr><th>Показатель за 3 месяца</th><th class="num">Пессимистичный</th><th class="num">Реалистичный</th><th class="num">Оптимистичный</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Охваты за 3 месяца (165-180 роликов)</td><td class="num">120 000</td><td class="num pos">200 000</td><td class="num">380 000</td></tr>
+          <tr><td>Лиды в боте (CR 1,2% - 1,8% → активация 70-75%)</td><td class="num">1 008</td><td class="num pos">2 100</td><td class="num">5 130</td></tr>
+          <tr><td>Продажи мини-продукта (чек 2 900 ₽)</td><td class="num">50 шт. (145 000 ₽)</td><td class="num pos">84 шт. (243 600 ₽)</td><td class="num">257 шт. (745 300 ₽)</td></tr>
+          <tr><td>Продажи флагмана «Растём ровно» (чек 19 900 ₽)</td><td class="num">15 шт. (298 500 ₽)</td><td class="num pos">25 шт. (497 500 ₽)</td><td class="num">64 шт. (1 273 600 ₽)</td></tr>
+          <tr><td><b>ИТОГО ВАЛОВАЯ ВЫРУЧКА (грязный доход)</b></td><td class="num"><b>443 500 ₽</b></td><td class="num pos" style="font-size:16px;">741 100 ₽</td><td class="num pos" style="font-size:16px;">2 018 900 ₽</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- Графики Chart.js -->
+    <div class="card">
+      <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;margin-bottom:14px;">
+        <h3 style="margin:0;">Интерактивные графики выручки по месяцам и структуре</h3>
+        <div class="seg-bar">
+          <button type="button" class="seg-btn" onclick="setSc('pess', this)">Пессимистичный (443 500 ₽)</button>
+          <button type="button" class="seg-btn active" onclick="setSc('real', this)">Реалистичный (741 100 ₽)</button>
+          <button type="button" class="seg-btn" onclick="setSc('opt', this)">Оптимистичный (2 018 900 ₽)</button>
+        </div>
+      </div>
+      <div class="grid-2">
+        <div style="height:240px;"><canvas id="revBarChart"></canvas></div>
+        <div style="height:240px;"><canvas id="revDonutChart"></canvas></div>
+      </div>
+    </div>
+
+    <!-- Калькулятор -->
+    <div class="calc-box">
+      <h3 style="margin:0 0 6px;color:#5eead4;">Интерактивный калькулятор чеков (на базе 200 000 охватов)</h3>
+      <p style="margin:0 0 16px;font-size:14px;color:#d4d4d8;">Подвигайте ползунки, чтобы увидеть, как меняется валовая выручка за 3 месяца.</p>
+      <div class="calc-grid">
+        <div class="slider-row">
+          <label><span>Чек мини-продукта:</span><b id="vMini">2 900 ₽</b></label>
           <input type="range" id="rMini" min="1500" max="5900" step="200" value="2900">
         </div>
-        <div>
-          <div class="sl-row"><span>Чек усиленного флагмана «Растём ровно»:</span><b id="vFlag">19 900 ₽</b></div>
+        <div class="slider-row">
+          <label><span>Чек флагмана «Растём ровно»:</span><b id="vFlag">19 900 ₽</b></label>
           <input type="range" id="rFlag" min="9900" max="34900" step="1000" value="19900">
         </div>
       </div>
+      <div class="calc-res">
+        <div><b id="oMini">243 600 ₽</b><span>Миники (84 шт.)</span></div>
+        <div><b id="oFlag">497 500 ₽</b><span>Флагман (25 шт.)</span></div>
+        <div><b id="oTot">741 100 ₽</b><span>Итого валовая выручка</span></div>
+      </div>
     </div>
-    <div class="calc-out">
-      <div class="co-tile"><small>Выручка с миников (84 шт.)</small><b id="oMini">243 600 ₽</b></div>
-      <div class="co-tile"><small>Выручка с флагмана (25 шт.)</small><b id="oFlag">497 500 ₽</b></div>
-      <div class="co-tile hi" style="grid-column:1/-1"><small>Совокупная валовая выручка за 3 мес. (до вычета расходов)</small><b id="oTot">741 100 ₽</b></div>
+
+    <div class="btn-row">
+      <a class="btn btn-primary" href="files/00-biznes-plan-deti.xlsx" download>📊 Скачать Excel: Бизнес-план (3 листа) ↓</a>
+      <a class="btn btn-indigo" href="files/01-unit-ekonomika-deti.xlsx" download>📊 Скачать Excel: Юнит-экономика (3 листа) ↓</a>
+      <a class="btn btn-amber" href="files/05-dekompoziciya-deti.xlsx" download>📊 Скачать Excel: Декомпозиция от цели ↓</a>
     </div>
-  </div>
+  </section>
 
-  <div class="tv-grid">
-    <div class="tv solid"><span class="tv-badge">Твёрдо · За что отвечаем на 100%</span><ul><li>Переупаковка аккаунта, лендинга и продуктовой линейки до НГ + работа в праздники.</li><li>Квиз-чек-ап, миник, нейрокуратор 24/7, автовебинарная воронка к концу 2-го месяца, ведение всех соцсетей 3 месяца под ключ и отчётность.</li></ul></div>
-    <div class="tv var"><span class="tv-badge">Гипотезы · Что замеряем по факту</span><ul><li>Скорость выхода @spinku_rovno со 177 просмотров после сброса алгоритмов.</li><li>Точная конверсия холодных мам в миник и в автовебинарную воронку (замер с 1-й недели).</li></ul></div>
-  </div>
-</section>
-
-<!-- EXCEL ДОКУМЕНТЫ -->
-<section>
-  <span class="kicker">6 · Финансовые модели и шаблоны (можно скачать)</span>
-  <h2>Все расчёты в многолистных Excel-шаблонах с формулами и дашбордами</h2>
-  <div class="xlsx-grid">
-    <a class="x-btn" href="files/00-biznes-plan-deti.xlsx" download><div><b>00. Бизнес-план (3 листа)</b><span>План на 2027 год, детальный бюджет (сервер, аватар, нейрокуратор), каналы</span></div><span class="dl">Скачать .xlsx ↓</span></a>
-    <a class="x-btn" href="files/01-unit-ekonomika-deti.xlsx" download><div><b>01. Юнит-экономика (3 листа)</b><span>CPL, CAC, LTV, ROMI + 4 сценария за 3 мес. + помесячный план</span></div><span class="dl">Скачать .xlsx ↓</span></a>
-    <a class="x-btn" href="files/05-dekompoziciya-deti.xlsx" download><div><b>05. Декомпозиция от цели</b><span>Обратная воронка от выручки к охватам и лидам по 4 сценариям</span></div><span class="dl">Скачать .xlsx ↓</span></a>
-    <a class="x-btn" href="files/16-konkurenty-deti.xlsx" download><div><b>16. Анализ конкурентов (2 листа)</b><span>Юлия Краузе, комплексные школы и др. + автоматический дашборд «Итог»</span></div><span class="dl">Скачать .xlsx ↓</span></a>
-  </div>
-</section>
-
-<!-- УСЛОВИЯ -->
-<section class="offer-box">
-  <div>
-    <span class="kicker" style="background:rgba(42,157,116,.24);color:#7ef5c5;border-color:rgba(126,245,197,.4)">Итог и условия старта</span>
-    <h2 style="margin-top:8px">Целый отдел под ключ на 3 месяца по цене ниже 1 месяца найма</h2>
-    <p style="font-size:14px;opacity:.92;margin-top:10px">Собрать такой же цикл с нуля через штат или подрядчиков (стратег, сценарист, дизайнер, монтажёр, техспец по квизам/ботам/автовебу, выкладка и аналитик) стоит на рынке <b>от 900 000 до 1 500 000 ₽ за 3 месяца</b>, плюс недели на подбор и контроль.</p>
-    <p style="font-size:14px;opacity:.92;margin-top:8px">Мы закрываем весь этот объём вдвоём на нашей операционной системе - стартуем до Нового года, работаем в праздники и отдаём вам готовый, разогнанный проект.</p>
-    <p style="font-size:14px;color:#7ef5c5;font-weight:700;margin-top:8px">Бонус «два в одном»: развёрнутая операционная система остаётся у вас - на ней же можно подключить паспорт основного проекта школы и забрать все движки и скиллы в @yoga.roggelin и @telo_znaet.</p>
-  </div>
-  <div class="pay-steps">
-    <div class="ps"><span>Старт до НГ + Мес. 1 (система, сервер, квиз, бот)</span><b>150 000 ₽</b></div>
-    <div class="ps"><span>Месяц 2 (Февраль · автовебинар и прострелы)</span><b>100 000 ₽</b></div>
-    <div class="ps"><span>Месяц 3 (Март · ведение и передача актива)</span><b>100 000 ₽</b></div>
-    <div class="ps" style="background:rgba(42,157,116,.24);border-color:rgba(126,245,197,.45)"><span>Единым платежом до НГ (вместо 350 000 ₽)</span><b>300 000 ₽</b></div>
-  </div>
-</section>
-
-<footer class="src">
-  <p>Источники: выгрузка @spinku_rovno через Apify (17.12.2026), разбор лендинга yoga-roggelin.ru/6shagov-deti, статистика Минздрава РФ и клинических осмотров школьников, открытый срез конкурентов (Юлия Краузе «Биомеханика.Дети», osankadetyam.com, osankadeti.com и др.).</p>
-</footer>
+  <!-- 7. УСЛОВИЯ СТАРТА -->
+  <section id="offer" class="offer-box">
+    <div>
+      <span class="kicker">Блок 7 · Итог и условия старта</span>
+      <h2 style="color:#fff;margin:0 0 12px;">Целый отдел под ключ на 3 месяца по цене ниже 1 месяца найма</h2>
+      <p style="color:#e4e4e7;font-size:15px;">Нанять такую же команду (стратег, сценарист, дизайнер, монтажёр, техспец по квизам/ботам/автовебу, выкладка, аналитик) стоит <b>900 000 - 1 500 000 ₽ за 3 месяца</b>.</p>
+      <p style="color:#5eead4;font-weight:700;font-size:15px;margin-top:10px;">БОНУС «ДВА В ОДНОМ»: развёрнутая операционная система остаётся у вас - на ней же подключается основной проект (@yoga.roggelin и @telo_znaet).</p>
+    </div>
+    <div>
+      <div class="ps"><span>Старт до НГ + Мес. 1 (система, сервер, квиз, бот)</span><b>150 000 ₽</b></div>
+      <div class="ps"><span>Месяц 2 (Февраль · автовебинар и прострелы)</span><b>100 000 ₽</b></div>
+      <div class="ps"><span>Месяц 3 (Март · ведение и передача актива)</span><b>100 000 ₽</b></div>
+      <div class="ps" style="background:rgba(15,118,110,0.35);border-color:#5eead4;"><span>Единым платежом до НГ (вместо 350 000 ₽)</span><b>300 000 ₽</b></div>
+    </div>
+  </section>
 
 </div>
 
 <script>
-const bar = document.getElementById('progressTop');
-window.addEventListener('scroll', () => {
-  const h = document.documentElement.scrollHeight - window.innerHeight;
-  bar.style.width = h > 0 ? Math.min(100, (window.scrollY / h) * 100) + '%' : '0%';
-}, { passive: true });
+// Quiz mini demo
+function pickQuiz(btn, msg) {
+  btn.parentElement.querySelectorAll('.q-opt').forEach(b => b.classList.remove('picked'));
+  btn.classList.add('picked');
+  const ans = document.getElementById('quizAns');
+  ans.style.display = 'block';
+  ans.textContent = '→ Результат квиза: ' + msg;
+}
 
-const rMini = document.getElementById('rMini');
-const rFlag = document.getElementById('rFlag');
+// Gantt note
+function showGanttNote(txt) {
+  document.getElementById('ganttNote').innerHTML = '<b>Детали выбранного этапа</b>' + txt;
+}
+
+// Competitor Chart.js Bubble
+const compDetails = [
+  { title: 'Локальные реабилитологи IG', desc: 'Чек 1 500 - 4 900 ₽. Заходят через кодовое слово в Директ, но нет квиза, нейрокуратора и автовебинаров - трафик не дожимается.' },
+  { title: 'Юлия Краузе (Блюм)', desc: 'Чеки 1 900 - 7 490 ₽. Сильные домашние тесты-узнавания и трипваер, но нет врача-реабилитолога в паре и нейрокуратора 24/7.' },
+  { title: 'Комплексные школы (osankadetyam и др.)', desc: 'Чек 14 900 - 24 900 ₽ за счёт врачей и ручной проверки видео кураторами. Высокая нагрузка на команду.' },
+  { title: '@spinku_rovno (Наша целевая позиция)', desc: 'Дуэт Оксана + врач Г. Темичев (чек 19 900 ₽) + миник 2 900 ₽ + квиз + нейрокуратор 24/7 + автовебинар во 2-м месяце.' }
+];
+function pickComp(idx, btn) {
+  const btns = document.querySelectorAll('#compBtns .seg-btn');
+  btns.forEach(b => b.classList.remove('active'));
+  if (btn) btn.classList.add('active');
+  else if (btns[idx]) btns[idx].classList.add('active');
+  document.getElementById('compCallout').innerHTML = '<b>Выбрано: ' + compDetails[idx].title + '</b>' + compDetails[idx].desc;
+}
+
+new Chart(document.getElementById('compChart'), {
+  type: 'bubble',
+  data: {
+    datasets: [
+      { label: 'Реабилитологи IG', data: [{ x: 20, y: 3200, r: 12 }], backgroundColor: '#94a3b8' },
+      { label: 'Ю. Краузе', data: [{ x: 45, y: 5500, r: 18 }], backgroundColor: '#3f3f46' },
+      { label: 'Комплексные школы', data: [{ x: 68, y: 19900, r: 20 }], backgroundColor: '#b45309' },
+      { label: '@spinku_rovno (Мы)', data: [{ x: 92, y: 19900, r: 26 }], backgroundColor: '#0f766e' }
+    ]
+  },
+  options: {
+    responsive: true, maintainAspectRatio: false,
+    onClick: (e, els) => { if (els.length) pickComp(els[0].datasetIndex); },
+    plugins: {
+      legend: { position: 'bottom', labels: { font: { weight: 'bold' } } },
+      tooltip: { callbacks: { label: c => c.dataset.label + ': средний чек ~' + c.raw.y.toLocaleString('ru-RU') + ' ₽' } }
+    },
+    scales: {
+      x: { min: 0, max: 105, title: { display: true, text: 'Глубина автоматизации воронки (от гайда к автовебу + нейрокуратору) →' } },
+      y: { min: 0, max: 26000, title: { display: true, text: 'Средний чек (₽)' } }
+    }
+  }
+});
+
+// Revenue Bar + Donut Chart.js
+const scData = {
+  pess: { m: [68500, 145000, 230000], mini: 145000, flag: 298500 },
+  real: { m: [112000, 245000, 384100], mini: 243600, flag: 497500 },
+  opt:  { m: [320000, 680000, 1018900], mini: 745300, flag: 1273600 }
+};
+
+const barChart = new Chart(document.getElementById('revBarChart'), {
+  type: 'bar',
+  data: {
+    labels: ['Месяц 1 (Разгон)', 'Месяц 2 (Автовеб)', 'Месяц 3 (Масштаб)'],
+    datasets: [{ label: 'Валовая выручка (₽)', data: scData.real.m, backgroundColor: ['#52525b', '#18181b', '#0f766e'], borderRadius: 8 }]
+  },
+  options: { responsive: true, maintainAspectRatio: false, plugins: { legend: { display: false } } }
+});
+
+const donutChart = new Chart(document.getElementById('revDonutChart'), {
+  type: 'doughnut',
+  data: {
+    labels: ['Флагман (19 900 ₽)', 'Миник (2 900 ₽)'],
+    datasets: [{ data: [scData.real.flag, scData.real.mini], backgroundColor: ['#0f766e', '#18181b'], borderWidth: 0 }]
+  },
+  options: { responsive: true, maintainAspectRatio: false, plugins: { legend: { position: 'bottom' } } }
+});
+
+function setSc(key, btn) {
+  btn.parentElement.querySelectorAll('.seg-btn').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  barChart.data.datasets[0].data = scData[key].m;
+  barChart.update();
+  donutChart.data.datasets[0].data = [scData[key].flag, scData[key].mini];
+  donutChart.update();
+}
+
+// Calculator
+const rMini = document.getElementById('rMini'), rFlag = document.getElementById('rFlag');
 function updCalc() {
-  const cm = parseInt(rMini.value, 10);
-  const cf = parseInt(rFlag.value, 10);
-  const revM = 84 * cm;
-  const revF = 25 * cf;
-  const tot = revM + revF;
+  const cm = parseInt(rMini.value, 10), cf = parseInt(rFlag.value, 10);
+  const rm = 84 * cm, rf = 25 * cf;
   document.getElementById('vMini').textContent = cm.toLocaleString('ru-RU') + ' ₽';
   document.getElementById('vFlag').textContent = cf.toLocaleString('ru-RU') + ' ₽';
-  document.getElementById('oMini').textContent = revM.toLocaleString('ru-RU') + ' ₽';
-  document.getElementById('oFlag').textContent = revF.toLocaleString('ru-RU') + ' ₽';
-  document.getElementById('oTot').textContent = tot.toLocaleString('ru-RU') + ' ₽';
+  document.getElementById('oMini').textContent = rm.toLocaleString('ru-RU') + ' ₽';
+  document.getElementById('oFlag').textContent = rf.toLocaleString('ru-RU') + ' ₽';
+  document.getElementById('oTot').textContent = (rm + rf).toLocaleString('ru-RU') + ' ₽';
 }
 rMini.addEventListener('input', updCalc);
 rFlag.addEventListener('input', updCalc);
 updCalc();
-
-function showComp(txt, btn) {
-  document.getElementById('compInfo').textContent = txt;
-  if (btn) {
-    btn.parentElement.querySelectorAll('.vtab').forEach(b => b.classList.remove('on'));
-    btn.classList.add('on');
-  }
-}
-function showGantt(txt) {
-  document.getElementById('ganttInfo').textContent = txt;
-}
-function filterGantt(cat, btn) {
-  btn.parentElement.querySelectorAll('.vtab').forEach(b => b.classList.remove('on'));
-  btn.classList.add('on');
-  document.querySelectorAll('#ganttPanel .gantt-row').forEach(r => {
-    r.style.display = (cat === 'all' || r.dataset.cat === cat) ? 'grid' : 'none';
-  });
-}
-
-const scenarios = {
-  pess: { name: 'Пессимистичный', m: [68500, 145000, 230000], mini: 145000, flag: 298500, tot: 443500, reach: '120 000 охватов' },
-  real: { name: 'Реалистичный', m: [112000, 245000, 384100], mini: 243600, flag: 497500, tot: 741100, reach: '200 000 охватов' },
-  opt:  { name: 'Оптимистичный', m: [320000, 680000, 1018900], mini: 745300, flag: 1273600, tot: 2018900, reach: '380 000 охватов' }
-};
-
-function setScenario(key, btn) {
-  if (btn) {
-    btn.parentElement.querySelectorAll('.vtab').forEach(b => b.classList.remove('on'));
-    btn.classList.add('on');
-  }
-  const s = scenarios[key];
-  const maxVal = Math.max(...s.m);
-  const labels = ['Месяц 1 (Янв · Разгон)', 'Месяц 2 (Фев · Автовеб)', 'Месяц 3 (Мар · Масштаб)'];
-  const colors = ['#495163', '#2c313b', '#1f8a65'];
-  let barsSvg = `<svg viewBox="0 0 460 220" xmlns="http://www.w3.org/2000/svg" style="font-family:Montserrat,sans-serif">
-    <rect x="0" y="0" width="460" height="220" rx="14" fill="#f7f8fa"/>
-    <text x="18" y="26" font-size="12" font-weight="800" fill="#16181d">Рост валовой выручки по месяцам (${s.reach})</text>`;
-  s.m.forEach((val, i) => {
-    const h = Math.max(24, Math.round((val / maxVal) * 120));
-    const x = 36 + i * 140;
-    const y = 175 - h;
-    barsSvg += `<rect x="${x}" y="${y}" width="88" height="${h}" rx="10" fill="${colors[i]}"/>
-      <text x="${x + 44}" y="${y - 8}" text-anchor="middle" font-size="12" font-weight="800" fill="#16181d">${val.toLocaleString('ru-RU')} ₽</text>
-      <text x="${x + 44}" y="198" text-anchor="middle" font-size="10.5" font-weight="700" fill="#5c6370">${labels[i].split(' ')[0]} ${labels[i].split(' ')[1]}</text>`;
-  });
-  barsSvg += `</svg>`;
-  document.getElementById('barChartBox').innerHTML = barsSvg;
-
-  const pctFlag = Math.round((s.flag / s.tot) * 100);
-  const pctMini = 100 - pctFlag;
-  const r = 56, c = 2 * Math.PI * r;
-  const dashFlag = (pctFlag / 100) * c;
-  const donutSvg = `<svg viewBox="0 0 320 220" xmlns="http://www.w3.org/2000/svg" style="font-family:Montserrat,sans-serif">
-    <rect x="0" y="0" width="320" height="220" rx="14" fill="#f7f8fa"/>
-    <text x="18" y="26" font-size="12" font-weight="800" fill="#16181d">Доля выручки: Миник vs Флагман</text>
-    <g transform="translate(95,122)">
-      <circle r="${r}" fill="none" stroke="#2c313b" stroke-width="20"/>
-      <circle r="${r}" fill="none" stroke="#1f8a65" stroke-width="20" stroke-dasharray="${dashFlag} ${c}" transform="rotate(-90)"/>
-      <text y="-4" text-anchor="middle" font-size="13" font-weight="800" fill="#16181d">${s.tot.toLocaleString('ru-RU')} ₽</text>
-      <text y="13" text-anchor="middle" font-size="10" font-weight="700" fill="#5c6370">всего за 3 мес.</text>
-    </g>
-    <rect x="178" y="76" width="12" height="12" rx="3" fill="#1f8a65"/>
-    <text x="196" y="86" font-size="11.5" font-weight="800" fill="#16181d">Флагман (${pctFlag}%)</text>
-    <text x="196" y="102" font-size="11.5" fill="#5c6370">${s.flag.toLocaleString('ru-RU')} ₽</text>
-    <rect x="178" y="128" width="12" height="12" rx="3" fill="#2c313b"/>
-    <text x="196" y="138" font-size="11.5" font-weight="800" fill="#16181d">Миник (${pctMini}%)</text>
-    <text x="196" y="154" font-size="11.5" fill="#5c6370">${s.mini.toLocaleString('ru-RU')} ₽</text>
-  </svg>`;
-  document.getElementById('donutBox').innerHTML = donutSvg;
-}
-setScenario('real');
 </script>
 </body>
 </html>
