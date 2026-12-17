@@ -29,7 +29,19 @@ p{margin:0}
 section{display:flex;flex-direction:column;gap:18px}
 
 /* Hero */
-.hero{background:linear-gradient(135deg,#1f1a1b 0%,#3a2529 58%,#663338 100%);color:var(--white);border-radius:0 0 30px 30px;margin:0 -16px;padding:40px 28px 34px;display:flex;flex-direction:column;gap:16px;box-shadow:0 16px 42px rgba(31,26,27,.22)}
+.hero{background:linear-gradient(135deg,#1f1a1b 0%,#3a2529 58%,#663338 100%);color:var(--white);border-radius:0 0 30px 30px;margin:0 -16px;padding:38px 28px 34px;box-shadow:0 16px 42px rgba(31,26,27,.22);overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:24px;align-items:center}
+@media(max-width:860px){.hero-grid{grid-template-columns:1fr}}
+.hero-main{display:flex;flex-direction:column;gap:14px}
+.hero-ph{position:relative;border-radius:20px;overflow:hidden;border:1px solid rgba(255,255,255,.22);box-shadow:0 18px 40px rgba(0,0,0,.35);aspect-ratio:4/5;max-height:330px;width:100%;justify-self:end}
+@media(max-width:860px){.hero-ph{max-height:260px;aspect-ratio:16/10}}
+.hero-ph img{width:100%;height:100%;object-fit:cover;object-position:center 18%;display:block;transition:transform .6s ease}
+.hero-ph:hover img{transform:scale(1.04)}
+.hero-badge{position:absolute;left:12px;right:12px;bottom:12px;background:rgba(31,26,27,.84);backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.18);border-radius:12px;padding:9px 12px;font-size:12px;line-height:1.35;color:#fff;animation:floatTag 4s ease-in-out infinite}
+.hero-badge b{color:#ffcad0;display:block;font-size:12.5px}
+.brand .dot{animation:pulseDot 2.2s ease-in-out infinite}
+@keyframes pulseDot{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.45);opacity:.65}}
+@keyframes floatTag{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
 .hero .top-row{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px}
 .hero .brand{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:6px 14px;font-weight:800;letter-spacing:.07em;font-size:12px}
 .hero .dot{width:8px;height:8px;border-radius:50%;background:#7ef5c5}
@@ -114,6 +126,25 @@ section{display:flex;flex-direction:column;gap:18px}
 .copy-btn{background:var(--mint);color:#fff;border:0;border-radius:999px;padding:12px 22px;font:inherit;font-weight:800;font-size:14px;cursor:pointer}
 
 .src{font-size:12.5px;color:var(--muted);border-top:1px solid var(--line);padding-top:16px}
+/* Visual strips & animations */
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .55s ease,transform .55s ease}
+.reveal.in{opacity:1;transform:none}
+.vis-strip{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.vis-strip.two-col{grid-template-columns:repeat(2,1fr)}
+@media(max-width:700px){.vis-strip,.vis-strip.two-col{grid-template-columns:1fr}}
+.vis-card{position:relative;border-radius:14px;overflow:hidden;border:1px solid var(--line);background:#1f1a1b;aspect-ratio:16/10;box-shadow:0 6px 18px rgba(31,26,27,.07)}
+.vis-card img{width:100%;height:100%;object-fit:cover;object-position:center 20%;display:block;transition:transform .45s ease}
+.vis-card:hover img{transform:scale(1.05)}
+.vis-cap{position:absolute;left:0;right:0;bottom:0;padding:24px 12px 10px;background:linear-gradient(180deg,transparent,rgba(20,16,17,.88));color:#fff;font-size:12px;font-weight:700;line-height:1.3}
+/* Mega CTA for kids project */
+.deti-mega-cta{background:linear-gradient(135deg,#172822 0%,#1f4d3d 55%,#2a9d74 100%);color:#fff;border-radius:18px;padding:24px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:18px;box-shadow:0 14px 32px rgba(26,95,71,.24);border:1px solid rgba(255,255,255,.16);position:relative;overflow:hidden}
+.deti-mega-cta::after{content:"";position:absolute;right:-40px;top:-40px;width:180px;height:180px;border-radius:50%;background:rgba(255,255,255,.07);pointer-events:none}
+.deti-mega-info{flex:1 1 360px;display:flex;flex-direction:column;gap:6px;position:relative;z-index:1}
+.deti-mega-tag{display:inline-flex;align-self:flex-start;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.28);border-radius:999px;padding:4px 11px;font-size:11px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:#d6ffef}
+.deti-mega-info h3{margin:2px 0 0;font-size:20px;line-height:1.25;color:#fff}
+.deti-mega-info p{margin:0;font-size:13.5px;line-height:1.5;color:rgba(255,255,255,.9)}
+.deti-mega-btn{position:relative;z-index:1;display:inline-flex;align-items:center;gap:10px;background:#fff;color:#173d30;font-weight:900;font-size:15px;padding:16px 26px;border-radius:14px;text-decoration:none;box-shadow:0 10px 24px rgba(0,0,0,.22);transition:transform .16s ease,box-shadow .16s ease}
+.deti-mega-btn:hover{transform:translateY(-2px);box-shadow:0 14px 28px rgba(0,0,0,.28)}
 </style>
 </head>
 <body>
@@ -122,23 +153,31 @@ section{display:flex;flex-direction:column;gap:18px}
 <div class="wrap">
 
 <header class="hero">
-  <div class="top-row">
-    <span class="brand"><i class="dot"></i>YOGA ROGGELIN · КОММЕРЧЕСКОЕ ПРЕДЛОЖЕНИЕ ПО МОДУЛЯМ</span>
-    <a class="back-link" href="../">← Общая стратегия</a>
-  </div>
-  <h1>Конкретные решения под ваши запросы: состав работ, результат и стоимость</h1>
-  <p class="lead">Каждый блок отвечает на конкретную задачу со встречи 16.12: что именно входит в работу, что вы получаете на руки, за сколько дней запускаем и как складывается цена.</p>
-  <div class="nav-pills">
-    <a class="nav-pill" href="#m1">1. Операционная система (5 цехов)</a>
-    <a class="nav-pill" href="#m2">2. Квиз-воронки под флагманы</a>
-    <a class="nav-pill" href="#m3">3. Детский акк @spinku_rovno</a>
-    <a class="nav-pill" href="#m4">4. Сериалы без спикера</a>
-    <a class="nav-pill" href="#choice">Выбор модулей</a>
+  <div class="hero-grid">
+    <div class="hero-main">
+      <div class="top-row">
+        <span class="brand"><i class="dot"></i>YOGA ROGGELIN · КОММЕРЧЕСКОЕ ПРЕДЛОЖЕНИЕ ПО МОДУЛЯМ</span>
+        <a class="back-link" href="../">← Общая стратегия</a>
+      </div>
+      <h1>Конкретные решения под ваши запросы: состав работ, результат и стоимость</h1>
+      <p class="lead">Каждый блок отвечает на конкретную задачу со встречи 16.12: что именно входит в работу, что вы получаете на руки, за сколько дней запускаем и как складывается цена.</p>
+      <div class="nav-pills">
+        <a class="nav-pill" href="#m1">1. Операционная система (5 цехов)</a>
+        <a class="nav-pill" href="#m2">2. Квиз-воронки под флагманы</a>
+        <a class="nav-pill" href="#m3">3. Детский акк @spinku_rovno</a>
+        <a class="nav-pill" href="#m4">4. Сериалы без спикера</a>
+        <a class="nav-pill" href="#choice">Выбор модулей</a>
+      </div>
+    </div>
+    <div class="hero-ph">
+      <img src="../assets/oksana-main.jpg" alt="Оксана Роггелин">
+      <div class="hero-badge"><b>4 независимых модуля</b>Можно взять целиком или запускать по шагам</div>
+    </div>
   </div>
 </header>
 
 <!-- МОДУЛЬ 1 -->
-<section class="mod featured" id="m1">
+<section class="mod featured reveal" id="m1">
   <div class="mod-head">
     <div>
       <span class="mod-tag">Модуль 1 · Главный фундамент · Срок 10-14 дней</span>
@@ -193,10 +232,16 @@ section{display:flex;flex-direction:column;gap:18px}
     <div class="tv solid"><span class="tv-badge">Твёрдо на 100%</span><ul><li>Развёрнутая на сервере система с полным набором движков, настроенная под школу, и обученный оператор.</li></ul></div>
     <div class="tv var"><span class="tv-badge">Замеряем по факту</span><ul><li>Скорость роста охватов и конверсии после внедрения (зависит от частоты запусков вашей команды).</li></ul></div>
   </div>
+
+  <div class="vis-strip">
+    <div class="vis-card"><img src="../assets/avatar_frame_2s.jpg" alt="Старт ролика 0-2 сек"><div class="vis-cap">0-2 сек: хук и крупный план для удержания</div></div>
+    <div class="vis-card"><img src="../assets/avatar_frame_15s.jpg" alt="Разбор смысла 15 сек"><div class="vis-cap">15 сек: смена ракурса и субтитры в «Монтажной»</div></div>
+    <div class="vis-card"><img src="../assets/avatar_frame_45s.jpg" alt="Финал и CTA 45 сек"><div class="vis-cap">Финал: подводка к кодовому слову и воронке</div></div>
+  </div>
 </section>
 
 <!-- МОДУЛЬ 2 -->
-<section class="mod" id="m2">
+<section class="mod reveal" id="m2">
   <div class="mod-head">
     <div>
       <span class="mod-tag">Модуль 2 · Квизы и воронки · Срок 5-7 дней</span>
@@ -232,10 +277,15 @@ section{display:flex;flex-direction:column;gap:18px}
     <div class="tv solid"><span class="tv-badge">Твёрдо на 100%</span><ul><li>Рабочие квизы без багов, настроенная передача данных в бота и трекинг каждого шага.</li></ul></div>
     <div class="tv var"><span class="tv-badge">Замеряем по факту</span><ul><li>Конверсию в регистрацию и оплату флагманов с нового квиза (замер с 1-й недели на вашем трафике).</li></ul></div>
   </div>
+
+  <div class="vis-strip two-col">
+    <div class="vis-card"><img src="../assets/yoga_taz.jpg" alt="Флагманская воронка Таз"><div class="vis-cap">Сценарий квиза: быстрый тест проблемы вместо длинного меню ссылок</div></div>
+    <div class="vis-card"><img src="../assets/telo_top2_88cm.jpg" alt="Флагманская воронка Тело"><div class="vis-cap">Персональный результат квиза сразу ведёт на интенсив или флагман</div></div>
+  </div>
 </section>
 
 <!-- МОДУЛЬ 3 -->
-<section class="mod" id="m3">
+<section class="mod reveal" id="m3">
   <div class="mod-head">
     <div>
       <span class="mod-tag">Модуль 3 · Отдельный проект под ключ · 3 месяца (старт до НГ)</span>
@@ -263,9 +313,17 @@ section{display:flex;flex-direction:column;gap:18px}
         <li><b>Готовый проект под ключ со стартом в «золотую неделю января»:</b> всю упаковку, квиз и первые ролики собираем уже в декабре.</li>
         <li><b>Реалистичный план (запуск с нуля):</b> 1-2 месяца уходят на разгон сброшенных алгоритмов (работаем в новогодние праздники), итоговый результат оцениваем в совокупности через 3 месяца (~150 000 охватов и выход в окупаемость).</li>
         <li><b>Эффект «два зайца»:</b> развёрнутая для детского проекта операционная система остаётся у вас - на ней же можно развернуть паспорт основного проекта и забрать все скиллы туда.</li>
-        <li style="list-style:none;margin-top:8px;padding-left:0"><a href="../deti/" style="display:inline-flex;align-items:center;gap:8px;background:#2a9d74;color:#fff;font-weight:800;font-size:13.5px;padding:10px 18px;border-radius:999px;text-decoration:none">Открыть расширенное КП, расчёты и 4 Excel-модели →</a></li>
       </ul>
     </div>
+  </div>
+
+  <div class="deti-mega-cta">
+    <div class="deti-mega-info">
+      <span class="deti-mega-tag">Отдельная вкладка · Полный пакет по детскому проекту</span>
+      <h3>Откройте проект @spinku_rovno целиком: весь маркетинг, бизнес-план и декомпозиция</h3>
+      <p>Внутри новой вкладки собраны сегменты ЦА и запросы родителей, анализ конкурентов (Ю. Краузе и рынок РФ), автовебинарная воронка к концу 2-го месяца, калькулятор выручки за 3 месяца и 4 готовые Excel-модели (бизнес-план, юнит-экономика, декомпозиция, конкуренты).</p>
+    </div>
+    <a class="deti-mega-btn" href="../deti/?v=12" target="_blank" rel="noopener">Открыть детский проект целиком →</a>
   </div>
 
   <div class="tv-grid">
@@ -275,7 +333,7 @@ section{display:flex;flex-direction:column;gap:18px}
 </section>
 
 <!-- МОДУЛЬ 4 -->
-<section class="mod" id="m4">
+<section class="mod reveal" id="m4">
   <div class="mod-head">
     <div>
       <span class="mod-tag">Модуль 4 · Сериалы без спикера · Пилот 5 серий за ~7 дней</span>
@@ -305,10 +363,15 @@ section{display:flex;flex-direction:column;gap:18px}
       </ul>
     </div>
   </div>
+
+  <div class="vis-strip two-col">
+    <div class="vis-card"><img src="../assets/yoga_car1.jpg" alt="Сюжетные форматы и карусели"><div class="vis-cap">Визуальный язык и единый стиль героев под бренд школы</div></div>
+    <div class="vis-card"><img src="../assets/telo_car1.jpg" alt="Серийная подача смыслов"><div class="vis-cap">Серийный сторителлинг, который досматривают и пересылают</div></div>
+  </div>
 </section>
 
 <!-- ИТОГОВЫЙ ВЫБОР -->
-<section class="summary-box" id="choice">
+<section class="summary-box reveal" id="choice">
   <div>
     <h2 style="margin-bottom:6px">Выберите модули для старта</h2>
     <p style="font-size:13.5px;opacity:.85">Отметьте нужные блоки выше и скопируйте итог - согласуем финальный бюджет по выбранному пакету в чате.</p>
@@ -363,6 +426,10 @@ function copyChoice() {
     });
   }
 }
+const io = new IntersectionObserver((entries) => {
+  entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+}, { threshold: 0.08 });
+document.querySelectorAll('.reveal').forEach(el => io.observe(el));
 </script>
 </body>
 </html>
