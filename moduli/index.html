@@ -10,9 +10,10 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap">
 <style>
 :root{
-  --rose:#b8696a; --rose-deep:#8e4546; --cream:#fdf7f6; --blush:#f7e9e8; --line:#ebd5d4;
-  --mint:#2a9d74; --mint-soft:#dff5ec; --sand:#e8cbb0; --ink:#1f1a1b; --muted:#615354; --white:#ffffff;
-  --amber:#c98a4b; --amber-soft:#fdf3e7;
+  --rose:#2c313b; --rose-deep:#181a1f; --rose-d:#2c313b; --rose-soft:#eceef2;
+  --cream:#f4f5f7; --blush:#eef0f4; --line:#dfe3ea;
+  --mint:#1f8a65; --mint-soft:#e6f5ef; --sand:#d5dae3; --ink:#16181d; --muted:#5c6370; --white:#ffffff;
+  --amber:#b87a38; --amber-soft:#fbf3e8;
   --display:"Playfair Display",Georgia,"Times New Roman",serif;
   --body:"Montserrat",system-ui,-apple-system,"Segoe UI",sans-serif;
   color-scheme:light;
@@ -20,7 +21,7 @@
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--cream);color:var(--ink);font-family:var(--body);font-size:15px;line-height:1.55;overflow-x:hidden}
-.progress-top{position:fixed;top:0;left:0;height:4px;width:0;background:linear-gradient(90deg,var(--rose),var(--mint));z-index:999;transition:width .12s linear}
+.progress-top{position:fixed;top:0;left:0;height:4px;width:0;background:linear-gradient(90deg,#2c313b,var(--mint));z-index:999;transition:width .12s linear}
 .wrap{max-width:1080px;margin:0 auto;padding:0 16px 80px;display:flex;flex-direction:column;gap:48px}
 h1,h2,h3{margin:0;text-wrap:balance;line-height:1.18}
 h2{font-weight:800;font-size:clamp(21px,3.1vw,29px);letter-spacing:-.015em}
@@ -29,7 +30,7 @@ p{margin:0}
 section{display:flex;flex-direction:column;gap:18px}
 
 /* Hero */
-.hero{background:linear-gradient(135deg,#1f1a1b 0%,#3a2529 58%,#663338 100%);color:var(--white);border-radius:0 0 30px 30px;margin:0 -16px;padding:38px 28px 34px;box-shadow:0 16px 42px rgba(31,26,27,.22);overflow:hidden}
+.hero{background:linear-gradient(135deg,#111317 0%,#1f232b 58%,#2f3542 100%);color:var(--white);border-radius:0 0 30px 30px;margin:0 -16px;padding:38px 28px 34px;box-shadow:0 16px 42px rgba(17,19,23,.26);overflow:hidden}
 .hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:24px;align-items:center}
 @media(max-width:860px){.hero-grid{grid-template-columns:1fr}}
 .hero-main{display:flex;flex-direction:column;gap:14px}
@@ -37,8 +38,8 @@ section{display:flex;flex-direction:column;gap:18px}
 @media(max-width:860px){.hero-ph{max-height:260px;aspect-ratio:16/10}}
 .hero-ph img{width:100%;height:100%;object-fit:cover;object-position:center 18%;display:block;transition:transform .6s ease}
 .hero-ph:hover img{transform:scale(1.04)}
-.hero-badge{position:absolute;left:12px;right:12px;bottom:12px;background:rgba(31,26,27,.84);backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.18);border-radius:12px;padding:9px 12px;font-size:12px;line-height:1.35;color:#fff;animation:floatTag 4s ease-in-out infinite}
-.hero-badge b{color:#ffcad0;display:block;font-size:12.5px}
+.hero-badge{position:absolute;left:12px;right:12px;bottom:12px;background:rgba(17,19,23,.86);backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.18);border-radius:12px;padding:9px 12px;font-size:12px;line-height:1.35;color:#fff;animation:floatTag 4s ease-in-out infinite}
+.hero-badge b{color:#7ef5c5;display:block;font-size:12.5px}
 .brand .dot{animation:pulseDot 2.2s ease-in-out infinite}
 @keyframes pulseDot{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.45);opacity:.65}}
 @keyframes floatTag{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
@@ -54,7 +55,7 @@ section{display:flex;flex-direction:column;gap:18px}
 
 /* Карточка модуля */
 .mod{background:var(--white);border:1.5px solid var(--line);border-radius:26px;padding:26px;display:flex;flex-direction:column;gap:20px;box-shadow:0 8px 28px rgba(31,26,27,.05)}
-.mod.featured{border-color:var(--rose);box-shadow:0 12px 36px rgba(184,105,106,.12)}
+.mod.featured{border-color:#2c313b;box-shadow:0 12px 36px rgba(22,24,29,.1)}
 .mod-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-start;gap:14px;padding-bottom:16px;border-bottom:1px solid var(--line)}
 .mod-tag{display:inline-block;font-size:11.5px;font-weight:800;letter-spacing:.07em;text-transform:uppercase;color:var(--mint);margin-bottom:4px}
 .price-pill{background:var(--ink);color:var(--sand);border-radius:16px;padding:10px 18px;text-align:right;display:flex;flex-direction:column;gap:2px}
@@ -114,7 +115,7 @@ section{display:flex;flex-direction:column;gap:18px}
 .pick-btn.sel-later{background:var(--amber);color:#fff}
 .pick-btn.sel-no{background:var(--ink);color:#fff}
 
-.summary-box{background:linear-gradient(135deg,#1f1a1b 0%,#2d2326 100%);color:var(--white);border-radius:24px;padding:24px;display:flex;flex-direction:column;gap:14px}
+.summary-box{background:linear-gradient(135deg,#14161b 0%,#232730 100%);color:var(--white);border-radius:24px;padding:24px;display:flex;flex-direction:column;gap:14px}
 .summary-box h2{color:var(--sand)}
 .sum-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
 @media (max-width:700px){.sum-list{grid-template-columns:1fr}}
@@ -154,20 +155,20 @@ section{display:flex;flex-direction:column;gap:18px}
 .cat-btn{background:var(--ink);color:#fff;border:none;border-radius:999px;padding:8px 14px;font-size:12.5px;font-weight:800;cursor:pointer;font-family:inherit;transition:opacity .15s}
 .cat-btn.sec{background:var(--white);color:var(--ink);border:1px solid var(--line)}
 .cat-btn:hover{opacity:.88}
-.cekh-acc{background:var(--white);border:1.5px solid var(--line);border-radius:16px;overflow:hidden}
-.cekh-sum{list-style:none;cursor:pointer;padding:16px 18px;display:flex;justify-content:space-between;align-items:center;gap:14px;user-select:none;transition:background .15s}
+.cekh-acc{background:var(--white);border:1.5px solid #2b303a;border-radius:16px;overflow:hidden;box-shadow:0 8px 22px rgba(17,19,23,.07)}
+.cekh-sum{list-style:none;cursor:pointer;padding:18px 20px;display:flex;justify-content:space-between;align-items:center;gap:14px;user-select:none;background:linear-gradient(135deg,#191c22 0%,#2a2f3a 100%);color:#fff;transition:filter .16s}
 .cekh-sum::-webkit-details-marker{display:none}
-.cekh-sum:hover{background:#fcf9f7}
-.cekh-sum-left{display:flex;flex-direction:column;gap:3px}
-.cekh-num{font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.06em;color:var(--rose-d)}
-.cekh-sum-left b{font-size:15.5px;color:var(--ink);line-height:1.3}
-.cekh-desc{font-size:13px;color:var(--muted);line-height:1.4}
+.cekh-sum:hover{filter:brightness(1.08)}
+.cekh-sum-left{display:flex;flex-direction:column;gap:4px}
+.cekh-num{font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.07em;color:#7ef5c5}
+.cekh-sum-left b{font-size:16px;color:#fff;line-height:1.3}
+.cekh-desc{font-size:13px;color:rgba(255,255,255,.78);line-height:1.4}
 .cekh-sum-right{display:flex;align-items:center;gap:10px;flex-shrink:0}
-.cekh-cnt{background:var(--rose-soft);color:var(--rose-d);font-size:12px;font-weight:800;padding:4px 10px;border-radius:999px;white-space:nowrap}
+.cekh-cnt{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.22);color:#fff;font-size:12px;font-weight:800;padding:5px 11px;border-radius:999px;white-space:nowrap}
 .cekh-plus,.sk-plus{width:28px;height:28px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-weight:800;font-size:17px;line-height:1;transition:transform .2s,background .2s,color .2s;flex-shrink:0}
-.cekh-plus{background:var(--ink);color:#fff}
-details[open] > .cekh-sum .cekh-plus{transform:rotate(45deg);background:var(--rose-d)}
-.cekh-body{padding:6px 18px 18px;border-top:1px solid var(--line);display:flex;flex-direction:column;gap:16px}
+.cekh-plus{background:#fff;color:#191c22}
+details[open] > .cekh-sum .cekh-plus{transform:rotate(45deg);background:#7ef5c5;color:#12241c}
+.cekh-body{padding:10px 18px 18px;border-top:1px solid var(--line);display:flex;flex-direction:column;gap:16px;background:#fff}
 .sec-group{display:flex;flex-direction:column;gap:8px;padding-top:10px}
 .sec-head{display:flex;align-items:center;gap:8px}
 .sec-head h4{margin:0;font-size:14px;font-weight:800;color:var(--ink);text-transform:uppercase;letter-spacing:.04em}
@@ -175,13 +176,13 @@ details[open] > .cekh-sum .cekh-plus{transform:rotate(45deg);background:var(--ro
 .sec-intro{font-size:13px;color:var(--muted);margin:0}
 .sk-list{display:flex;flex-direction:column;gap:7px}
 .sk-acc{background:var(--cream);border:1px solid var(--line);border-radius:12px;overflow:hidden}
-.sk-acc[open]{background:#fff;border-color:#d7b3b4;box-shadow:0 6px 16px rgba(102,51,56,.07)}
+.sk-acc[open]{background:#fff;border-color:#2b303a;box-shadow:0 6px 16px rgba(22,24,29,.08)}
 .sk-sum{list-style:none;cursor:pointer;padding:10px 14px;display:flex;justify-content:space-between;align-items:center;gap:12px;user-select:none}
 .sk-sum::-webkit-details-marker{display:none}
 .sk-sum-main{display:flex;flex-direction:column;gap:2px;min-width:0}
 .sk-title-row{display:flex;flex-wrap:wrap;align-items:center;gap:7px}
 .sk-title-row b{font-size:13.8px;color:var(--ink)}
-.sk-cmd{font-family:ui-monospace,Consolas,monospace;font-size:11.5px;background:rgba(102,51,56,.09);color:var(--rose-d);padding:2px 7px;border-radius:6px;font-weight:700}
+.sk-cmd{font-family:ui-monospace,Consolas,monospace;font-size:11.5px;background:rgba(44,49,59,.09);color:var(--rose-d);padding:2px 7px;border-radius:6px;font-weight:700}
 .sk-new{font-size:10.5px;font-weight:800;text-transform:uppercase;letter-spacing:.04em;background:#e6f6ef;color:#1a6e51;padding:2px 7px;border-radius:999px}
 .sk-prev{font-size:12.5px;color:var(--muted);line-height:1.35}
 .sk-plus{background:#fff;border:1px solid var(--line);color:var(--ink);width:24px;height:24px;font-size:15px}
@@ -257,30 +258,19 @@ details[open] > .cekh-sum .cekh-plus{transform:rotate(45deg);background:var(--ro
     </div>
   </div>
 
-  <h3>Что внутри системы «под капотом»: 5 цехов и документы под проект</h3>
-  <div class="grid-3">
-    <div class="tile"><small>Цех 1 · Мозг проекта (Документы)</small><b>Паспорт, Tone of Voice, Пульт, Карты</b><span>Фиксируем: Паспорт проекта (ЦА, метод, табу), Tone of Voice (стиль ведения и узнаваемость контекста), Контент-пульт (продукты и точки входа), Карту конкурентов и Карту каналов.</span></div>
-    <div class="tile"><small>Цех 2 · Производство (Арсенал)</small><b>Сценарии, карусели и «Монтажная»</b><span>Сценарии в Tone of Voice проекта, карусели, посты + встроенная «Монтажная» (дорожка аватара + ваши видео-исходники + B-roll → готовый MP4 с субтитрами) + движки 2D-сериалов.</span></div>
-    <div class="tile"><small>Цех 3 · Видимость (Радар и Охват)</small><b>Радар Apify и шлюз заголовков</b><span>Регулярный парсинг рынка (окно 14 дней), сбор дословных заголовков с метриками и обязательный гейт качества до начала съёмки или генерации + Trial Reels и SEO.</span></div>
-    <div class="tile"><small>Цех 4 · Оплаты (Воронки)</small><b>Квизы, лендинги и атрибуция</b><span>Вайбкодинг интерактивных диагностик и страниц под любую задачу, синхронизация кодовых слов в боте и сквозная разметка переходов (UTM / слово).</span></div>
-    <div class="tile"><small>Цех 5 · Данные и Пульт</small><b>Telegram-пульт и реестр метрик</b><span>Управление голосом/текстом из Telegram для всей команды + таблица публикаций со зрелыми замерами (через 48 часов), на которых система обучается каждые 4-6 недель.</span></div>
-    <div class="tile"><small>Еженедельный ритм</small><b>Недельный пакет за 1-2 часа</b><span>Срез состояния (5-10 мин) → быстрый радар (15-20 мин) → выбор цели (5 мин) → авторская сетка и производство пакета (45-65 мин) → проверка и расписание.</span></div>
-  </div>
-
-
   <div class="catalog-wrap" id="catalog">
     <div class="catalog-head">
       <div>
-        <span class="mod-tag" style="margin-bottom:6px">Арсенал системы · 93 готовых решений</span>
-        <h3>Что конкретно ждёт внутри каждого цеха (нажмите +, чтобы раскрыть)</h3>
-        <p class="catalog-sub">Каждый инструмент уже настроен внутри операционной системы: раскройте любой пункт, чтобы увидеть, что он делает, зачем он школе, когда запускается и какой командой вызывается.</p>
+        <span class="mod-tag" style="margin-bottom:6px">Арсенал системы · 5 цехов · 93 готовых решения</span>
+        <h3>Что внутри системы: нажмите на цех, чтобы развернуть решения под +</h3>
+        <p class="catalog-sub">Каждый цех - отдельный блок производства. Нажмите на нужный цех, а внутри кликайте + на любом инструменте, чтобы прочитать, что он делает, зачем нужен и как запускается командой.</p>
       </div>
       <div class="catalog-actions">
         <button type="button" class="cat-btn" onclick="toggleCatalog(true)">Раскрыть все +</button>
         <button type="button" class="cat-btn sec" onclick="toggleCatalog(false)">Свернуть все</button>
       </div>
     </div>
-    <details class="cekh-acc" open>
+    <details class="cekh-acc">
       <summary class="cekh-sum">
         <div class="cekh-sum-left">
           <span class="cekh-num">Цех 1 · Мозг проекта</span>
