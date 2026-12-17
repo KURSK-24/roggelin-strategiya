@@ -145,6 +145,53 @@ section{display:flex;flex-direction:column;gap:18px}
 .deti-mega-info p{margin:0;font-size:13.5px;line-height:1.5;color:rgba(255,255,255,.9)}
 .deti-mega-btn{position:relative;z-index:1;display:inline-flex;align-items:center;gap:10px;background:#fff;color:#173d30;font-weight:900;font-size:15px;padding:16px 26px;border-radius:14px;text-decoration:none;box-shadow:0 10px 24px rgba(0,0,0,.22);transition:transform .16s ease,box-shadow .16s ease}
 .deti-mega-btn:hover{transform:translateY(-2px);box-shadow:0 14px 28px rgba(0,0,0,.28)}
+/* Skills catalog inside Module 1 */
+.catalog-wrap{background:var(--cream);border:1.5px solid var(--line);border-radius:20px;padding:20px;display:flex;flex-direction:column;gap:14px}
+.catalog-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:12px}
+.catalog-head h3{margin:0;font-size:18px;font-family:var(--display);color:var(--ink)}
+.catalog-sub{font-size:13.5px;color:var(--muted);max-width:68ch;margin-top:4px}
+.catalog-actions{display:flex;gap:8px;flex-wrap:wrap}
+.cat-btn{background:var(--ink);color:#fff;border:none;border-radius:999px;padding:8px 14px;font-size:12.5px;font-weight:800;cursor:pointer;font-family:inherit;transition:opacity .15s}
+.cat-btn.sec{background:var(--white);color:var(--ink);border:1px solid var(--line)}
+.cat-btn:hover{opacity:.88}
+.cekh-acc{background:var(--white);border:1.5px solid var(--line);border-radius:16px;overflow:hidden}
+.cekh-sum{list-style:none;cursor:pointer;padding:16px 18px;display:flex;justify-content:space-between;align-items:center;gap:14px;user-select:none;transition:background .15s}
+.cekh-sum::-webkit-details-marker{display:none}
+.cekh-sum:hover{background:#fcf9f7}
+.cekh-sum-left{display:flex;flex-direction:column;gap:3px}
+.cekh-num{font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.06em;color:var(--rose-d)}
+.cekh-sum-left b{font-size:15.5px;color:var(--ink);line-height:1.3}
+.cekh-desc{font-size:13px;color:var(--muted);line-height:1.4}
+.cekh-sum-right{display:flex;align-items:center;gap:10px;flex-shrink:0}
+.cekh-cnt{background:var(--rose-soft);color:var(--rose-d);font-size:12px;font-weight:800;padding:4px 10px;border-radius:999px;white-space:nowrap}
+.cekh-plus,.sk-plus{width:28px;height:28px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-weight:800;font-size:17px;line-height:1;transition:transform .2s,background .2s,color .2s;flex-shrink:0}
+.cekh-plus{background:var(--ink);color:#fff}
+details[open] > .cekh-sum .cekh-plus{transform:rotate(45deg);background:var(--rose-d)}
+.cekh-body{padding:6px 18px 18px;border-top:1px solid var(--line);display:flex;flex-direction:column;gap:16px}
+.sec-group{display:flex;flex-direction:column;gap:8px;padding-top:10px}
+.sec-head{display:flex;align-items:center;gap:8px}
+.sec-head h4{margin:0;font-size:14px;font-weight:800;color:var(--ink);text-transform:uppercase;letter-spacing:.04em}
+.sec-cnt{font-size:11.5px;font-weight:800;background:var(--cream);border:1px solid var(--line);color:var(--muted);padding:1px 8px;border-radius:999px}
+.sec-intro{font-size:13px;color:var(--muted);margin:0}
+.sk-list{display:flex;flex-direction:column;gap:7px}
+.sk-acc{background:var(--cream);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.sk-acc[open]{background:#fff;border-color:#d7b3b4;box-shadow:0 6px 16px rgba(102,51,56,.07)}
+.sk-sum{list-style:none;cursor:pointer;padding:10px 14px;display:flex;justify-content:space-between;align-items:center;gap:12px;user-select:none}
+.sk-sum::-webkit-details-marker{display:none}
+.sk-sum-main{display:flex;flex-direction:column;gap:2px;min-width:0}
+.sk-title-row{display:flex;flex-wrap:wrap;align-items:center;gap:7px}
+.sk-title-row b{font-size:13.8px;color:var(--ink)}
+.sk-cmd{font-family:ui-monospace,Consolas,monospace;font-size:11.5px;background:rgba(102,51,56,.09);color:var(--rose-d);padding:2px 7px;border-radius:6px;font-weight:700}
+.sk-new{font-size:10.5px;font-weight:800;text-transform:uppercase;letter-spacing:.04em;background:#e6f6ef;color:#1a6e51;padding:2px 7px;border-radius:999px}
+.sk-prev{font-size:12.5px;color:var(--muted);line-height:1.35}
+.sk-plus{background:#fff;border:1px solid var(--line);color:var(--ink);width:24px;height:24px;font-size:15px}
+.sk-acc[open] > .sk-sum .sk-plus{transform:rotate(45deg);background:var(--rose-d);border-color:var(--rose-d);color:#fff}
+.sk-body{padding:10px 14px 14px;border-top:1px dashed var(--line)}
+.sk-dl{display:grid;grid-template-columns:125px 1fr;gap:6px 12px;margin:0;font-size:13px;line-height:1.45}
+.sk-dl dt{font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.04em;color:var(--rose-d);padding-top:2px}
+.sk-dl dd{margin:0;color:var(--ink);min-width:0}
+.sk-dl .say{font-family:ui-monospace,Consolas,monospace;font-size:12px;background:#e9f7f1;color:#144d39;padding:1px 6px;border-radius:5px;display:inline-block}
+@media(max-width:600px){.sk-dl{grid-template-columns:1fr;gap:2px}.sk-dl dt{padding-top:6px}.cekh-sum{flex-direction:column;align-items:flex-start}.cekh-sum-right{width:100%;justify-content:space-between}}
 </style>
 </head>
 <body>
@@ -218,6 +265,1876 @@ section{display:flex;flex-direction:column;gap:18px}
     <div class="tile"><small>Цех 4 · Оплаты (Воронки)</small><b>Квизы, лендинги и атрибуция</b><span>Вайбкодинг интерактивных диагностик и страниц под любую задачу, синхронизация кодовых слов в боте и сквозная разметка переходов (UTM / слово).</span></div>
     <div class="tile"><small>Цех 5 · Данные и Пульт</small><b>Telegram-пульт и реестр метрик</b><span>Управление голосом/текстом из Telegram для всей команды + таблица публикаций со зрелыми замерами (через 48 часов), на которых система обучается каждые 4-6 недель.</span></div>
     <div class="tile"><small>Еженедельный ритм</small><b>Недельный пакет за 1-2 часа</b><span>Срез состояния (5-10 мин) → быстрый радар (15-20 мин) → выбор цели (5 мин) → авторская сетка и производство пакета (45-65 мин) → проверка и расписание.</span></div>
+  </div>
+
+
+  <div class="catalog-wrap" id="catalog">
+    <div class="catalog-head">
+      <div>
+        <span class="mod-tag" style="margin-bottom:6px">Арсенал системы · 93 готовых решений</span>
+        <h3>Что конкретно ждёт внутри каждого цеха (нажмите +, чтобы раскрыть)</h3>
+        <p class="catalog-sub">Каждый инструмент уже настроен внутри операционной системы: раскройте любой пункт, чтобы увидеть, что он делает, зачем он школе, когда запускается и какой командой вызывается.</p>
+      </div>
+      <div class="catalog-actions">
+        <button type="button" class="cat-btn" onclick="toggleCatalog(true)">Раскрыть все +</button>
+        <button type="button" class="cat-btn sec" onclick="toggleCatalog(false)">Свернуть все</button>
+      </div>
+    </div>
+    <details class="cekh-acc" open>
+      <summary class="cekh-sum">
+        <div class="cekh-sum-left">
+          <span class="cekh-num">Цех 1 · Мозг проекта</span>
+          <b>Стратегия, исследования и база знаний школы</b>
+          <span class="cekh-desc">Распаковка метода, портреты ЦА, продуктовая линейка, уроки и аналитика архива.</span>
+        </div>
+        <div class="cekh-sum-right">
+          <span class="cekh-cnt">26 решений</span>
+          <span class="cekh-plus">+</span>
+        </div>
+      </summary>
+      <div class="cekh-body">
+        <div class="sec-group">
+          <div class="sec-head">
+            <h4>Запуск, стратегия, деньги</h4>
+            <span class="sec-cnt">9</span>
+          </div>
+          <div class="sk-list">
+            <details class="sk-acc">
+              <summary class="sk-sum">
+                <div class="sk-sum-main">
+                  <div class="sk-title-row"><b>Проводник запуска</b><code class="sk-cmd">os</code></div>
+                  <span class="sk-prev">Не гадать, что делать дальше, и не пропустить проверку спроса перед тем, как вкладываться</span>
+                </div>
+                <span class="sk-plus">+</span>
+              </summary>
+              <div class="sk-body">
+                <dl class="sk-dl">
+                  <dt>Что делает</dt><dd>Ведёт по всему пути запуска продукта от сырой идеи до удержания клиентов: определяет, на каком ты этапе, открывает нужный шаг и подключает остальные скиллы</dd>
+                  <dt>Зачем</dt><dd>Не гадать, что делать дальше, и не пропустить проверку спроса перед тем, как вкладываться</dd>
+                  <dt>Когда</dt><dd>Каждый раз, когда возвращаешься к запуску. Он помнит, где ты остановилась</dd>
+                  <dt>Как запустить</dt><dd><span class="say">«запусти os»</span>, <span class="say">«какая у меня сейчас фаза»</span></dd>
+                  <dt>Нужно</dt><dd>Ничего</dd>
+                </dl>
+              </div>
+            </details>
+            <details class="sk-acc">
+              <summary class="sk-sum">
+                <div class="sk-sum-main">
+                  <div class="sk-title-row"><b>Онбординг</b><code class="sk-cmd">onboarding</code></div>
+                  <span class="sk-prev">Все скиллы с первого дня знают, кто ты и что продаёшь</span>
+                </div>
+                <span class="sk-plus">+</span>
+              </summary>
+              <div class="sk-body">
+                <dl class="sk-dl">
+                  <dt>Что делает</dt><dd>Интервью сразу после установки: ниша, продукт, аудитория, цель по доходу. Раскладывает ответы по папкам и учит пользоваться системой на твоём проекте</dd>
+                  <dt>Зачем</dt><dd>Все скиллы с первого дня знают, кто ты и что продаёшь</dd>
+                  <dt>Когда</dt><dd>Один раз в самом начале</dd>
+                  <dt>Как запустить</dt><dd><span class="say">«проведи онбординг»</span></dd>
+                  <dt>Нужно</dt><dd>Час спокойного времени</dd>
+                </dl>
+              </div>
+            </details>
+            <details class="sk-acc">
+              <summary class="sk-sum">
+                <div class="sk-sum-main">
+                  <div class="sk-title-row"><b>Распаковка экспертности</b><code class="sk-cmd">raspakovka-ekspertnosti</code></div>
+                  <span class="sk-prev">Тексты звучат как ты и опираются на твой метод</span>
+                </div>
+                <span class="sk-plus">+</span>
+              </summary>
+              <div class="sk-body">
+                <dl class="sk-dl">
+                  <dt>Что делает</dt><dd>Превращает то, как ты реально работаешь с клиентами, в авторский метод: название, этапы, принципы, инструменты. Отдельно записывает, чего ты в контенте не делаешь никогда</dd>
+                  <dt>Зачем</dt><dd>Тексты звучат как ты и опираются на твой метод</dd>
+                  <dt>Когда</dt><dd>Один раз, обновлять при смене метода</dd>
+                  <dt>Как запустить</dt><dd><span class="say">«распакуй мою экспертность»</span></dd>
+                  <dt>Нужно</dt><dd>Твои ответы, голосовые или записи консультаций</dd>
+                </dl>
+              </div>
+            </details>
+            <details class="sk-acc">
+              <summary class="sk-sum">
+                <div class="sk-sum-main">
+                  <div class="sk-title-row"><b>Распаковка новичка</b><code class="sk-cmd">raspakovka-novichka</code></div>
+                  <span class="sk-prev">Стартовать в нише с опорой на личный опыт и систему, без долгого обучения профессии</span>
+                </div>
+                <span class="sk-plus">+</span>
+              </summary>
+              <div class="sk-body">
+                <dl class="sk-dl">
+                  <dt>Что делает</dt><dd>Вопросами помогает найти направление и продукт тому, у кого пока нет своей экспертизы</dd>
+                  <dt>Зачем</dt><dd>Стартовать в нише с опорой на личный опыт и систему, без долгого обучения профессии</dd>
+                  <dt>Когда</dt><dd>В самом начале, если не понимаешь, о чём вести блог</dd>
+                  <dt>Как запустить</dt><dd><span class="say">«помоги определить нишу»</span></dd>
+                  <dt>Нужно</dt><dd>Ничего</dd>
+                </dl>
+              </div>
+            </details>
+            <details class="sk-acc">
+              <summary class="sk-sum">
+                <div class="sk-sum-main">
+                  <div class="sk-title-row"><b>Продукты и оффер</b><code class="sk-cmd">setka-produktov-i-offera</code></div>
+                  <span class="sk-prev">Писатели постов и воронок продают именно твои продукты и не путают цены</span>
+                </div>
+                <span class="sk-plus">+</span>
+              </summary>
+              <div class="sk-body">
+                <dl class="sk-dl">
+                  <dt>Что делает</dt><dd>Собирает все твои продукты (курсы, консультации, наставничество, мини-продукты) с точными ценами и главными офферами в один файл</dd>
+                  <dt>Зачем</dt><dd>Писатели постов и воронок продают именно твои продукты и не путают цены</dd>
+                  <dt>Когда</dt><dd>Один раз, потом при любом изменении цен и линейки</dd>
+                  <dt>Как запустить</dt><dd><span class="say">«собери мою линейку продуктов»</span></dd>
+                  <dt>Нужно</dt><dd>Список продуктов и цены</dd>
+                </dl>
+              </div>
+            </details>
+            <details class="sk-acc">
+              <summary class="sk-sum">
+                <div class="sk-sum-main">
+                  <div class="sk-title-row"><b>Маркетинг запуска</b><code class="sk-cmd">launch-marketing</code></div>
+                  <span class="sk-prev">Конкретный запуск прошёл по плану: все каналы работают на одну цель и в одни даты</span>
+                </div>
+                <span class="sk-plus">+</span>
+              </summary>
+              <div class="sk-body">
+                <dl class="sk-dl">
+                  <dt>Что делает</dt><dd>План разового запуска: главный крючок, каналы, материалы для прессы, как мерить результат</dd>
+                  <dt>Зачем</dt><dd>Конкретный запуск прошёл по плану: все каналы работают на одну цель и в одни даты</dd>
+                  <dt>Когда</dt><dd>Перед каждым запуском. Для всего пути от идеи используй <span class="cmd">os</span></dd>
+                  <dt>Как запустить</dt><dd><span class="say">«спланируй маркетинг запуска …»</span></dd>
+                  <dt>Нужно</dt><dd>Описание продукта и даты</dd>
+                </dl>
+              </div>
+            </details>
+            <details class="sk-acc">
+              <summary class="sk-sum">
+                <div class="sk-sum-main">
+                  <div class="sk-title-row"><b>Совет по продажам</b><code class="sk-cmd">sales-council</code></div>
+                  <span class="sk-prev">Принять решение по цене, офферу, переговорам или продающему тексту с нескольких сторон</span>
+                </div>
+                <span class="sk-plus">+</span>
+              </summary>
+              <div class="sk-body">
+                <dl class="sk-dl">
+                  <dt>Что делает</dt><dd>Разбирает твой вопрос глазами шести известных специалистов по продажам и переговорам: Чалдини, Хормози, Рэкхем, Восс, Клафф, Шварц</dd>
+                  <dt>Зачем</dt><dd>Принять решение по цене, офферу, переговорам или продающему тексту с нескольких сторон</dd>
+                  <dt>Когда</dt><dd>Когда сомневаешься в цене, в оффере или как ответить сложному клиенту</dd>
+                  <dt>Как запустить</dt><dd><span class="say">«собери совет по продажам: как поднять цену на …»</span></dd>
+                  <dt>Нужно</dt><dd>Ничего</dd>
+                </dl>
+              </div>
+            </details>
+            <details class="sk-acc">
+              <summary class="sk-sum">
+                <div class="sk-sum-main">
+                  <div class="sk-title-row"><b>Финансовый стратег</b><code class="sk-cmd">финстратег</code></div>
+                  <span class="sk-prev">Решения о личных деньгах на свежих цифрах</span>
+                </div>
+                <span class="sk-plus">+</span>
+              </summary>
+              <div class="sk-body">
+                <dl class="sk-dl">
+                  <dt>Что делает</dt><dd>Считает ипотеку, сравнивает варианты вложений, проверяет любую идею как актив и раскладывает деньги под цель. Все цены и ставки берёт свежими из интернета</dd>
+                  <dt>Зачем</dt><dd>Решения о личных деньгах на свежих цифрах</dd>
+                  <dt>Когда</dt><dd>Перед крупной покупкой или вложением</dd>
+                  <dt>Как запустить</dt><dd><span class="say">«посчитай ипотеку»</span>, <span class="say">«куда вложить деньги»</span></dd>
+                  <dt>Нужно</dt><dd>Твои суммы и сроки</dd>
+                </dl>
+              </div>
+            </details>
+            <details class="sk-acc">
+              <summary class="sk-sum">
+                <div class="sk-sum-main">
+                  <div class="sk-title-row"><b>Юрист</b><code class="sk-cmd">yurist</code></div>
+                  <span class="sk-prev">Не получить штраф и спокойно принимать оплату</span>
+                </div>
+                <span class="sk-plus">+</span>
+              </summary>
+              <div class="sk-body">
+                <dl class="sk-dl">
+                  <dt>Что делает</dt><dd>Три режима: готовит комплект документов для онлайн-проекта, проверяет сайт на нарушения законов о данных, защите потребителей и рекламе, ведёт возвраты по регламенту</dd>
+                  <dt>Зачем</dt><dd>Не получить штраф и спокойно принимать оплату</dd>
+                  <dt>Когда</dt><dd>Перед запуском продаж и при каждом новом сайте. Возвраты по ситуации</dd>
+                  <dt>Как запустить</dt><dd><span class="say">«сделай документы для запуска»</span>, <span class="say">«проверь сайт на нарушения»</span></dd>
+                  <dt>Нужно</dt><dd>Данные о тебе как о продавце и адрес сайта</dd>
+                </dl>
+              </div>
+            </details>
+          </div>
+        </div>
+        <div class="sec-group">
+          <div class="sec-head">
+            <h4>Исследования и аудитория</h4>
+            <span class="sec-cnt">12</span>
+          </div>
+          <div class="sk-list">
+            <details class="sk-acc">
+              <summary class="sk-sum">
+                <div class="sk-sum-main">
+                  <div class="sk-title-row"><b>Глубокий ресёрч</b><code class="sk-cmd">glubokiy-research</code></div>
+                  <span class="sk-prev">Получить доказательную базу под решение: рынок, гипотеза, тренд</span>
+                </div>
+                <span class="sk-plus">+</span>
+              </summary>
+              <div class="sk-body">
+                <dl class="sk-dl">
+                  <dt>Что делает</dt><dd>Исследование по 12 шагам с проверками: вопрос, стратегия, источники, сбор, вывод, проверка вывода. Это то же самое, что <span class="cmd">deep-research</span></dd>
+                  <dt>Зачем</dt><dd>Получить доказательную базу под решение: рынок, гипотеза, тренд</dd>
+                  <dt>Когда</dt><dd>Перед крупным решением. Для быстрого факта не нужен</dd>
+                  <dt>Как запустить</dt><dd><span class="say">«глубокий ресёрч: …»</span></dd>
+                  <dt>Нужно</dt><dd>Время, исследование идёт долго</dd>
+                </dl>
+              </div>
+            </details>
+            <details class="sk-acc">
+              <summary class="sk-sum">
+                <div class="sk-sum-main">
+                  <div class="sk-title-row"><b>Ресёрч темы</b><code class="sk-cmd">resyorch-nishi</code></div>
+                  <span class="sk-prev">Посты и статьи опираются на свежие факты и исследования</span>
+                </div>
+                <span class="sk-plus">+</span>
+              </summary>
+              <div class="sk-body">
+                <dl class="sk-dl">
+                  <dt>Что делает</dt><dd>Собирает 3-7 свежих источников по одной теме ниши и кладёт короткий файл в базу</dd>
+                  <dt>Зачем</dt><dd>Посты и статьи опираются на свежие факты и исследования</dd>
+                  <dt>Когда</dt><dd>Перед постом или статьёй на тему, где нужны факты</dd>
+                  <dt>Как запустить</dt><dd><span class="say">«сделай ресёрч по теме …»</span></dd>
+                  <dt>Нужно</dt><dd>Для соцсетей желательно Apify</dd>
+                </dl>
+              </div>
+            </details>
+            <details class="sk-acc">
+              <summary class="sk-sum">
+                <div class="sk-sum-main">
+                  <div class="sk-title-row"><b>Исследование аудитории</b><code class="sk-cmd">issledovanie-ca</code></div>
+                  <span class="sk-prev">Писать на языке клиентов. Это фундамент для всех писателей</span>
+                </div>
+                <span class="sk-plus">+</span>
+              </summary>
+              <div class="sk-body">
+                <dl class="sk-dl">
+                  <dt>Что делает</dt><dd>Делит аудиторию на сегменты и описывает главные: их фразы, боли, темы, тон, слова, которые отталкивают. Каждый тезис с указанием источника</dd>
+                  <dt>Зачем</dt><dd>Писать на языке клиентов. Это фундамент для всех писателей</dd>
+                  <dt>Когда</dt><dd>В начале, потом раз в несколько месяцев</dd>
+                  <dt>Как запустить</dt><dd><span class="say">«помоги разобраться с моей ЦА»</span></dd>
+                  <dt>Нужно</dt><dd>Твои переписки, отзывы, комментарии</dd>
+                </dl>
+              </div>
+            </details>
+            <details class="sk-acc">
+              <summary class="sk-sum">
+                <div class="sk-sum-main">
+                  <div class="sk-title-row"><b>Аналитика архива</b><code class="sk-cmd">analitika-arhiva</code></div>
+                  <span class="sk-prev">Делать больше того, что заходит, и меньше того, что не работает</span>
+                </div>
+                <span class="sk-plus">+</span>
+              </summary>
+              <div class="sk-body">
+                <dl class="sk-dl">
+                  <dt>Что делает</dt><dd>Разбирает посты за период (по умолчанию 60 дней), сравнивает лучшие и худшие и даёт гипотезы: какие заходы, темы и форматы работают</dd>
+                  <dt>Зачем</dt><dd>Делать больше того, что заходит, и меньше того, что не работает</dd>
+                  <dt>Когда</dt><dd>Раз в месяц по своему блогу, разово по конкуренту</dd>
+                  <dt>Как запустить</dt><dd><span class="say">«что у меня зашло за 60 дней»</span>, <span class="say">«разбери конкурента …»</span></dd>
+                  <dt>Нужно</dt><dd>Архив постов (его собирает <span class="cmd">skraping-postov</span>)</dd>
+                </dl>
+              </div>
+            </details>
+            <details class="sk-acc">
+              <summary class="sk-sum">
+                <div class="sk-sum-main">
+                  <div class="sk-title-row"><b>Сбор постов в базу</b><code class="sk-cmd">skraping-postov</code></div>
+                  <span class="sk-prev">Это сырьё для аналитики, голоса и разборов конкурентов. Без него остальные аналитические скиллы...</span>
+                </div>
+                <span class="sk-plus">+</span>
+              </summary>
+              <div class="sk-body">
+                <dl class="sk-dl">
+                  <dt>Что делает</dt><dd>Скачивает посты из Instagram и Telegram (твои или конкурента) в базу: дата, просмотры, лайки, подпись. Первый раз за 3-12 месяцев, потом только новые</dd>
+                  <dt>Зачем</dt><dd>Это сырьё для аналитики, голоса и разборов конкурентов. Без него остальные аналитические скиллы работают вслепую</dd>
+                  <dt>Когда</dt><dd>Один раз полный сбор, потом обновлять раз в неделю или перед аналитикой</dd>
+                  <dt>Как запустить</dt><dd><span class="say">«залей мой архив»</span>, <span class="say">«скрапни конкурента …»</span></dd>
+                  <dt>Нужно</dt><dd>Apify</dd>
+                </dl>
+              </div>
+            </details>
+            <details class="sk-acc">
+              <summary class="sk-sum">
+                <div class="sk-sum-main">
+                  <div class="sk-title-row"><b>Распознавалка постов</b><code class="sk-cmd">raspoznavalka-postov</code></div>
+                  <span class="sk-prev">Анализировать смысл самих каруселей и роликов вместе с подписями</span>
+                </div>
+                <span class="sk-plus">+</span>
+              </summary>
+              <div class="sk-body">
+                <dl class="sk-dl">
+                  <dt>Что делает</dt><dd>Достаёт текст со слайдов каруселей и речь из рилсов в собранном архиве</dd>
+                  <dt>Зачем</dt><dd>Анализировать смысл самих каруселей и роликов вместе с подписями</dd>
+                  <dt>Когда</dt><dd>После сбора постов, перед аналитикой</dd>
+                  <dt>Как запустить</dt><dd><span class="say">«распознай тексты в архиве»</span></dd>
+                  <dt>Нужно</dt><dd>Ключи сервисов распознавания</dd>
+                </dl>
+              </div>
+            </details>
+            <details class="sk-acc">
+              <summary class="sk-sum">
+                <div class="sk-sum-main">
+                  <div class="sk-title-row"><b>Голос по постам</b><code class="sk-cmd">stil-golosa-po-postam</code></div>
+                  <span class="sk-prev">Писатели пишут твоим голосом, и тексты не выдают нейросеть</span>
+                </div>
+                <span class="sk-plus">+</span>
+              </summary>
+              <div class="sk-body">
+                <dl class="sk-dl">
+                  <dt>Что делает</dt><dd>По твоим опубликованным постам описывает, как ты пишешь: тон, ритм, любимые слова, форматирование. Отдельно для постов, каруселей и рилсов</dd>
+                  <dt>Зачем</dt><dd>Писатели пишут твоим голосом, и тексты не выдают нейросеть</dd>
+                  <dt>Когда</dt><dd>Один раз после сбора архива, обновлять раз в квартал</dd>
+                  <dt>Как запустить</dt><dd><span class="say">«сделай профиль моего голоса»</span></dd>
+                  <dt>Нужно</dt><dd>Собранный архив постов</dd>
+                </dl>
+              </div>
+            </details>
+            <details class="sk-acc">
+              <summary class="sk-sum">
+                <div class="sk-sum-main">
+                  <div class="sk-title-row"><b>Тон голоса</b><code class="sk-cmd">tov-analyzer</code></div>
+                  <span class="sk-prev">Получать тексты в своём стиле и вне этой системы</span>
+                </div>
+                <span class="sk-plus">+</span>
+              </summary>
+              <div class="sk-body">
+                <dl class="sk-dl">
+                  <dt>Что делает</dt><dd>По присланным постам делает документ о стиле письма, который можно вставить в любой другой ИИ-чат</dd>
+                  <dt>Зачем</dt><dd>Получать тексты в своём стиле и вне этой системы</dd>
+                  <dt>Когда</dt><dd>Один раз</dd>
+                  <dt>Как запустить</dt><dd><span class="say">«оцифруй мой tone of voice»</span></dd>
+                  <dt>Нужно</dt><dd>10-20 твоих постов</dd>
+                </dl>
+              </div>
+            </details>
+            <details class="sk-acc">
+              <summary class="sk-sum">
+                <div class="sk-sum-main">
+                  <div class="sk-title-row"><b>Свёртка источника</b><code class="sk-cmd">svertka-istochnika</code></div>
+                  <span class="sk-prev">Пополнять базу знаний, из которой потом пишутся посты</span>
+                </div>
+                <span class="sk-plus">+</span>
+              </summary>
+              <div class="sk-body">
+                <dl class="sk-dl">
+                  <dt>Что делает</dt><dd>Книгу, видео, подкаст или статью сжимает в короткую выжимку с цитатами, темами и блоком «как применить в моей нише»</dd>
+                  <dt>Зачем</dt><dd>Пополнять базу знаний, из которой потом пишутся посты</dd>
+                  <dt>Когда</dt><dd>Каждый раз, когда находишь ценный чужой материал</dd>
+                  <dt>Как запустить</dt><dd><span class="say">«сверни эту книгу»</span> и прикрепи файл или ссылку</dd>
+                  <dt>Нужно</dt><dd>Сам источник</dd>
+                </dl>
+              </div>
+            </details>
+            <details class="sk-acc">
+              <summary class="sk-sum">
+                <div class="sk-sum-main">
+                  <div class="sk-title-row"><b>Карта знаний</b><code class="sk-cmd">karta-znaniy</code></div>
+                  <span class="sk-prev">Быстро находить свои материалы, в том числе в Obsidian</span>
+                </div>
+                <span class="sk-plus">+</span>
+              </summary>
+              <div class="sk-body">
+                <dl class="sk-dl">
+                  <dt>Что делает</dt><dd>Обновляет главный файл-оглавление твоей базы: ссылки на аудиторию, метод, продукты, стиль, выжимки, аналитику</dd>
+                  <dt>Зачем</dt><dd>Быстро находить свои материалы, в том числе в Obsidian</dd>
+                  <dt>Когда</dt><dd>После крупных обновлений базы</dd>
+                  <dt>Как запустить</dt><dd><span class="say">«обнови карту знаний»</span></dd>
+                  <dt>Нужно</dt><dd>Ничего</dd>
+                </dl>
+              </div>
+            </details>
+            <details class="sk-acc">
+              <summary class="sk-sum">
+                <div class="sk-sum-main">
+                  <div class="sk-title-row"><b>Поиск фото</b><code class="sk-cmd">visual-research</code></div>
+                  <span class="sk-prev">Иллюстрировать посты и ролики реальными фото</span>
+                </div>
+                <span class="sk-plus">+</span>
+              </summary>
+              <div class="sk-body">
+                <dl class="sk-dl">
+                  <dt>Что делает</dt><dd>Находит публичные фото людей, событий и новостей в хорошем качестве и складывает в папку</dd>
+                  <dt>Зачем</dt><dd>Иллюстрировать посты и ролики реальными фото</dd>
+                  <dt>Когда</dt><dd>По задаче</dd>
+                  <dt>Как запустить</dt><dd><span class="say">«найди фото …»</span></dd>
+                  <dt>Нужно</dt><dd>Ничего</dd>
+                </dl>
+              </div>
+            </details>
+            <details class="sk-acc">
+              <summary class="sk-sum">
+                <div class="sk-sum-main">
+                  <div class="sk-title-row"><b>Расшифровка YouTube</b><code class="sk-cmd">youtube-transcript</code></div>
+                  <span class="sk-prev">Быстро взять материал из видео для выжимки, поста или разбора</span>
+                </div>
+                <span class="sk-plus">+</span>
+              </summary>
+              <div class="sk-body">
+                <dl class="sk-dl">
+                  <dt>Что делает</dt><dd>Скачивает текст YouTube-видео по ссылке</dd>
+                  <dt>Зачем</dt><dd>Быстро взять материал из видео для выжимки, поста или разбора</dd>
+                  <dt>Когда</dt><dd>По задаче</dd>
+                  <dt>Как запустить</dt><dd><span class="say">«расшифруй это видео»</span> + ссылка</dd>
+                  <dt>Нужно</dt><dd>Ничего</dd>
+                </dl>
+              </div>
+            </details>
+          </div>
+        </div>
+        <div class="sec-group">
+          <div class="sec-head">
+            <h4>Уроки, документы, система</h4>
+            <span class="sec-cnt">5</span>
+          </div>
+          <div class="sk-list">
+            <details class="sk-acc">
+              <summary class="sk-sum">
+                <div class="sk-sum-main">
+                  <div class="sk-title-row"><b>Презентация урока</b><code class="sk-cmd">prezentaciya-uroka</code></div>
+                  <span class="sk-prev">Собрать курс без лица и без дизайнера</span>
+                </div>
+                <span class="sk-plus">+</span>
+              </summary>
+              <div class="sk-body">
+                <dl class="sk-dl">
+                  <dt>Что делает</dt><dd>Обучающая презентация урока для твоего курса, по которой ученик сам всё понимает. Можно озвучить или записать на камеру, выгрузить в PDF</dd>
+                  <dt>Зачем</dt><dd>Собрать курс без лица и без дизайнера</dd>
+                  <dt>Когда</dt><dd>Под каждый урок курса</dd>
+                  <dt>Как запустить</dt><dd><span class="say">«сделай презентацию урока про …»</span></dd>
+                  <dt>Нужно</dt><dd>Тема урока</dd>
+                </dl>
+              </div>
+            </details>
+            <details class="sk-acc">
+              <summary class="sk-sum">
+                <div class="sk-sum-main">
+                  <div class="sk-title-row"><b>Прогревочные уроки</b><code class="sk-cmd">lesson-deck</code></div>
+                  <span class="sk-prev">Прогреть аудиторию к продаже через пользу</span>
+                </div>
+                <span class="sk-plus">+</span>
+              </summary>
+              <div class="sk-body">
+                <dl class="sk-dl">
+                  <dt>Что делает</dt><dd>Презентации бесплатных уроков, которые подводят к воркшопу или марафону</dd>
+                  <dt>Зачем</dt><dd>Прогреть аудиторию к продаже через пользу</dd>
+                  <dt>Когда</dt><dd>Перед запуском</dd>
+                  <dt>Как запустить</dt><dd><span class="say">«сделай прогревочный урок к воркшопу»</span></dd>
+                  <dt>Нужно</dt><dd>Тема воркшопа</dd>
+                </dl>
+              </div>
+            </details>
+            <details class="sk-acc">
+              <summary class="sk-sum">
+                <div class="sk-sum-main">
+                  <div class="sk-title-row"><b>Документы · ·</b><code class="sk-cmd">pdf</code></div>
+                  <span class="sk-prev">Гайды, отчёты, таблицы клиентам</span>
+                </div>
+                <span class="sk-plus">+</span>
+              </summary>
+              <div class="sk-body">
+                <dl class="sk-dl">
+                  <dt>Что делает</dt><dd>Читать, создавать и править PDF, презентации PowerPoint и таблицы Excel</dd>
+                  <dt>Зачем</dt><dd>Гайды, отчёты, таблицы клиентам</dd>
+                  <dt>Когда</dt><dd>По задаче</dd>
+                  <dt>Как запустить</dt><dd><span class="say">«собери это в PDF»</span></dd>
+                  <dt>Нужно</dt><dd>Ничего</dd>
+                </dl>
+              </div>
+            </details>
+            <details class="sk-acc">
+              <summary class="sk-sum">
+                <div class="sk-sum-main">
+                  <div class="sk-title-row"><b>Конвейер с проверкой</b><code class="sk-cmd">konveyer</code></div>
+                  <span class="sk-prev">Важная работа приходит проверенной, без пропущенных хвостов</span>
+                </div>
+                <span class="sk-plus">+</span>
+              </summary>
+              <div class="sk-body">
+                <dl class="sk-dl">
+                  <dt>Что делает</dt><dd>Четыре агента делят работу: один пишет задание, второй делает, третий проверяет свежим взглядом, четвёртый сверяет с твоей исходной просьбой</dd>
+                  <dt>Зачем</dt><dd>Важная работа приходит проверенной, без пропущенных хвостов</dd>
+                  <dt>Когда</dt><dd>Для крупных и важных задач</dd>
+                  <dt>Как запустить</dt><dd><span class="say">«прогони через конвейер: …»</span></dd>
+                  <dt>Нужно</dt><dd>Время, это дольше обычной работы</dd>
+                </dl>
+              </div>
+            </details>
+            <details class="sk-acc">
+              <summary class="sk-sum">
+                <div class="sk-sum-main">
+                  <div class="sk-title-row"><b>Свои скиллы и код ·</b><code class="sk-cmd">skill-craft</code></div>
+                  <span class="sk-prev">Достраивать систему под себя и делать свои цифровые продукты</span>
+                </div>
+                <span class="sk-plus">+</span>
+              </summary>
+              <div class="sk-body">
+                <dl class="sk-dl">
+                  <dt>Что делает</dt><dd>Первый создаёт и чинит скиллы. Второй ведёт любую разработку (бот, калькулятор, сервис) по 12 шагам от исследования до запуска</dd>
+                  <dt>Зачем</dt><dd>Достраивать систему под себя и делать свои цифровые продукты</dd>
+                  <dt>Когда</dt><dd>По задаче</dd>
+                  <dt>Как запустить</dt><dd><span class="say">«сделай мне скилл, который …»</span>, <span class="say">«сделай калькулятор …»</span></dd>
+                  <dt>Нужно</dt><dd>Ничего</dd>
+                </dl>
+              </div>
+            </details>
+          </div>
+        </div>
+      </div>
+    </details>
+    <details class="cekh-acc">
+      <summary class="cekh-sum">
+        <div class="cekh-sum-left">
+          <span class="cekh-num">Цех 2 · Производство</span>
+          <b>Тексты, карусели, мультики, AI-видео, ролики и моушн</b>
+          <span class="cekh-desc">Полный арсенал контент-завода: от постов и каруселей до аватаров, 2D-мультиков и «Монтажной».</span>
+        </div>
+        <div class="cekh-sum-right">
+          <span class="cekh-cnt">40 решений</span>
+          <span class="cekh-plus">+</span>
+        </div>
+      </summary>
+      <div class="cekh-body">
+        <div class="sec-group">
+          <div class="sec-head">
+            <h4>Тексты и посты</h4>
+            <span class="sec-cnt">17</span>
+          </div>
+          <p class="sec-intro">Все писатели читают твою базу (метод, аудитория, продукты, голос) и в конце сами вычищают нейросетевые штампы</p>
+          <div class="sk-list">
+            <details class="sk-acc">
+              <summary class="sk-sum">
+                <div class="sk-sum-main">
+                  <div class="sk-title-row"><b>План публикаций</b><code class="sk-cmd">setka-kontenta</code></div>
+                  <span class="sk-prev">Не придумывать каждый день, о чём писать, и держать баланс пользы, личного и продаж</span>
+                </div>
+                <span class="sk-plus">+</span>
+              </summary>
+              <div class="sk-body">
+                <dl class="sk-dl">
+                  <dt>Что делает</dt><dd>Собирает план на неделю, две или месяц для Instagram и Telegram: что и в какой день выходит, в каком формате. Может строить прогрев к запуску</dd>
+                  <dt>Зачем</dt><dd>Не придумывать каждый день, о чём писать, и держать баланс пользы, личного и продаж</dd>
+                  <dt>Когда</dt><dd>Раз в неделю или раз в месяц</dd>
+                  <dt>Как запустить</dt><dd><span class="say">«сделай контент-план на неделю»</span>, <span class="say">«запусти прогрев к курсу»</span></dd>
+                  <dt>Нужно</dt><dd>Заполненная база</dd>
+                </dl>
+              </div>
+            </details>
+            <details class="sk-acc">
+              <summary class="sk-sum">
+                <div class="sk-sum-main">
+                  <div class="sk-title-row"><b>Пост</b><code class="sk-cmd">post</code></div>
+                  <span class="sk-prev">Основной формат прогрева в канале</span>
+                </div>
+                <span class="sk-plus">+</span>
+              </summary>
+              <div class="sk-body">
+                <dl class="sk-dl">
+                  <dt>Что делает</dt><dd>Длинный пост-история для Telegram или LinkedIn на русском или английском, с проверкой независимым ревьюером</dd>
+                  <dt>Зачем</dt><dd>Основной формат прогрева в канале</dd>
+                  <dt>Когда</dt><dd>Каждый будний день или по плану</dd>
+                  <dt>Как запустить</dt><dd><span class="say">«напиши пост про …»</span></dd>
+                  <dt>Нужно</dt><dd>Тема или голосовое</dd>
+                </dl>
+              </div>
+            </details>
+            <details class="sk-acc">
+              <summary class="sk-sum">
+                <div class="sk-sum-main">
+                  <div class="sk-title-row"><b>Продающий пост</b><code class="sk-cmd">selling-post</code></div>
+                  <span class="sk-prev">Продавать курс, услугу или место на запуске</span>
+                </div>
+                <span class="sk-plus">+</span>
+              </summary>
+              <div class="sk-body">
+                <dl class="sk-dl">
+                  <dt>Что делает</dt><dd>Продающий пост по формуле из 9 блоков. Может усилить уже написанный</dd>
+                  <dt>Зачем</dt><dd>Продавать курс, услугу или место на запуске</dd>
+                  <dt>Когда</dt><dd>В дни продаж, обычно 1-2 раза в неделю или серией на запуске</dd>
+                  <dt>Как запустить</dt><dd><span class="say">«напиши продающий пост про …»</span></dd>
+                  <dt>Нужно</dt><dd>Продукт и цена</dd>
+                </dl>
+              </div>
+            </details>
+            <details class="sk-acc">
+              <summary class="sk-sum">
+                <div class="sk-sum-main">
+                  <div class="sk-title-row"><b>Польза с мягкой продажей</b><code class="sk-cmd">post-cta</code></div>
+                  <span class="sk-prev">Продавать без ощущения «мне продают»</span>
+                </div>
+                <span class="sk-plus">+</span>
+              </summary>
+              <div class="sk-body">
+                <dl class="sk-dl">
+                  <dt>Что делает</dt><dd>Пост, где большая часть настоящая польза, а в конце естественный переход к продукту</dd>
+                  <dt>Зачем</dt><dd>Продавать без ощущения «мне продают»</dd>
+                  <dt>Когда</dt><dd>Регулярно между полезными и продающими постами</dd>
+                  <dt>Как запустить</dt><dd><span class="say">«полезный пост с переходом на …»</span></dd>
+                  <dt>Нужно</dt><dd>Тема и продукт</dd>
+                </dl>
+              </div>
+            </details>
+            <details class="sk-acc">
+              <summary class="sk-sum">
+                <div class="sk-sum-main">
+                  <div class="sk-title-row"><b>Сторителлинг и провал ·</b><code class="sk-cmd">storytelling</code></div>
+                  <span class="sk-prev">Доверие и близость: люди покупают у живого человека</span>
+                </div>
+                <span class="sk-plus">+</span>
+              </summary>
+              <div class="sk-body">
+                <dl class="sk-dl">
+                  <dt>Что делает</dt><dd>Первый: случай из жизни, вывод и параллель с твоей темой. Второй: честная история о твоей ошибке с выводом</dd>
+                  <dt>Зачем</dt><dd>Доверие и близость: люди покупают у живого человека</dd>
+                  <dt>Когда</dt><dd>1-2 раза в неделю</dd>
+                  <dt>Как запустить</dt><dd><span class="say">«пост-история: вчера …»</span>, <span class="say">«пост про мой факап …»</span></dd>
+                  <dt>Нужно</dt><dd>Сама история, хоть голосовым</dd>
+                </dl>
+              </div>
+            </details>
+            <details class="sk-acc">
+              <summary class="sk-sum">
+                <div class="sk-sum-main">
+                  <div class="sk-title-row"><b>Разоблачение, возражения, рейтинг · ·</b><code class="sk-cmd">big-injustice</code></div>
+                  <span class="sk-prev">Снять возражения и показать, почему твой подход работает</span>
+                </div>
+                <span class="sk-plus">+</span>
+              </summary>
+              <div class="sk-body">
+                <dl class="sk-dl">
+                  <dt>Что делает</dt><dd>Разоблачение популярного заблуждения в нише. Короткие ответы на сомнения перед покупкой. Честное сравнение способов решить проблему, где выигрывает твой метод</dd>
+                  <dt>Зачем</dt><dd>Снять возражения и показать, почему твой подход работает</dd>
+                  <dt>Когда</dt><dd>Перед запуском и в прогреве</dd>
+                  <dt>Как запустить</dt><dd><span class="say">«пост-разоблачение мифа …»</span>, <span class="say">«закрой возражения перед продажей»</span></dd>
+                  <dt>Нужно</dt><dd>Список мифов или возражений</dd>
+                </dl>
+              </div>
+            </details>
+            <details class="sk-acc">
+              <summary class="sk-sum">
+                <div class="sk-sum-main">
+                  <div class="sk-title-row"><b>Кейс клиента</b><code class="sk-cmd">case-packager</code></div>
+                  <span class="sk-prev">Доказательство, что метод работает, в котором читатель узнаёт себя</span>
+                </div>
+                <span class="sk-plus">+</span>
+              </summary>
+              <div class="sk-body">
+                <dl class="sk-dl">
+                  <dt>Что делает</dt><dd>Задаёт вопросы о результате клиента и упаковывает его историю: с чем пришёл, что прошли, к чему пришёл</dd>
+                  <dt>Зачем</dt><dd>Доказательство, что метод работает, в котором читатель узнаёт себя</dd>
+                  <dt>Когда</dt><dd>После каждого яркого результата клиента</dd>
+                  <dt>Как запустить</dt><dd><span class="say">«упакуй кейс клиентки …»</span></dd>
+                  <dt>Нужно</dt><dd>Согласие клиента и факты результата</dd>
+                </dl>
+              </div>
+            </details>
+            <details class="sk-acc">
+              <summary class="sk-sum">
+                <div class="sk-sum-main">
+                  <div class="sk-title-row"><b>Новость в пост</b><code class="sk-cmd">newsjacking</code></div>
+                  <span class="sk-prev">Охват на волне инфоповода</span>
+                </div>
+                <span class="sk-plus">+</span>
+              </summary>
+              <div class="sk-body">
+                <dl class="sk-dl">
+                  <dt>Что делает</dt><dd>Берёт свежую новость и делает экспертный пост, где новость только крючок, а главное твой разбор</dd>
+                  <dt>Зачем</dt><dd>Охват на волне инфоповода</dd>
+                  <dt>Когда</dt><dd>Когда в нише или в стране громкое событие</dd>
+                  <dt>Как запустить</dt><dd><span class="say">«ньюсджекинг про …»</span></dd>
+                  <dt>Нужно</dt><dd>Новость или тема для поиска</dd>
+                </dl>
+              </div>
+            </details>
+            <details class="sk-acc">
+              <summary class="sk-sum">
+                <div class="sk-sum-main">
+                  <div class="sk-title-row"><b>Длинная статья</b><code class="sk-cmd">longform</code></div>
+                  <span class="sk-prev">Глубокий материал, который показывает экспертность</span>
+                </div>
+                <span class="sk-plus">+</span>
+              </summary>
+              <div class="sk-body">
+                <dl class="sk-dl">
+                  <dt>Что делает</dt><dd>Рассылка, статья для блога или LinkedIn на 800-3000 слов</dd>
+                  <dt>Зачем</dt><dd>Глубокий материал, который показывает экспертность</dd>
+                  <dt>Когда</dt><dd>Раз в неделю или месяц</dd>
+                  <dt>Как запустить</dt><dd><span class="say">«напиши статью про …»</span></dd>
+                  <dt>Нужно</dt><dd>Тема</dd>
+                </dl>
+              </div>
+            </details>
+            <details class="sk-acc">
+              <summary class="sk-sum">
+                <div class="sk-sum-main">
+                  <div class="sk-title-row"><b>Письмо</b><code class="sk-cmd">email</code></div>
+                  <span class="sk-prev">Прогревать и продавать по своей базе почты</span>
+                </div>
+                <span class="sk-plus">+</span>
+              </summary>
+              <div class="sk-body">
+                <dl class="sk-dl">
+                  <dt>Что делает</dt><dd>Готовое письмо для рассылки: тема, первая строка, текст, призыв</dd>
+                  <dt>Зачем</dt><dd>Прогревать и продавать по своей базе почты</dd>
+                  <dt>Когда</dt><dd>По графику рассылки</dd>
+                  <dt>Как запустить</dt><dd><span class="say">«напиши письмо подписчикам про …»</span></dd>
+                  <dt>Нужно</dt><dd>Сервис рассылок</dd>
+                </dl>
+              </div>
+            </details>
+            <details class="sk-acc">
+              <summary class="sk-sum">
+                <div class="sk-sum-main">
+                  <div class="sk-title-row"><b>Сообщение бота</b><code class="sk-cmd">bot-message</code></div>
+                  <span class="sk-prev">Чтобы подписчики бота нажали и перешли</span>
+                </div>
+                <span class="sk-plus">+</span>
+              </summary>
+              <div class="sk-body">
+                <dl class="sk-dl">
+                  <dt>Что делает</dt><dd>Короткое сообщение для рассылки бота (100-300 знаков) с 1-3 кнопками</dd>
+                  <dt>Зачем</dt><dd>Чтобы подписчики бота нажали и перешли</dd>
+                  <dt>Когда</dt><dd>При каждой рассылке по боту</dd>
+                  <dt>Как запустить</dt><dd><span class="say">«напиши пуш в бота про …»</span></dd>
+                  <dt>Нужно</dt><dd>Бот</dd>
+                </dl>
+              </div>
+            </details>
+            <details class="sk-acc">
+              <summary class="sk-sum">
+                <div class="sk-sum-main">
+                  <div class="sk-title-row"><b>Твиты и Threads</b><code class="sk-cmd">tweet</code></div>
+                  <span class="sk-prev">Охват в текстовых соцсетях</span>
+                </div>
+                <span class="sk-plus">+</span>
+              </summary>
+              <div class="sk-body">
+                <dl class="sk-dl">
+                  <dt>Что делает</dt><dd>Короткие посты и цепочки для X и Threads твоим голосом</dd>
+                  <dt>Зачем</dt><dd>Охват в текстовых соцсетях</dd>
+                  <dt>Когда</dt><dd>Ежедневно, если ведёшь эти площадки</dd>
+                  <dt>Как запустить</dt><dd><span class="say">«сделай тред про …»</span></dd>
+                  <dt>Нужно</dt><dd>Ничего</dd>
+                </dl>
+              </div>
+            </details>
+            <details class="sk-acc">
+              <summary class="sk-sum">
+                <div class="sk-sum-main">
+                  <div class="sk-title-row"><b>Шапка Instagram</b><code class="sk-cmd">ig-bio</code></div>
+                  <span class="sk-prev">Чтобы человек за 3 секунды понял, кто ты и зачем подписываться</span>
+                </div>
+                <span class="sk-plus">+</span>
+              </summary>
+              <div class="sk-body">
+                <dl class="sk-dl">
+                  <dt>Что делает</dt><dd>Имя профиля и описание до 150 знаков по формуле, которая приводит подписчиков</dd>
+                  <dt>Зачем</dt><dd>Чтобы человек за 3 секунды понял, кто ты и зачем подписываться</dd>
+                  <dt>Когда</dt><dd>Один раз и при смене позиционирования</dd>
+                  <dt>Как запустить</dt><dd><span class="say">«перепиши мою шапку»</span></dd>
+                  <dt>Нужно</dt><dd>Текущая шапка</dd>
+                </dl>
+              </div>
+            </details>
+            <details class="sk-acc">
+              <summary class="sk-sum">
+                <div class="sk-sum-main">
+                  <div class="sk-title-row"><b>Крючки и заголовки</b><code class="sk-cmd">hook-generator</code></div>
+                  <span class="sk-prev">Выбрать самый цепляющий заход или проверить несколько</span>
+                </div>
+                <span class="sk-plus">+</span>
+              </summary>
+              <div class="sk-body">
+                <dl class="sk-dl">
+                  <dt>Что делает</dt><dd>10 вариантов первой фразы, 5 заголовков и 3 идеи обложки к одному материалу</dd>
+                  <dt>Зачем</dt><dd>Выбрать самый цепляющий заход или проверить несколько</dd>
+                  <dt>Когда</dt><dd>К каждому важному посту или ролику</dd>
+                  <dt>Как запустить</dt><dd><span class="say">«дай хуки к этому тексту»</span></dd>
+                  <dt>Нужно</dt><dd>Готовый текст или тема</dd>
+                </dl>
+              </div>
+            </details>
+            <details class="sk-acc">
+              <summary class="sk-sum">
+                <div class="sk-sum-main">
+                  <div class="sk-title-row"><b>Тайм-коды подкаста</b><code class="sk-cmd">podcast-timecodes</code></div>
+                  <span class="sk-prev">Чтобы эфир или подкаст досматривали и переслушивали</span>
+                </div>
+                <span class="sk-plus">+</span>
+              </summary>
+              <div class="sk-body">
+                <dl class="sk-dl">
+                  <dt>Что делает</dt><dd>По расшифровке выпуска пишет заголовок, тайм-коды с интригой и призыв</dd>
+                  <dt>Зачем</dt><dd>Чтобы эфир или подкаст досматривали и переслушивали</dd>
+                  <dt>Когда</dt><dd>После каждого эфира</dd>
+                  <dt>Как запустить</dt><dd><span class="say">«сделай тайм-коды»</span> + расшифровка</dd>
+                  <dt>Нужно</dt><dd>Расшифровка</dd>
+                </dl>
+              </div>
+            </details>
+            <details class="sk-acc">
+              <summary class="sk-sum">
+                <div class="sk-sum-main">
+                  <div class="sk-title-row"><b>Адаптация и перевод ·</b><code class="sk-cmd">adaptation</code></div>
+                  <span class="sk-prev">Брать проверенные механики и выходить на второй язык</span>
+                </div>
+                <span class="sk-plus">+</span>
+              </summary>
+              <div class="sk-body">
+                <dl class="sk-dl">
+                  <dt>Что делает</dt><dd>Первый: чужой виральный текст или сценарий переписывает твоим голосом в том же формате. Второй: переносит контент между русским и английским с культурной адаптацией</dd>
+                  <dt>Зачем</dt><dd>Брать проверенные механики и выходить на второй язык</dd>
+                  <dt>Когда</dt><dd>По задаче</dd>
+                  <dt>Как запустить</dt><dd><span class="say">«адаптируй этот текст под меня»</span>, <span class="say">«сделай английскую версию»</span></dd>
+                  <dt>Нужно</dt><dd>Исходник</dd>
+                </dl>
+              </div>
+            </details>
+            <details class="sk-acc">
+              <summary class="sk-sum">
+                <div class="sk-sum-main">
+                  <div class="sk-title-row"><b>Чистка штампов ·</b><code class="sk-cmd">humaniser</code></div>
+                  <span class="sk-prev">Текст звучит как человек, и пост не теряет охват</span>
+                </div>
+                <span class="sk-plus">+</span>
+              </summary>
+              <div class="sk-body">
+                <dl class="sk-dl">
+                  <dt>Что делает</dt><dd>Первый находит и переписывает нейросетевые штампы твоим голосом. Второй маскирует слова, за которые Instagram и Threads режут охват (деньги, заработок и подобные), заменяя буквы на похожие символы</dd>
+                  <dt>Зачем</dt><dd>Текст звучит как человек, и пост не теряет охват</dd>
+                  <dt>Когда</dt><dd>Писатели включают их сами. Вручную для чужих текстов</dd>
+                  <dt>Как запустить</dt><dd><span class="say">«прогони через humaniser»</span>, <span class="say">«замаскируй стоп-слова»</span></dd>
+                  <dt>Нужно</dt><dd>Ничего</dd>
+                </dl>
+              </div>
+            </details>
+          </div>
+        </div>
+        <div class="sec-group">
+          <div class="sec-head">
+            <h4>Карусели, картинки, сторис</h4>
+            <span class="sec-cnt">7</span>
+          </div>
+          <div class="sk-list">
+            <details class="sk-acc">
+              <summary class="sk-sum">
+                <div class="sk-sum-main">
+                  <div class="sk-title-row"><b>Карусель</b><code class="sk-cmd">carousel</code></div>
+                  <span class="sk-prev">Карусели сохраняют и пересылают, они дают охват и подписки</span>
+                </div>
+                <span class="sk-plus">+</span>
+              </summary>
+              <div class="sk-body">
+                <dl class="sk-dl">
+                  <dt>Что делает</dt><dd>Карусель на 8-12 слайдов от текста до готовых картинок, плюс подпись. Для Instagram и LinkedIn</dd>
+                  <dt>Зачем</dt><dd>Карусели сохраняют и пересылают, они дают охват и подписки</dd>
+                  <dt>Когда</dt><dd>2-3 раза в неделю или по плану</dd>
+                  <dt>Как запустить</dt><dd><span class="say">«сделай карусель про …»</span></dd>
+                  <dt>Нужно</dt><dd>Тема</dd>
+                </dl>
+              </div>
+            </details>
+            <details class="sk-acc">
+              <summary class="sk-sum">
+                <div class="sk-sum-main">
+                  <div class="sk-title-row"><b>Уникализатор каруселей</b><code class="sk-cmd">carousel-uniqualizer</code></div>
+                  <span class="sk-prev">Повторить карусель, которая уже доказала охват, под своим брендом</span>
+                </div>
+                <span class="sk-plus">+</span>
+              </summary>
+              <div class="sk-body">
+                <dl class="sk-dl">
+                  <dt>Что делает</dt><dd>Берёт виральную карусель конкурента, переводит и переписывает текст, перерисовывает слайды в твоём стиле и добавляет твой финальный призыв. Подготовку пакета делает <span class="cmd">viral-content-prep</span></dd>
+                  <dt>Зачем</dt><dd>Повторить карусель, которая уже доказала охват, под своим брендом</dd>
+                  <dt>Когда</dt><dd>Пачками по найденным донорам</dd>
+                  <dt>Как запустить</dt><dd><span class="say">«прогони эту карусель целиком»</span> + ссылка</dd>
+                  <dt>Нужно</dt><dd>Доступ к генерации картинок</dd>
+                </dl>
+              </div>
+            </details>
+            <details class="sk-acc">
+              <summary class="sk-sum">
+                <div class="sk-sum-main">
+                  <div class="sk-title-row"><b>Картинка-пост и картинка к посту ·</b><code class="sk-cmd">single-image</code></div>
+                  <span class="sk-prev">Визуал к постам без дизайнера и фотостоков</span>
+                </div>
+                <span class="sk-plus">+</span>
+              </summary>
+              <div class="sk-body">
+                <dl class="sk-dl">
+                  <dt>Что делает</dt><dd>Первый: одиночная картинка-пост с подписью (схема, скрин результата, цитата). Второй: живая фотореалистичная картинка к тексту без пластикового «нейро-вида»</dd>
+                  <dt>Зачем</dt><dd>Визуал к постам без дизайнера и фотостоков</dd>
+                  <dt>Когда</dt><dd>К постам по необходимости</dd>
+                  <dt>Как запустить</dt><dd><span class="say">«сделай картинку к посту»</span></dd>
+                  <dt>Нужно</dt><dd>Генерация картинок, перед тратой просит подтверждение</dd>
+                </dl>
+              </div>
+            </details>
+            <details class="sk-acc">
+              <summary class="sk-sum">
+                <div class="sk-sum-main">
+                  <div class="sk-title-row"><b>Сторис</b><code class="sk-cmd">сторизмейкер</code></div>
+                  <span class="sk-prev">Новый человек заходит в профиль и сразу понимает, что ты предлагаешь</span>
+                </div>
+                <span class="sk-plus">+</span>
+              </summary>
+              <div class="sk-body">
+                <dl class="sk-dl">
+                  <dt>Что делает</dt><dd>Продающие сторис и закреплённые подборки Instagram под холодную аудиторию: структура, тексты твоим голосом, готовые картинки и видео</dd>
+                  <dt>Зачем</dt><dd>Новый человек заходит в профиль и сразу понимает, что ты предлагаешь</dd>
+                  <dt>Когда</dt><dd>При упаковке профиля и под каждый запуск</dd>
+                  <dt>Как запустить</dt><dd><span class="say">«сделай продающие сторис»</span></dd>
+                  <dt>Нужно</dt><dd>Твои фото</dd>
+                </dl>
+              </div>
+            </details>
+            <details class="sk-acc">
+              <summary class="sk-sum">
+                <div class="sk-sum-main">
+                  <div class="sk-title-row"><b>Брендбук</b><code class="sk-cmd">brandkit</code></div>
+                  <span class="sk-prev">Единый узнаваемый вид во всех соцсетях</span>
+                </div>
+                <span class="sk-plus">+</span>
+              </summary>
+              <div class="sk-body">
+                <dl class="sk-dl">
+                  <dt>Что делает</dt><dd>Визуальный стиль бренда: логотип, цвета, доски-презентации стиля</dd>
+                  <dt>Зачем</dt><dd>Единый узнаваемый вид во всех соцсетях</dd>
+                  <dt>Когда</dt><dd>Один раз и при ребрендинге</dd>
+                  <dt>Как запустить</dt><dd><span class="say">«сделай брендбук»</span></dd>
+                  <dt>Нужно</dt><dd>Генерация картинок</dd>
+                </dl>
+              </div>
+            </details>
+            <details class="sk-acc">
+              <summary class="sk-sum">
+                <div class="sk-sum-main">
+                  <div class="sk-title-row"><b>Higgsfield: реклама, товар, маркетплейс, лицо · · ·</b><code class="sk-cmd">higgsfield-generate</code></div>
+                  <span class="sk-prev">Профессиональный визуал без фотографа и студии</span>
+                </div>
+                <span class="sk-plus">+</span>
+              </summary>
+              <div class="sk-body">
+                <dl class="sk-dl">
+                  <dt>Что делает</dt><dd>Картинки и видео через Higgsfield: рекламные ролики и UGC, студийное товарное фото, карточки для маркетплейса, обучение модели на твоём лице, чтобы генерировать тебя в любых сценах</dd>
+                  <dt>Зачем</dt><dd>Профессиональный визуал без фотографа и студии</dd>
+                  <dt>Когда</dt><dd>По задаче</dd>
+                  <dt>Как запустить</dt><dd><span class="say">«сделай товарное фото»</span>, <span class="say">«обучи мою модель лица»</span></dd>
+                  <dt>Нужно</dt><dd>Аккаунт Higgsfield с кредитами</dd>
+                </dl>
+              </div>
+            </details>
+            <details class="sk-acc">
+              <summary class="sk-sum">
+                <div class="sk-sum-main">
+                  <div class="sk-title-row"><b>Анимация картинки</b><code class="sk-cmd">motion-design-prompter</code></div>
+                  <span class="sk-prev">Из обложки или афиши сделать движущийся ролик</span>
+                </div>
+                <span class="sk-plus">+</span>
+              </summary>
+              <div class="sk-body">
+                <dl class="sk-dl">
+                  <dt>Что делает</dt><dd>По статичной картинке или постеру пишет готовый промпт, чтобы оживить её в Higgsfield</dd>
+                  <dt>Зачем</dt><dd>Из обложки или афиши сделать движущийся ролик</dd>
+                  <dt>Когда</dt><dd>По задаче</dd>
+                  <dt>Как запустить</dt><dd><span class="say">«оживи эту картинку»</span> + файл</dd>
+                  <dt>Нужно</dt><dd>Higgsfield</dd>
+                </dl>
+              </div>
+            </details>
+          </div>
+        </div>
+        <div class="sec-group">
+          <div class="sec-head">
+            <h4>Мультики</h4>
+            <span class="sec-cnt">3</span>
+          </div>
+          <p class="sec-intro">Короткие ролики с героями без съёмки и без твоего лица. Героя, его вид, мир, цвета и голос выбираешь сама, на любой вопрос можно ответить «выбери за меня» или прислать картинку. Автор системы проверял мультики на Mac, на Windows они пока не проверены</p>
+          <div class="sk-list">
+            <details class="sk-acc">
+              <summary class="sk-sum">
+                <div class="sk-sum-main">
+                  <div class="sk-title-row"><b>Проводник по мультикам</b><code class="sk-cmd">multiki</code></div>
+                  <span class="sk-prev">Не разбираться в форматах самой</span>
+                </div>
+                <span class="sk-plus">+</span>
+              </summary>
+              <div class="sk-body">
+                <dl class="sk-dl">
+                  <dt>Что делает</dt><dd>Показывает все шесть форматов простыми словами, до выбора называет время и сколько уйдёт картинок, проверяет компьютер и ведёт в нужный формат</dd>
+                  <dt>Зачем</dt><dd>Не разбираться в форматах самой</dd>
+                  <dt>Когда</dt><dd>Всегда начинай с него, если не знаешь, какой формат нужен</dd>
+                  <dt>Как запустить</dt><dd><span class="say">«хочу мультик»</span></dd>
+                  <dt>Нужно</dt><dd>Ничего</dd>
+                </dl>
+              </div>
+            </details>
+            <details class="sk-acc">
+              <summary class="sk-sum">
+                <div class="sk-sum-main">
+                  <div class="sk-title-row"><b>Фабрика своего формата</b><code class="sk-cmd">multik-fabrika</code></div>
+                  <span class="sk-prev">Делать понравившийся формат серией, каждый раз одной командой</span>
+                </div>
+                <span class="sk-plus">+</span>
+              </summary>
+              <div class="sk-body">
+                <dl class="sk-dl">
+                  <dt>Что делает</dt><dd>По примеру чужого мультика (файл, ссылка, скрины или описание) создаёт тебе собственный скилл с той же механикой и твоими героями</dd>
+                  <dt>Зачем</dt><dd>Делать понравившийся формат серией, каждый раз одной командой</dd>
+                  <dt>Когда</dt><dd>Когда увидела мультик, который хочешь повторять</dd>
+                  <dt>Как запустить</dt><dd><span class="say">«вот пример мультика, хочу такой же формат»</span></dd>
+                  <dt>Нужно</dt><dd>Пример</dd>
+                </dl>
+              </div>
+            </details>
+            <details class="sk-acc">
+              <summary class="sk-sum">
+                <div class="sk-sum-main">
+                  <div class="sk-title-row"><b>Шесть форматов</b></div>
+                  <span class="sk-prev"></span>
+                </div>
+                <span class="sk-plus">+</span>
+              </summary>
+              <div class="sk-body">
+                <dl class="sk-dl">
+                </dl>
+              </div>
+            </details>
+          </div>
+        </div>
+        <div class="sec-group">
+          <div class="sec-head">
+            <h4>ИИ-видео без съёмки</h4>
+            <span class="sec-cnt">4</span>
+          </div>
+          <div class="sk-list">
+            <details class="sk-acc">
+              <summary class="sk-sum">
+                <div class="sk-sum-main">
+                  <div class="sk-title-row"><b>AI-криэйтор</b><code class="sk-cmd">/ai-kreator</code><span class="sk-new">новое</span></div>
+                  <span class="sk-prev">Трендовые ИИ-ролики и визуал, не разбираясь в нейросетях и промптах</span>
+                </div>
+                <span class="sk-plus">+</span>
+              </summary>
+              <div class="sk-body">
+                <dl class="sk-dl">
+                  <dt>Что делает</dt><dd>14 форматов через Higgsfield одной командой: карта персонажа, раскадровка, обложка с надписью, серия в одном стиле, правка картинки, оживление фото, морфинг, клип из нескольких сцен, говорящий персонаж, мини-мультфильм, клип под трек, звук, повтор трендового ролика по ссылке, любая идея вне каталога</dd>
+                  <dt>Зачем</dt><dd>Трендовые ИИ-ролики и визуал, не разбираясь в нейросетях и промптах</dd>
+                  <dt>Когда</dt><dd>По задаче. Сам не включается, только командой</dd>
+                  <dt>Как запустить</dt><dd><span class="say">/ai-kreator oblozhka обложка с надписью «…»</span>. Без списаний, чтобы посмотреть смету: добавь в конец <span class="say">--suho</span></dd>
+                  <dt>Нужно</dt><dd>Аккаунт Higgsfield с кредитами. До первой генерации показывает смету, выше лимита спрашивает твоё «да»</dd>
+                </dl>
+              </div>
+            </details>
+            <details class="sk-acc">
+              <summary class="sk-sum">
+                <div class="sk-sum-main">
+                  <div class="sk-title-row"><b>ИИ-монтаж без лица</b><code class="sk-cmd">ai-montazh</code><span class="sk-new">новое</span></div>
+                  <span class="sk-prev">Экспертные ролики без съёмки себя</span>
+                </div>
+                <span class="sk-plus">+</span>
+              </summary>
+              <div class="sk-body">
+                <dl class="sk-dl">
+                  <dt>Что делает</dt><dd>Ролик на белом фоне с настоящими логотипами и записями работы сервисов, фото-крючком, твоим голосом (запись или клон) и тихой музыкой. Может повторить структуру чужого ролика</dd>
+                  <dt>Зачем</dt><dd>Экспертные ролики без съёмки себя</dd>
+                  <dt>Когда</dt><dd>Рубрикой, несколько раз в неделю</dd>
+                  <dt>Как запустить</dt><dd><span class="say">/ai-montazh тема ролика</span>, <span class="say">«повтори этот ролик без лица»</span></dd>
+                  <dt>Нужно</dt><dd>Твой голос записью или клоном</dd>
+                </dl>
+              </div>
+            </details>
+            <details class="sk-acc">
+              <summary class="sk-sum">
+                <div class="sk-sum-main">
+                  <div class="sk-title-row"><b>Размножение рекламы</b><code class="sk-cmd">genjutsu-ads</code><span class="sk-new">новое</span></div>
+                  <span class="sk-prev">Десятки версий рекламы под разные аудитории из одного ролика</span>
+                </div>
+                <span class="sk-plus">+</span>
+              </summary>
+              <div class="sk-body">
+                <dl class="sk-dl">
+                  <dt>Что делает</dt><dd>Делает один рекламный ролик с героем и затем подменяет внутри него персонажа, продукт, место и язык, сохраняя движение камеры и склейки</dd>
+                  <dt>Зачем</dt><dd>Десятки версий рекламы под разные аудитории из одного ролика</dd>
+                  <dt>Когда</dt><dd>При запуске рекламы и тестах</dd>
+                  <dt>Как запустить</dt><dd><span class="say">«размножь ролик под разные аудитории»</span></dd>
+                  <dt>Нужно</dt><dd>Higgsfield</dd>
+                </dl>
+              </div>
+            </details>
+            <details class="sk-acc">
+              <summary class="sk-sum">
+                <div class="sk-sum-main">
+                  <div class="sk-title-row"><b>Стиль монтажа в Omni ·</b><code class="sk-cmd">montazh-v-omni</code><span class="sk-new">новое</span></div>
+                  <span class="sk-prev">Твой ролик в стиле дорогого монтажа</span>
+                </div>
+                <span class="sk-plus">+</span>
+              </summary>
+              <div class="sk-body">
+                <dl class="sk-dl">
+                  <dt>Что делает</dt><dd>Забирает стиль монтажа из понравившегося видео и пишет промпты для Google Omni Flash под твой ролик. <span class="cmd">omni-flash</span> сам прогоняет говорящий кусок через Google Flow: добавляет графику и анимированные субтитры</dd>
+                  <dt>Зачем</dt><dd>Твой ролик в стиле дорогого монтажа</dd>
+                  <dt>Когда</dt><dd>По задаче</dd>
+                  <dt>Как запустить</dt><dd><span class="say">«забери стиль монтажа»</span> + ссылка</dd>
+                  <dt>Нужно</dt><dd>Доступ к Google Flow</dd>
+                </dl>
+              </div>
+            </details>
+          </div>
+        </div>
+        <div class="sec-group">
+          <div class="sec-head">
+            <h4>Видео с тобой или двойником</h4>
+            <span class="sec-cnt">7</span>
+          </div>
+          <p class="sec-intro">Цифровой двойник - твой аватар в HeyGen, который говорит твоим голосом. Ролик можно снять самой или сгенерировать двойником, монтаж одинаковый</p>
+          <div class="sk-list">
+            <details class="sk-acc">
+              <summary class="sk-sum">
+                <div class="sk-sum-main">
+                  <div class="sk-title-row"><b>Сценарий ролика</b><code class="sk-cmd">video</code></div>
+                  <span class="sk-prev">Снимать по готовому тексту и укладываться в нужную длину</span>
+                </div>
+                <span class="sk-plus">+</span>
+              </summary>
+              <div class="sk-body">
+                <dl class="sk-dl">
+                  <dt>Что делает</dt><dd>Текст ролика от 15 секунд до часа, заголовок и задание на монтаж. Может взять твою надиктовку или повторить структуру донора</dd>
+                  <dt>Зачем</dt><dd>Снимать по готовому тексту и укладываться в нужную длину</dd>
+                  <dt>Когда</dt><dd>Перед каждой съёмкой</dd>
+                  <dt>Как запустить</dt><dd><span class="say">«напиши сценарий рилса про …»</span></dd>
+                  <dt>Нужно</dt><dd>Тема</dd>
+                </dl>
+              </div>
+            </details>
+            <details class="sk-acc">
+              <summary class="sk-sum">
+                <div class="sk-sum-main">
+                  <div class="sk-title-row"><b>Монтаж разговорного ролика</b><code class="sk-cmd">talking-head-replica</code></div>
+                  <span class="sk-prev">Готовый рилс из сырой записи без монтажёра</span>
+                </div>
+                <span class="sk-plus">+</span>
+              </summary>
+              <div class="sk-body">
+                <dl class="sk-dl">
+                  <dt>Что делает</dt><dd>Монтирует ролик, где ты говоришь в камеру, по схеме виральных роликов: убирает неудачные дубли, крупные субтитры по 1-2 слова, вставки экрана, плашку с кодовым словом. Подходит и для записи двойника</dd>
+                  <dt>Зачем</dt><dd>Готовый рилс из сырой записи без монтажёра</dd>
+                  <dt>Когда</dt><dd>После каждой съёмки</dd>
+                  <dt>Как запустить</dt><dd><span class="say">«смонтируй разговорный ролик»</span></dd>
+                  <dt>Нужно</dt><dd>Твоя запись</dd>
+                </dl>
+              </div>
+            </details>
+            <details class="sk-acc">
+              <summary class="sk-sum">
+                <div class="sk-sum-main">
+                  <div class="sk-title-row"><b>Повтор виралки с двойником</b><code class="sk-cmd">replicate-viral</code></div>
+                  <span class="sk-prev">Ролики по проверенным донорам без съёмки</span>
+                </div>
+                <span class="sk-plus">+</span>
+              </summary>
+              <div class="sk-body">
+                <dl class="sk-dl">
+                  <dt>Что делает</dt><dd>По ссылке на чужой виральный ролик пишет твой текст и делает ролик, где говорит твой цифровой двойник</dd>
+                  <dt>Зачем</dt><dd>Ролики по проверенным донорам без съёмки</dd>
+                  <dt>Когда</dt><dd>Под каждого найденного донора</dd>
+                  <dt>Как запустить</dt><dd><span class="say">/replicate-viral ссылка</span></dd>
+                  <dt>Нужно</dt><dd>Аккаунт HeyGen с твоим аватаром и клоном голоса</dd>
+                </dl>
+              </div>
+            </details>
+            <details class="sk-acc">
+              <summary class="sk-sum">
+                <div class="sk-sum-main">
+                  <div class="sk-title-row"><b>Образ для двойника</b><code class="sk-cmd">dvoynik-look</code><span class="sk-new">новое</span></div>
+                  <span class="sk-prev">Ролики двойника не выглядят одинаково</span>
+                </div>
+                <span class="sk-plus">+</span>
+              </summary>
+              <div class="sk-body">
+                <dl class="sk-dl">
+                  <dt>Что делает</dt><dd>Подбирает тебе новый образ и фон из 32 вариантов под тему ролика и выдаёт готовые промпты для съёмки двойника в этом образе</dd>
+                  <dt>Зачем</dt><dd>Ролики двойника не выглядят одинаково</dd>
+                  <dt>Когда</dt><dd>Под каждую серию роликов</dd>
+                  <dt>Как запустить</dt><dd><span class="say">«какой образ под ролик про …»</span></dd>
+                  <dt>Нужно</dt><dd>HeyGen</dd>
+                </dl>
+              </div>
+            </details>
+            <details class="sk-acc">
+              <summary class="sk-sum">
+                <div class="sk-sum-main">
+                  <div class="sk-title-row"><b>Аватар, голос, новости аватаром · ·</b><code class="sk-cmd">avatar-generate</code></div>
+                  <span class="sk-prev">Ежедневные ролики без записи</span>
+                </div>
+                <span class="sk-plus">+</span>
+              </summary>
+              <div class="sk-body">
+                <dl class="sk-dl">
+                  <dt>Что делает</dt><dd>Говорящий аватар по тексту, озвучка текста твоим клонированным голосом, ежедневные новости ниши, которые читает аватар</dd>
+                  <dt>Зачем</dt><dd>Ежедневные ролики без записи</dd>
+                  <dt>Когда</dt><dd>Ежедневно или по рубрике</dd>
+                  <dt>Как запустить</dt><dd><span class="say">/avatar текст</span>, <span class="say">/voice текст</span></dd>
+                  <dt>Нужно</dt><dd>HeyGen и ElevenLabs с твоими аватаром и голосом</dd>
+                </dl>
+              </div>
+            </details>
+            <details class="sk-acc">
+              <summary class="sk-sum">
+                <div class="sk-sum-main">
+                  <div class="sk-title-row"><b>Монтаж разговором ·</b><code class="sk-cmd">video-use</code></div>
+                  <span class="sk-prev">Монтировать, просто описывая, что нужно</span>
+                </div>
+                <span class="sk-plus">+</span>
+              </summary>
+              <div class="sk-body">
+                <dl class="sk-dl">
+                  <dt>Что делает</dt><dd>Первый: монтаж любого видео словами (вырезать, цвет, субтитры, графика). Второй: склеивает несколько отрывков в один ролик, обрезая тишину по краям</dd>
+                  <dt>Зачем</dt><dd>Монтировать, просто описывая, что нужно</dd>
+                  <dt>Когда</dt><dd>По задаче</dd>
+                  <dt>Как запустить</dt><dd><span class="say">«склей отрывки из папки в один ролик»</span></dd>
+                  <dt>Нужно</dt><dd>Видеофайлы</dd>
+                </dl>
+              </div>
+            </details>
+            <details class="sk-acc">
+              <summary class="sk-sum">
+                <div class="sk-sum-main">
+                  <div class="sk-title-row"><b>Субтитры и плашки · ·</b><code class="sk-cmd">embedded-captions</code></div>
+                  <span class="sk-prev">Ролик смотрят без звука и досматривают</span>
+                </div>
+                <span class="sk-plus">+</span>
+              </summary>
+              <div class="sk-body">
+                <dl class="sk-dl">
+                  <dt>Что делает</dt><dd>Накладывает субтитры в одном из 35 стилей, в том числе «за спиной» спикера. Чисто стирает вшитые чужие субтитры. Добавляет поверх видео заголовки, подписи, цифры, цитаты</dd>
+                  <dt>Зачем</dt><dd>Ролик смотрят без звука и досматривают</dd>
+                  <dt>Когда</dt><dd>На каждом ролике по необходимости</dd>
+                  <dt>Как запустить</dt><dd><span class="say">«наложи субтитры»</span>, <span class="say">«убери субтитры из этого видео»</span></dd>
+                  <dt>Нужно</dt><dd>Видеофайл</dd>
+                </dl>
+              </div>
+            </details>
+          </div>
+        </div>
+        <div class="sec-group">
+          <div class="sec-head">
+            <h4>Моушн-графика и объясняющие видео</h4>
+            <span class="sec-cnt">2</span>
+          </div>
+          <p class="sec-intro">Здесь видео собирается из графики, текста и анимации, без съёмки. Главный вход один: hyperframes . Он сам выберет нужный инструмент ниже</p>
+          <div class="sk-list">
+            <details class="sk-acc">
+              <summary class="sk-sum">
+                <div class="sk-sum-main">
+                  <div class="sk-title-row"><b>Видео из графики</b><code class="sk-cmd">hyperframes</code></div>
+                  <span class="sk-prev">Не выбирать инструмент самой</span>
+                </div>
+                <span class="sk-plus">+</span>
+              </summary>
+              <div class="sk-body">
+                <dl class="sk-dl">
+                  <dt>Что делает</dt><dd>Единый вход для любого графического видео: промо, объяснение, титры, слайд-шоу, оверлей. Сам подключает нужные подскиллы (анимация, звук, субтитры, библиотека готовых эффектов)</dd>
+                  <dt>Зачем</dt><dd>Не выбирать инструмент самой</dd>
+                  <dt>Когда</dt><dd>Всегда, когда нужен анимированный ролик без съёмки</dd>
+                  <dt>Как запустить</dt><dd><span class="say">«сделай анимированное видео про …»</span></dd>
+                  <dt>Нужно</dt><dd>Ничего</dd>
+                </dl>
+              </div>
+            </details>
+            <details class="sk-acc">
+              <summary class="sk-sum">
+                <div class="sk-sum-main">
+                  <div class="sk-title-row"><b>Готовые сценарии видео</b></div>
+                  <span class="sk-prev"></span>
+                </div>
+                <span class="sk-plus">+</span>
+              </summary>
+              <div class="sk-body">
+                <dl class="sk-dl">
+                </dl>
+              </div>
+            </details>
+          </div>
+        </div>
+      </div>
+    </details>
+    <details class="cekh-acc">
+      <summary class="cekh-sum">
+        <div class="cekh-sum-left">
+          <span class="cekh-num">Цех 3 · Видимость</span>
+          <b>Радар конкурентов и разбор виральных доноров</b>
+          <span class="cekh-desc">Ежедневный мониторинг рынка, поиск залетевших роликов и адаптация под ваш голос без плагиата.</span>
+        </div>
+        <div class="cekh-sum-right">
+          <span class="cekh-cnt">12 решений</span>
+          <span class="cekh-plus">+</span>
+        </div>
+      </summary>
+      <div class="cekh-body">
+        <div class="sec-group">
+          <div class="sec-head">
+            <h4>Конкуренты и виральные доноры</h4>
+            <span class="sec-cnt">7</span>
+          </div>
+          <p class="sec-intro">Донор - чужой пост или ролик, который уже собрал много просмотров. Из него берут механику и переписывают под себя</p>
+          <div class="sk-list">
+            <details class="sk-acc">
+              <summary class="sk-sum">
+                <div class="sk-sum-main">
+                  <div class="sk-title-row"><b>Радар конкурентов в Telegram</b><code class="sk-cmd">konkurent-radar</code><span class="sk-new">новое</span></div>
+                  <span class="sk-prev">Каждую неделю видеть рынок целиком: какие смыслы уже заняты, где свободное место для тебя, когда...</span>
+                </div>
+                <span class="sk-plus">+</span>
+              </summary>
+              <div class="sk-body">
+                <dl class="sk-dl">
+                  <dt>Что делает</dt><dd>Раз в неделю собирает новые посты Telegram-каналов конкурентов и раскладывает по трём линиям: о чём они пишут, что и как продают (начинка продукта и оффер вокруг неё), какие механики запуска используют. Ловит их продажи с датами и ссылками</dd>
+                  <dt>Зачем</dt><dd>Каждую неделю видеть рынок целиком: какие смыслы уже заняты, где свободное место для тебя, когда конкуренты запускаются</dd>
+                  <dt>Когда</dt><dd>Раз в неделю. Полную карту смыслов рынка пересобирать раз в 2-3 месяца</dd>
+                  <dt>Как запустить</dt><dd><span class="say">«радар конкурентов»</span>, <span class="say">«снимок рынка»</span></dd>
+                  <dt>Нужно</dt><dd>Список каналов конкурентов</dd>
+                </dl>
+              </div>
+            </details>
+            <details class="sk-acc">
+              <summary class="sk-sum">
+                <div class="sk-sum-main">
+                  <div class="sk-title-row"><b>Ежедневный разбор роликов</b><code class="sk-cmd">competitors-daily-scan</code></div>
+                  <span class="sk-prev">Каждое утро видеть, что залетает в нише, и брать это в работу</span>
+                </div>
+                <span class="sk-plus">+</span>
+              </summary>
+              <div class="sk-body">
+                <dl class="sk-dl">
+                  <dt>Что делает</dt><dd>Берёт ролики конкурентов, вышедшие сегодня (Instagram, TikTok, YouTube Shorts), выбирает самые виральные и делает по каждому разбор: текст, кадры, заголовок</dd>
+                  <dt>Зачем</dt><dd>Каждое утро видеть, что залетает в нише, и брать это в работу</dd>
+                  <dt>Когда</dt><dd>Каждый день или в дни производства роликов</dd>
+                  <dt>Как запустить</dt><dd><span class="say">«скан конкурентов за сегодня»</span></dd>
+                  <dt>Нужно</dt><dd>Список аккаунтов конкурентов</dd>
+                </dl>
+              </div>
+            </details>
+            <details class="sk-acc">
+              <summary class="sk-sum">
+                <div class="sk-sum-main">
+                  <div class="sk-title-row"><b>Сводка по конкурентам</b><code class="sk-cmd">svyortka-analitik-konkurentov</code></div>
+                  <span class="sk-prev">Видеть общую картину по всем конкурентам сразу</span>
+                </div>
+                <span class="sk-plus">+</span>
+              </summary>
+              <div class="sk-body">
+                <dl class="sk-dl">
+                  <dt>Что делает</dt><dd>Сводит все разборы конкурентов в один документ: что работает у нескольких сразу, чего избегать, чем ты можешь отличаться</dd>
+                  <dt>Зачем</dt><dd>Видеть общую картину по всем конкурентам сразу</dd>
+                  <dt>Когда</dt><dd>После каждой пачки разборов</dd>
+                  <dt>Как запустить</dt><dd><span class="say">«обнови сводку по конкурентам»</span></dd>
+                  <dt>Нужно</dt><dd>Сделанные разборы</dd>
+                </dl>
+              </div>
+            </details>
+            <details class="sk-acc">
+              <summary class="sk-sum">
+                <div class="sk-sum-main">
+                  <div class="sk-title-row"><b>Найди виралку</b><code class="sk-cmd">найди-виралку</code></div>
+                  <span class="sk-prev">Быстро найти доноров под тему недели</span>
+                </div>
+                <span class="sk-plus">+</span>
+              </summary>
+              <div class="sk-body">
+                <dl class="sk-dl">
+                  <dt>Что делает</dt><dd>Находит виральные ролики и карусели по теме и отдаёт список ссылок. Ничего не скачивает</dd>
+                  <dt>Зачем</dt><dd>Быстро найти доноров под тему недели</dd>
+                  <dt>Когда</dt><dd>Перед производством контента</dd>
+                  <dt>Как запустить</dt><dd><span class="say">«найди виралку про …»</span></dd>
+                  <dt>Нужно</dt><dd>Ничего</dd>
+                </dl>
+              </div>
+            </details>
+            <details class="sk-acc">
+              <summary class="sk-sum">
+                <div class="sk-sum-main">
+                  <div class="sk-title-row"><b>Лаборатория Reels</b><code class="sk-cmd">reels-lab</code></div>
+                  <span class="sk-prev">Получить пачку сценариев рилсов за один заход</span>
+                </div>
+                <span class="sk-plus">+</span>
+              </summary>
+              <div class="sk-body">
+                <dl class="sk-dl">
+                  <dt>Что делает</dt><dd>Смотрит топовые рилсы конкурентов, предлагает 5 тем и пишет 5 сценариев твоим голосом без плагиата</dd>
+                  <dt>Зачем</dt><dd>Получить пачку сценариев рилсов за один заход</dd>
+                  <dt>Когда</dt><dd>Раз в неделю или под партию съёмок</dd>
+                  <dt>Как запустить</dt><dd><span class="say">«Лаборатория, давай сценарии»</span></dd>
+                  <dt>Нужно</dt><dd>Apify</dd>
+                </dl>
+              </div>
+            </details>
+            <details class="sk-acc">
+              <summary class="sk-sum">
+                <div class="sk-sum-main">
+                  <div class="sk-title-row"><b>Радары форматов · ·</b><code class="sk-cmd">ig-carousel-radar</code></div>
+                  <span class="sk-prev">Брать идеи с англоязычного рынка раньше, чем они дойдут до русскоязычного</span>
+                </div>
+                <span class="sk-plus">+</span>
+              </summary>
+              <div class="sk-body">
+                <dl class="sk-dl">
+                  <dt>Что делает</dt><dd>Ищут свежих доноров: виральные карусели англоязычного Instagram, виральные текстовые посты в Threads и X, ролики формата «сверху экран, снизу говорящая голова»</dd>
+                  <dt>Зачем</dt><dd>Брать идеи с англоязычного рынка раньше, чем они дойдут до русскоязычного</dd>
+                  <dt>Когда</dt><dd>Ежедневно или перед производством</dd>
+                  <dt>Как запустить</dt><dd><span class="say">«найди свежие карусели»</span>, <span class="say">«радар Threads»</span></dd>
+                  <dt>Нужно</dt><dd>Apify или вход в аккаунт площадки</dd>
+                </dl>
+              </div>
+            </details>
+            <details class="sk-acc">
+              <summary class="sk-sum">
+                <div class="sk-sum-main">
+                  <div class="sk-title-row"><b>Закономерности виральности</b><code class="sk-cmd">pattern-extraction</code></div>
+                  <span class="sk-prev">Понять, почему залетает, и повторять механику своим голосом</span>
+                </div>
+                <span class="sk-plus">+</span>
+              </summary>
+              <div class="sk-body">
+                <dl class="sk-dl">
+                  <dt>Что делает</dt><dd>По большой подборке чужих виральных постов выделяет повторяющиеся крючки и структуры</dd>
+                  <dt>Зачем</dt><dd>Понять, почему залетает, и повторять механику своим голосом</dd>
+                  <dt>Когда</dt><dd>Разово, когда собрана подборка</dd>
+                  <dt>Как запустить</dt><dd><span class="say">«найди закономерности в этих постах»</span></dd>
+                  <dt>Нужно</dt><dd>Подборка постов</dd>
+                </dl>
+              </div>
+            </details>
+          </div>
+        </div>
+        <div class="sec-group">
+          <div class="sec-head">
+            <h4>Разбор и повтор чужих роликов</h4>
+            <span class="sec-cnt">5</span>
+          </div>
+          <div class="sk-list">
+            <details class="sk-acc">
+              <summary class="sk-sum">
+                <div class="sk-sum-main">
+                  <div class="sk-title-row"><b>Забрать и разобрать ролик · ·</b><code class="sk-cmd">ingest-reel</code></div>
+                  <span class="sk-prev">Понять, почему ролик залетел, и собрать свой по той же схеме</span>
+                </div>
+                <span class="sk-plus">+</span>
+              </summary>
+              <div class="sk-body">
+                <dl class="sk-dl">
+                  <dt>Что делает</dt><dd>Скачивает ролик по ссылке, расшифровывает речь, достаёт кадры и делает подробный покадровый разбор: планы, свет, звук, как собран</dd>
+                  <dt>Зачем</dt><dd>Понять, почему ролик залетел, и собрать свой по той же схеме</dd>
+                  <dt>Когда</dt><dd>Под каждого сильного донора</dd>
+                  <dt>Как запустить</dt><dd><span class="say">«разбери этот рилс»</span> + ссылка</dd>
+                  <dt>Нужно</dt><dd>Ссылка</dd>
+                </dl>
+              </div>
+            </details>
+            <details class="sk-acc">
+              <summary class="sk-sum">
+                <div class="sk-sum-main">
+                  <div class="sk-title-row"><b>Быстрые повторы ·</b><code class="sk-cmd">reel-sub-overlay</code></div>
+                  <span class="sk-prev">Быстрый ролик по проверенной виралке</span>
+                </div>
+                <span class="sk-plus">+</span>
+              </summary>
+              <div class="sk-body">
+                <dl class="sk-dl">
+                  <dt>Что делает</dt><dd>Первый берёт чужой ролик целиком, стирает его субтитры и ставит твои русские с твоим кодовым словом. Второй в ролике «смысл сверху, фоновое видео снизу» меняет нижнюю половину на свежее бесплатное видео</dd>
+                  <dt>Зачем</dt><dd>Быстрый ролик по проверенной виралке</dd>
+                  <dt>Когда</dt><dd>По найденным донорам</dd>
+                  <dt>Как запустить</dt><dd><span class="say">«повтори виралку субтитрами»</span> + ссылка</dd>
+                  <dt>Нужно</dt><dd>Ссылка</dd>
+                </dl>
+              </div>
+            </details>
+            <details class="sk-acc">
+              <summary class="sk-sum">
+                <div class="sk-sum-main">
+                  <div class="sk-title-row"><b>Длинные видео ·</b><code class="sk-cmd">youtube-viral-remake</code></div>
+                  <span class="sk-prev">Длинный YouTube по проверенной схеме и много коротких роликов из одного эфира</span>
+                </div>
+                <span class="sk-plus">+</span>
+              </summary>
+              <div class="sk-body">
+                <dl class="sk-dl">
+                  <dt>Что делает</dt><dd>Первый находит виральное длинное YouTube-видео, разбирает, на чём держится внимание, и строит твой ролик по той же структуре. Второй нарезает из длинного видео 5-7 вертикальных роликов</dd>
+                  <dt>Зачем</dt><dd>Длинный YouTube по проверенной схеме и много коротких роликов из одного эфира</dd>
+                  <dt>Когда</dt><dd>После каждого длинного эфира или записи</dd>
+                  <dt>Как запустить</dt><dd><span class="say">«нарежь рилсы из этого видео»</span></dd>
+                  <dt>Нужно</dt><dd>Ссылка на видео, для нарезки сервис Reap</dd>
+                </dl>
+              </div>
+            </details>
+            <details class="sk-acc">
+              <summary class="sk-sum">
+                <div class="sk-sum-main">
+                  <div class="sk-title-row"><b>Готовые форматы роликов · ·</b><code class="sk-cmd">before-after</code></div>
+                  <span class="sk-prev">Брать форматы, которые хорошо останавливают ленту</span>
+                </div>
+                <span class="sk-plus">+</span>
+              </summary>
+              <div class="sk-body">
+                <dl class="sk-dl">
+                  <dt>Что делает</dt><dd>Схемы трёх форматов: «было и стало», запись экрана с тобой в углу, тренд сверху и твоя реакция снизу</dd>
+                  <dt>Зачем</dt><dd>Брать форматы, которые хорошо останавливают ленту</dd>
+                  <dt>Когда</dt><dd>По плану роликов</dd>
+                  <dt>Как запустить</dt><dd><span class="say">«сделай ролик до-после про …»</span></dd>
+                  <dt>Нужно</dt><dd>Материал для ролика</dd>
+                </dl>
+              </div>
+            </details>
+            <details class="sk-acc">
+              <summary class="sk-sum">
+                <div class="sk-sum-main">
+                  <div class="sk-title-row"><b>YouTube и запись экрана ·</b><code class="sk-cmd">youtube</code><span class="sk-new">новое</span></div>
+                  <span class="sk-prev">Обучающие и обзорные видео без платного софта записи</span>
+                </div>
+                <span class="sk-plus">+</span>
+              </summary>
+              <div class="sk-body">
+                <dl class="sk-dl">
+                  <dt>Что делает</dt><dd>Полный цикл YouTube-ролика: план и сценарий, запись экрана с голосом, монтаж (склейки, приближения к кликам, карточки, музыка), заголовки и идея превью. <span class="cmd">ui-record</span> записывает работу сайта или программы для вставок в ролики</dd>
+                  <dt>Зачем</dt><dd>Обучающие и обзорные видео без платного софта записи</dd>
+                  <dt>Когда</dt><dd>Для каждого длинного ролика</dd>
+                  <dt>Как запустить</dt><dd><span class="say">«сделай ролик для ютуба про …»</span>, <span class="say">«запиши экран»</span></dd>
+                  <dt>Нужно</dt><dd>Микрофон</dd>
+                </dl>
+              </div>
+            </details>
+          </div>
+        </div>
+      </div>
+    </details>
+    <details class="cekh-acc">
+      <summary class="cekh-sum">
+        <div class="cekh-sum-left">
+          <span class="cekh-num">Цех 4 · Оплаты</span>
+          <b>Воронки, сайты, квизы и аудит конверсии</b>
+          <span class="cekh-desc">Боты в Telegram и директ, лендинги, квиз-диагностики и 26+ проверок, почему страница не продаёт.</span>
+        </div>
+        <div class="cekh-sum-right">
+          <span class="cekh-cnt">10 решений</span>
+          <span class="cekh-plus">+</span>
+        </div>
+      </summary>
+      <div class="cekh-body">
+        <div class="sec-group">
+          <div class="sec-head">
+            <h4>Воронки и статьи</h4>
+            <span class="sec-cnt">5</span>
+          </div>
+          <div class="sk-list">
+            <details class="sk-acc">
+              <summary class="sk-sum">
+                <div class="sk-sum-main">
+                  <div class="sk-title-row"><b>Telegram-воронка</b><code class="sk-cmd">tg-voronka</code></div>
+                  <span class="sk-prev">Подписчик пишет слово и сам доходит до покупки, без твоего участия</span>
+                </div>
+                <span class="sk-plus">+</span>
+              </summary>
+              <div class="sk-body">
+                <dl class="sk-dl">
+                  <dt>Что делает</dt><dd>Под твою нишу пишет всю воронку за кодовое слово одним файлом: подарок-гайд, выдачу, цепочку дожима на твой продукт. Собирает файл для импорта в бота</dd>
+                  <dt>Зачем</dt><dd>Подписчик пишет слово и сам доходит до покупки, без твоего участия</dd>
+                  <dt>Когда</dt><dd>Под каждый лид-магнит или продукт. Всегда первой, до воронки в директ</dd>
+                  <dt>Как запустить</dt><dd><span class="say">«сделай TG-воронку под слово …»</span></dd>
+                  <dt>Нужно</dt><dd>Конструктор ботов или движок воронок</dd>
+                </dl>
+              </div>
+            </details>
+            <details class="sk-acc">
+              <summary class="sk-sum">
+                <div class="sk-sum-main">
+                  <div class="sk-title-row"><b>Воронка в директ</b><code class="sk-cmd">chatplace-voronka</code></div>
+                  <span class="sk-prev">Переводить людей из Instagram в Telegram, где ты ими управляешь</span>
+                </div>
+                <span class="sk-plus">+</span>
+              </summary>
+              <div class="sk-body">
+                <dl class="sk-dl">
+                  <dt>Что делает</dt><dd>Лист сборки воронки в директе Instagram через ChatPlace: человек пишет слово, получает ссылку в Telegram-воронку, потом дожим</dd>
+                  <dt>Зачем</dt><dd>Переводить людей из Instagram в Telegram, где ты ими управляешь</dd>
+                  <dt>Когда</dt><dd>После TG-воронки, если продвигаешься в Instagram</dd>
+                  <dt>Как запустить</dt><dd><span class="say">«сделай ChatPlace-воронку под слово …»</span></dd>
+                  <dt>Нужно</dt><dd>Аккаунт ChatPlace, готовая TG-воронка</dd>
+                </dl>
+              </div>
+            </details>
+            <details class="sk-acc">
+              <summary class="sk-sum">
+                <div class="sk-sum-main">
+                  <div class="sk-title-row"><b>Email-воронка</b><code class="sk-cmd">email-voronka</code></div>
+                  <span class="sk-prev">Продавать англоязычной аудитории через почту</span>
+                </div>
+                <span class="sk-plus">+</span>
+              </summary>
+              <div class="sk-body">
+                <dl class="sk-dl">
+                  <dt>Что делает</dt><dd>Полную email-воронку для англоязычного рынка: подписка, приветственная серия, прогрев, продажи, сегменты</dd>
+                  <dt>Зачем</dt><dd>Продавать англоязычной аудитории через почту</dd>
+                  <dt>Когда</dt><dd>При выходе на англоязычный рынок</dd>
+                  <dt>Как запустить</dt><dd><span class="say">«сделай email-воронку»</span></dd>
+                  <dt>Нужно</dt><dd>Сервис рассылок Kit или Beehiiv</dd>
+                </dl>
+              </div>
+            </details>
+            <details class="sk-acc">
+              <summary class="sk-sum">
+                <div class="sk-sum-main">
+                  <div class="sk-title-row"><b>Статья на Дзен</b><code class="sk-cmd">dzen-engine</code></div>
+                  <span class="sk-prev">Бесплатный охват из ленты Дзена</span>
+                </div>
+                <span class="sk-plus">+</span>
+              </summary>
+              <div class="sk-body">
+                <dl class="sk-dl">
+                  <dt>Что делает</dt><dd>Статья по правилам Дзена: заголовок нужной длины, крючок с героем, проверка лимитов. Можно взять статью со своего сайта</dd>
+                  <dt>Зачем</dt><dd>Бесплатный охват из ленты Дзена</dd>
+                  <dt>Когда</dt><dd>Раз в неделю или к каждой новой статье сайта</dd>
+                  <dt>Как запустить</dt><dd><span class="say">«сделай статью на Дзен про …»</span></dd>
+                  <dt>Нужно</dt><dd>Канал на Дзене</dd>
+                </dl>
+              </div>
+            </details>
+            <details class="sk-acc">
+              <summary class="sk-sum">
+                <div class="sk-sum-main">
+                  <div class="sk-title-row"><b>Статья на площадки</b><code class="sk-cmd">statya-na-ploshadku</code></div>
+                  <span class="sk-prev">Одна статья приносит трафик с нескольких площадок</span>
+                </div>
+                <span class="sk-plus">+</span>
+              </summary>
+              <div class="sk-body">
+                <dl class="sk-dl">
+                  <dt>Что делает</dt><dd>Переписывает твою статью под VC, TenChat или Хабр: новый заголовок под другой запрос, переписано 30-50% текста, чек-лист публикации</dd>
+                  <dt>Зачем</dt><dd>Одна статья приносит трафик с нескольких площадок</dd>
+                  <dt>Когда</dt><dd>После каждой сильной статьи</dd>
+                  <dt>Как запустить</dt><dd><span class="say">«адаптируй статью под VC»</span></dd>
+                  <dt>Нужно</dt><dd>Готовая статья</dd>
+                </dl>
+              </div>
+            </details>
+          </div>
+        </div>
+        <div class="sec-group">
+          <div class="sec-head">
+            <h4>Сайты</h4>
+            <span class="sec-cnt">2</span>
+          </div>
+          <div class="sk-list">
+            <details class="sk-acc">
+              <summary class="sk-sum">
+                <div class="sk-sum-main">
+                  <div class="sk-title-row"><b>Сайт и лендинг</b><code class="sk-cmd">website</code></div>
+                  <span class="sk-prev">Сайт, который ведёт посетителя к заявке</span>
+                </div>
+                <span class="sk-plus">+</span>
+              </summary>
+              <div class="sk-body">
+                <dl class="sk-dl">
+                  <dt>Что делает</dt><dd>Сайт от смысла к форме: бриф, интервью, структура, путь клиента, тексты, и только после твоего согласования дизайн, код и запуск. Сам подключает дизайн-скиллы</dd>
+                  <dt>Зачем</dt><dd>Сайт, который ведёт посетителя к заявке</dd>
+                  <dt>Когда</dt><dd>Под каждый продукт или запуск</dd>
+                  <dt>Как запустить</dt><dd><span class="say">«сделай лендинг под …»</span> или <span class="say">/website</span></dd>
+                  <dt>Нужно</dt><dd>Продукт и оффер</dd>
+                </dl>
+              </div>
+            </details>
+            <details class="sk-acc">
+              <summary class="sk-sum">
+                <div class="sk-sum-main">
+                  <div class="sk-title-row"><b>Дизайн и улучшение</b></div>
+                  <span class="sk-prev"></span>
+                </div>
+                <span class="sk-plus">+</span>
+              </summary>
+              <div class="sk-body">
+                <dl class="sk-dl">
+                </dl>
+              </div>
+            </details>
+          </div>
+        </div>
+        <div class="sec-group">
+          <div class="sec-head">
+            <h4>Проверка сайтов и лендингов</h4>
+            <span class="sec-cnt">3</span>
+          </div>
+          <div class="sk-list">
+            <details class="sk-acc">
+              <summary class="sk-sum">
+                <div class="sk-sum-main">
+                  <div class="sk-title-row"><b>Почему лендинг не продаёт ·</b><code class="sk-cmd">lp-landing-page-triage</code></div>
+                  <span class="sk-prev">Трафик есть, заявок нет: найти причину</span>
+                </div>
+                <span class="sk-plus">+</span>
+              </summary>
+              <div class="sk-body">
+                <dl class="sk-dl">
+                  <dt>Что делает</dt><dd>Первый определяет, где проблема, и говорит, какую проверку делать дальше. Второй делает полный аудит и выдаёт список исправлений по тому, сколько денег они вернут</dd>
+                  <dt>Зачем</dt><dd>Трафик есть, заявок нет: найти причину</dd>
+                  <dt>Когда</dt><dd>После запуска страницы и когда падают заявки</dd>
+                  <dt>Как запустить</dt><dd><span class="say">«почему этот лендинг не конвертит»</span> + ссылка</dd>
+                  <dt>Нужно</dt><dd>Ссылка, желательно цифры трафика и заявок</dd>
+                </dl>
+              </div>
+            </details>
+            <details class="sk-acc">
+              <summary class="sk-sum">
+                <div class="sk-sum-main">
+                  <div class="sk-title-row"><b>26 узких проверок</b><code class="sk-cmd">lp-*</code></div>
+                  <span class="sk-prev"></span>
+                </div>
+                <span class="sk-plus">+</span>
+              </summary>
+              <div class="sk-body">
+                <dl class="sk-dl">
+                </dl>
+              </div>
+            </details>
+            <details class="sk-acc">
+              <summary class="sk-sum">
+                <div class="sk-sum-main">
+                  <div class="sk-title-row"><b>Качество сайта</b><code class="sk-cmd">wq-web-quality-audit</code></div>
+                  <span class="sk-prev">Сайт быстро открывается и хорошо стоит в поиске</span>
+                </div>
+                <span class="sk-plus">+</span>
+              </summary>
+              <div class="sk-body">
+                <dl class="sk-dl">
+                  <dt>Что делает</dt><dd>Общий аудит: скорость, SEO, доступность, безопасность. Отдельные проверки: <span class="cmd">wq-performance</span>, <span class="cmd">wq-core-web-vitals</span>, <span class="cmd">wq-seo</span>, <span class="cmd">wq-accessibility</span>, <span class="cmd">wq-best-practices</span>, <span class="cmd">web-design-guidelines</span></dd>
+                  <dt>Зачем</dt><dd>Сайт быстро открывается и хорошо стоит в поиске</dd>
+                  <dt>Когда</dt><dd>После запуска сайта и раз в квартал</dd>
+                  <dt>Как запустить</dt><dd><span class="say">«проверь качество моего сайта»</span></dd>
+                  <dt>Нужно</dt><dd>Ссылка</dd>
+                </dl>
+              </div>
+            </details>
+          </div>
+        </div>
+      </div>
+    </details>
+    <details class="cekh-acc">
+      <summary class="cekh-sum">
+        <div class="cekh-sum-left">
+          <span class="cekh-num">Цех 5 · Данные и Автономность</span>
+          <b>5 постоянных движков системы</b>
+          <span class="cekh-desc">Машины, которые работают постоянно: SEO, автопостинг, таблица публикаций, планировщик и сборка дашбордов.</span>
+        </div>
+        <div class="cekh-sum-right">
+          <span class="cekh-cnt">5 решений</span>
+          <span class="cekh-plus">+</span>
+        </div>
+      </summary>
+      <div class="cekh-body">
+        <div class="sec-group">
+          <div class="sec-head">
+            <h4>Пять движков</h4>
+            <span class="sec-cnt">5</span>
+          </div>
+          <p class="sec-intro">Скилл делает одну работу. Движок держит процесс: настраивается один раз и потом работает неделями. Три движка живут на твоём компьютере, два требуют сервер</p>
+          <div class="sk-list">
+            <details class="sk-acc">
+              <summary class="sk-sum">
+                <div class="sk-sum-main">
+                  <div class="sk-title-row"><b>SEO-движок</b><code class="sk-cmd">seo-dvizhok</code></div>
+                  <span class="sk-prev">Люди находят тебя в Яндексе и Google сами, без рекламы и без ежедневных постов. Статья работает месяцами</span>
+                </div>
+                <span class="sk-plus">+</span>
+              </summary>
+              <div class="sk-body">
+                <dl class="sk-dl">
+                  <dt>Что делает</dt><dd>Ставит на твой сайт всё для поиска (раздел статей, карта сайта, Вебмастер, Метрика), замеряет спрос на темы и сам пишет статьи под реальные запросы</dd>
+                  <dt>Зачем</dt><dd>Люди находят тебя в Яндексе и Google сами, без рекламы и без ежедневных постов. Статья работает месяцами</dd>
+                  <dt>Когда</dt><dd>Когда есть свой сайт и хочется постоянного холодного трафика. Настройка один раз, дальше статьи по графику и замер раз в неделю</dd>
+                  <dt>Как запустить</dt><dd><span class="say">«настрой SEO-движок»</span> или <span class="say">«напиши статью под запрос …»</span></dd>
+                  <dt>Нужно</dt><dd>Свой сайт и доступ к его хостингу</dd>
+                </dl>
+              </div>
+            </details>
+            <details class="sk-acc">
+              <summary class="sk-sum">
+                <div class="sk-sum-main">
+                  <div class="sk-title-row"><b>Автопостинг</b><code class="sk-cmd">avtoposting</code></div>
+                  <span class="sk-prev">Контент выходит сам, даже когда ты занята или в отпуске</span>
+                </div>
+                <span class="sk-plus">+</span>
+              </summary>
+              <div class="sk-body">
+                <dl class="sk-dl">
+                  <dt>Что делает</dt><dd>Публикует посты в Instagram, Telegram-канал и группу VK по расписанию из одной очереди, через официальные подключения площадок</dd>
+                  <dt>Зачем</dt><dd>Контент выходит сам, даже когда ты занята или в отпуске</dd>
+                  <dt>Когда</dt><dd>Когда контента больше пары постов в неделю. Настройка один раз, дальше только пополняешь очередь</dd>
+                  <dt>Как запустить</dt><dd><span class="say">«настрой автопостинг»</span></dd>
+                  <dt>Нужно</dt><dd>Доступы к своим аккаунтам площадок</dd>
+                </dl>
+              </div>
+            </details>
+            <details class="sk-acc">
+              <summary class="sk-sum">
+                <div class="sk-sum-main">
+                  <div class="sk-title-row"><b>Планировщик</b><code class="sk-cmd">planirovshchik</code></div>
+                  <span class="sk-prev">Все сроки в одном месте, и система может сам вписывать туда задачи из разговора</span>
+                </div>
+                <span class="sk-plus">+</span>
+              </summary>
+              <div class="sk-body">
+                <dl class="sk-dl">
+                  <dt>Что делает</dt><dd>Планировщик задач и привычек на твоём компьютере: неделя, цели цикла, трекер. Открывается в браузере по локальному адресу</dd>
+                  <dt>Зачем</dt><dd>Все сроки в одном месте, и система может сам вписывать туда задачи из разговора</dd>
+                  <dt>Когда</dt><dd>Ставится один раз, пользоваться каждый день</dd>
+                  <dt>Как запустить</dt><dd><span class="say">«поставь планировщик»</span></dd>
+                  <dt>Нужно</dt><dd>Ничего дополнительно</dd>
+                </dl>
+              </div>
+            </details>
+            <details class="sk-acc">
+              <summary class="sk-sum">
+                <div class="sk-sum-main">
+                  <div class="sk-title-row"><b>Движок воронок и рассылок</b><code class="sk-cmd">tg-voronka-kit</code></div>
+                  <span class="sk-prev">Не платить за арендованный конструктор ботов и не зависеть от него. База подписчиков остаётся твоей</span>
+                </div>
+                <span class="sk-plus">+</span>
+              </summary>
+              <div class="sk-body">
+                <dl class="sk-dl">
+                  <dt>Что делает</dt><dd>Твой собственный бот в Telegram: выдаёт подарок за кодовое слово, дожимает до покупки цепочкой сообщений, делает рассылки по твоей базе</dd>
+                  <dt>Зачем</dt><dd>Не платить за арендованный конструктор ботов и не зависеть от него. База подписчиков остаётся твоей</dd>
+                  <dt>Когда</dt><dd>Когда воронка уже нужна постоянно. Тексты для неё пишет скилл <span class="cmd">tg-voronka</span></dd>
+                  <dt>Как запустить</dt><dd><span class="say">«поставь движок воронок»</span></dd>
+                  <dt>Нужно</dt><dd>Сервер (VPS). Без этого движка система тоже работает полностью</dd>
+                </dl>
+              </div>
+            </details>
+            <details class="sk-acc">
+              <summary class="sk-sum">
+                <div class="sk-sum-main">
+                  <div class="sk-title-row"><b>Комментарий в личку</b><code class="sk-cmd">comment-to-dm</code></div>
+                  <span class="sk-prev">Каждый комментарий превращается в контакт и разговор, без ручных ответов</span>
+                </div>
+                <span class="sk-plus">+</span>
+              </summary>
+              <div class="sk-body">
+                <dl class="sk-dl">
+                  <dt>Что делает</dt><dd>Когда человек пишет под постом в Instagram кодовое слово, ему автоматически приходит сообщение в директ. Плюс рассылки по собранной базе</dd>
+                  <dt>Зачем</dt><dd>Каждый комментарий превращается в контакт и разговор, без ручных ответов</dd>
+                  <dt>Когда</dt><dd>Когда в Instagram регулярно идут посты с призывом «напиши слово в комментарии»</dd>
+                  <dt>Как запустить</dt><dd><span class="say">«поставь движок комментарий в личку»</span></dd>
+                  <dt>Нужно</dt><dd>Сервер и домен, официальный доступ Meta</dd>
+                </dl>
+              </div>
+            </details>
+          </div>
+        </div>
+      </div>
+    </details>
   </div>
 
   <h3>Программа передачи и регламент работы для команды</h3>
@@ -440,6 +2357,9 @@ const io = new IntersectionObserver((entries) => {
   entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
 }, { threshold: 0.08 });
 document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+function toggleCatalog(open) {
+  document.querySelectorAll('#catalog details').forEach(d => { d.open = open; });
+}
 </script>
 </body>
 </html>
