@@ -374,13 +374,13 @@ section{display:flex;flex-direction:column;gap:18px}
 <section class="summary-box reveal" id="choice">
   <div>
     <h2 style="margin-bottom:6px">Выберите модули для старта</h2>
-    <p style="font-size:13.5px;opacity:.85">Отметьте нужные блоки выше и скопируйте итог - согласуем финальный бюджет по выбранному пакету в чате.</p>
+    <p style="font-size:13.5px;opacity:.85">Нажмите на статус любого модуля прямо здесь (или в карточке выше), чтобы изменить выбор, и скопируйте итог в чат.</p>
   </div>
   <div class="sum-list">
-    <div class="sum-item"><b>1. Операционная система (5 цехов + сервер + обучение)</b><span class="sum-status st-now" id="st-m1">Берём сейчас</span></div>
-    <div class="sum-item"><b>2. Квиз-воронки на флагманы</b><span class="sum-status st-now" id="st-m2">Берём сейчас</span></div>
-    <div class="sum-item"><b>3. Детский акк @spinku_rovno</b><span class="sum-status st-later" id="st-m3">После НГ</span></div>
-    <div class="sum-item"><b>4. Тематические сериалы (после черновика)</b><span class="sum-status st-later" id="st-m4">После НГ</span></div>
+    <div class="sum-item"><b>1. Операционная система (5 цехов + сервер + обучение)</b><span class="sum-status st-now" id="st-m1" onclick="cycleMod('m1')" style="cursor:pointer" title="Нажмите, чтобы переключить">Берём сейчас</span></div>
+    <div class="sum-item"><b>2. Квиз-воронки на флагманы</b><span class="sum-status st-now" id="st-m2" onclick="cycleMod('m2')" style="cursor:pointer" title="Нажмите, чтобы переключить">Берём сейчас</span></div>
+    <div class="sum-item"><b>3. Детский акк @spinku_rovno</b><span class="sum-status st-now" id="st-m3" onclick="cycleMod('m3')" style="cursor:pointer" title="Нажмите, чтобы переключить">Берём сейчас</span></div>
+    <div class="sum-item"><b>4. Тематические сериалы (после черновика)</b><span class="sum-status st-later" id="st-m4" onclick="cycleMod('m4')" style="cursor:pointer" title="Нажмите, чтобы переключить">После НГ</span></div>
   </div>
   <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px">
     <span style="font-size:13px;color:#d8c7c9" id="copy-note">Нажмите кнопку, чтобы скопировать выбранную конфигурацию в чат.</span>
@@ -407,15 +407,25 @@ const modNames = {
   m3: '3. Детский акк @spinku_rovno',
   m4: '4. Тематические сериалы (после черновика)'
 };
-const modState = { m1: 'now', m2: 'now', m3: 'later', m4: 'later' };
+const modState = { m1: 'now', m2: 'now', m3: 'now', m4: 'later' };
 const labelMap = { now: ['Берём сейчас', 'st-now'], later: ['После НГ', 'st-later'], no: ['Не нужно', 'st-no'] };
 
 function setMod(id, val, btn) {
   modState[id] = val;
-  btn.parentElement.querySelectorAll('.pick-btn').forEach(b => b.classList.remove('sel-now', 'sel-later', 'sel-no'));
-  btn.classList.add(val === 'now' ? 'sel-now' : val === 'later' ? 'sel-later' : 'sel-no');
+  const picker = btn ? btn.parentElement : document.querySelector('#' + id + ' .mod-picker');
+  if (picker) {
+    const btns = picker.querySelectorAll('.pick-btn');
+    btns.forEach(b => b.classList.remove('sel-now', 'sel-later', 'sel-no'));
+    const idx = val === 'now' ? 0 : val === 'later' ? 1 : 2;
+    if (btns[idx]) btns[idx].classList.add(val === 'now' ? 'sel-now' : val === 'later' ? 'sel-later' : 'sel-no');
+  }
   const st = document.getElementById('st-' + id);
   if (st) { st.textContent = labelMap[val][0]; st.className = 'sum-status ' + labelMap[val][1]; }
+}
+function cycleMod(id) {
+  const order = ['now', 'later', 'no'];
+  const next = order[(order.indexOf(modState[id]) + 1) % order.length];
+  setMod(id, next);
 }
 function copyChoice() {
   const lines = ['Выбранные модули Yoga Roggelin:'];
