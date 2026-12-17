@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>Предложение по итогам встречи · Yoga Roggelin</title>
+<title>Коммерческое предложение · Yoga Roggelin</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap">
@@ -12,7 +12,7 @@
 :root{
   --rose:#b8696a; --rose-deep:#8e4546; --cream:#fdf7f6; --blush:#f7e9e8; --line:#ebd5d4;
   --mint:#2a9d74; --mint-soft:#dff5ec; --sand:#e8cbb0; --ink:#1f1a1b; --muted:#615354; --white:#ffffff;
-  --amber:#c98a4b; --amber-soft:#fdf3e7; --alert:#c83e4d; --alert-soft:#fdebed;
+  --amber:#c98a4b; --amber-soft:#fdf3e7;
   --display:"Playfair Display",Georgia,"Times New Roman",serif;
   --body:"Montserrat",system-ui,-apple-system,"Segoe UI",sans-serif;
   color-scheme:light;
@@ -21,132 +21,99 @@
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--cream);color:var(--ink);font-family:var(--body);font-size:15px;line-height:1.55;overflow-x:hidden}
 .progress-top{position:fixed;top:0;left:0;height:4px;width:0;background:linear-gradient(90deg,var(--rose),var(--mint));z-index:999;transition:width .12s linear}
-.wrap{max-width:1100px;margin:0 auto;padding:0 16px 80px;display:flex;flex-direction:column;gap:56px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 16px 80px;display:flex;flex-direction:column;gap:48px}
 h1,h2,h3{margin:0;text-wrap:balance;line-height:1.18}
-h2{font-weight:800;font-size:clamp(22px,3.2vw,31px);letter-spacing:-.015em}
-h3{font-weight:800;font-size:16px}
+h2{font-weight:800;font-size:clamp(21px,3.1vw,29px);letter-spacing:-.015em}
+h3{font-weight:800;font-size:15.5px}
 p{margin:0}
-section{display:flex;flex-direction:column;gap:20px}
-
-.kicker{display:inline-flex;align-self:flex-start;background:var(--mint-soft);color:var(--ink);font-weight:800;font-size:12px;padding:5px 12px;border-radius:999px;border:1px solid #b5e4d2;text-transform:uppercase;letter-spacing:.05em}
-.kicker.rose{background:var(--blush);border-color:var(--line);color:var(--rose-deep)}
-.sub{color:var(--muted);max-width:74ch}
+section{display:flex;flex-direction:column;gap:18px}
 
 /* Hero */
-.hero{background:linear-gradient(135deg,#251d1f 0%,#46292e 55%,#7c3d41 100%);color:var(--white);border-radius:0 0 32px 32px;margin:0 -16px;padding:42px 28px 38px;display:flex;flex-direction:column;gap:18px;box-shadow:0 18px 46px rgba(31,26,27,.22)}
+.hero{background:linear-gradient(135deg,#1f1a1b 0%,#3a2529 58%,#663338 100%);color:var(--white);border-radius:0 0 30px 30px;margin:0 -16px;padding:40px 28px 34px;display:flex;flex-direction:column;gap:16px;box-shadow:0 16px 42px rgba(31,26,27,.22)}
 .hero .top-row{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px}
 .hero .brand{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:6px 14px;font-weight:800;letter-spacing:.07em;font-size:12px}
-.hero .dot{width:8px;height:8px;border-radius:50%;background:#7ef5c5;box-shadow:0 0 0 4px rgba(126,245,197,.25)}
+.hero .dot{width:8px;height:8px;border-radius:50%;background:#7ef5c5}
 .hero .back-link{color:var(--sand);font-size:13px;font-weight:700;text-decoration:none;border:1px solid rgba(232,203,176,.35);padding:6px 14px;border-radius:999px}
-.hero h1{font-family:var(--display);font-size:clamp(28px,4.5vw,45px);font-weight:800}
-.hero .lead{font-size:15.5px;opacity:.93;max-width:68ch}
+.hero h1{font-family:var(--display);font-size:clamp(27px,4.2vw,42px);font-weight:800}
+.hero .lead{font-size:15.5px;opacity:.92;max-width:68ch}
 .nav-pills{display:flex;flex-wrap:wrap;gap:8px;margin-top:4px}
-.nav-pill{background:rgba(255,255,255,.13);color:#fff;border:1px solid rgba(255,255,255,.24);border-radius:999px;padding:8px 15px;font-size:13px;font-weight:700;text-decoration:none;transition:all .18s}
+.nav-pill{background:rgba(255,255,255,.13);color:#fff;border:1px solid rgba(255,255,255,.24);border-radius:999px;padding:8px 15px;font-size:13px;font-weight:700;text-decoration:none;transition:all .16s}
 .nav-pill:hover{background:var(--white);color:var(--ink)}
 
-/* Запрос Ани -> Ответ Ромы */
-.qa-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
-@media (max-width:780px){.qa-grid{grid-template-columns:1fr}}
-.qa-card{background:var(--white);border:1px solid var(--line);border-radius:22px;padding:18px 20px;display:flex;flex-direction:column;gap:10px;box-shadow:0 6px 20px rgba(31,26,27,.04)}
-.qa-q{background:var(--blush);border-radius:14px;padding:11px 14px;font-size:13.5px}
-.qa-q small{display:block;font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.06em;color:var(--rose-deep);margin-bottom:3px}
-.qa-a{background:var(--mint-soft);border-radius:14px;padding:11px 14px;font-size:13.5px}
-.qa-a small{display:block;font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.06em;color:#176b4c;margin-bottom:3px}
+/* Карточка модуля */
+.mod{background:var(--white);border:1.5px solid var(--line);border-radius:26px;padding:26px;display:flex;flex-direction:column;gap:20px;box-shadow:0 8px 28px rgba(31,26,27,.05)}
+.mod.featured{border-color:var(--rose);box-shadow:0 12px 36px rgba(184,105,106,.12)}
+.mod-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-start;gap:14px;padding-bottom:16px;border-bottom:1px solid var(--line)}
+.mod-tag{display:inline-block;font-size:11.5px;font-weight:800;letter-spacing:.07em;text-transform:uppercase;color:var(--mint);margin-bottom:4px}
+.price-pill{background:var(--ink);color:var(--sand);border-radius:16px;padding:10px 18px;text-align:right;display:flex;flex-direction:column;gap:2px}
+.price-pill b{font-size:22px;font-weight:800;color:#fff;line-height:1.1}
+.price-pill span{font-size:11.5px;opacity:.85}
 
-/* Почему сейчас */
-.why-now{background:linear-gradient(135deg,#241c1e 0%,#1a1516 100%);color:#fff;border-radius:24px;padding:24px 26px;border-left:8px solid var(--sand);display:flex;flex-direction:column;gap:14px}
-.why-now h3{color:var(--sand);font-size:18px}
-.why-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
-@media (max-width:760px){.why-grid{grid-template-columns:1fr}}
-.why-it{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:14px}
-.why-it b{display:block;color:#7ef5c5;font-size:14px;margin-bottom:4px}
-.why-it span{font-size:13px;opacity:.9}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+@media (max-width:760px){.two{grid-template-columns:1fr}}
+.box{background:var(--cream);border:1px solid var(--line);border-radius:18px;padding:16px 18px;display:flex;flex-direction:column;gap:8px}
+.box.hi{background:var(--mint-soft);border-color:#a5dec9}
+.box ul{margin:0;padding-left:18px;font-size:13.5px;display:flex;flex-direction:column;gap:6px}
+.box p{font-size:13.5px;color:var(--muted)}
 
-/* Карточка решения */
-.sol-card{background:var(--white);border:1.5px solid var(--line);border-radius:28px;padding:26px;display:flex;flex-direction:column;gap:22px;box-shadow:0 10px 32px rgba(31,26,27,.05)}
-.sol-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-start;gap:14px;padding-bottom:16px;border-bottom:1px solid var(--line)}
-.sol-num{font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--mint)}
-.mod-picker{display:flex;flex-wrap:wrap;gap:5px;background:var(--cream);padding:4px;border-radius:999px;border:1px solid var(--line)}
-.pick-btn{font:inherit;font-size:12px;font-weight:700;border:0;border-radius:999px;padding:7px 12px;background:transparent;color:var(--muted);cursor:pointer;transition:all .16s}
-.pick-btn.sel-now{background:var(--mint);color:#fff}
-.pick-btn.sel-later{background:var(--amber);color:#fff}
-.pick-btn.sel-no{background:var(--ink);color:#fff}
+/* Под капотом / программа */
+.grid-3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+@media (max-width:820px){.grid-3{grid-template-columns:1fr}}
+.tile{background:var(--blush);border-radius:16px;padding:14px 16px;display:flex;flex-direction:column;gap:5px}
+.tile small{font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.06em;color:var(--rose-deep)}
+.tile b{font-size:14.5px}
+.tile span{font-size:13px;color:var(--muted)}
 
-/* Диаграммы и графики */
-.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
-@media (max-width:780px){.two{grid-template-columns:1fr}}
-.panel{background:var(--cream);border:1px solid var(--line);border-radius:20px;padding:18px;display:flex;flex-direction:column;gap:12px}
-.bars{display:flex;flex-direction:column;gap:10px}
-.bar{display:grid;grid-template-columns:155px 1fr 78px;gap:8px;align-items:center;font-size:13px}
-@media (max-width:500px){.bar{grid-template-columns:115px 1fr 64px;font-size:12px}}
-.bar .tr{height:20px;background:var(--blush);border-radius:999px;overflow:hidden}
-.bar .fl{height:100%;border-radius:999px;display:block;background:var(--mint)}
-.bar .fl.warn{background:var(--alert)}
-.bar .fl.mid{background:var(--amber)}
-.bar .v{font-weight:800;text-align:right;font-variant-numeric:tabular-nums}
+/* Обоснование цены */
+.price-compare{background:linear-gradient(135deg,#241c1e 0%,#1a1516 100%);color:#fff;border-radius:20px;padding:20px 22px;display:grid;grid-template-columns:1fr auto 1fr;gap:16px;align-items:center}
+@media (max-width:720px){.price-compare{grid-template-columns:1fr;text-align:left}}
+.pc-col{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:14px;padding:14px 16px;display:flex;flex-direction:column;gap:5px}
+.pc-col.our{background:rgba(42,157,116,.18);border-color:rgba(126,245,197,.4)}
+.pc-col small{font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.06em;color:var(--sand)}
+.pc-col.our small{color:#7ef5c5}
+.pc-col b{font-size:18px;font-weight:800}
+.pc-col span{font-size:13px;opacity:.9}
+.pc-vs{font-weight:800;color:var(--sand);font-size:18px;text-align:center}
 
-/* Сравнение ДО / ПОСЛЕ и Воронка */
-.funnel-row{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;align-items:stretch}
-@media (max-width:860px){.funnel-row{grid-template-columns:1fr}}
-.f-box{background:var(--cream);border:1px solid var(--line);border-radius:16px;padding:13px;display:flex;flex-direction:column;gap:4px;position:relative}
-.f-box.hi{background:var(--mint-soft);border-color:#9ddbc3}
-.f-box.end{background:var(--rose);color:#fff;border-color:var(--rose)}
-.f-box small{font-size:11px;font-weight:800;text-transform:uppercase;opacity:.75}
-.f-box b{font-size:14px}
-.f-box span{font-size:12.5px;opacity:.88}
-
-/* 4 захода */
-.hooks-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
-@media (max-width:700px){.hooks-grid{grid-template-columns:1fr}}
-.hk{background:var(--blush);border-radius:14px;padding:12px 14px;font-size:13.5px}
-.hk b{display:block;font-size:14px;color:var(--rose-deep);margin-bottom:3px}
-
-/* Сроки в днях */
-.days-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
-@media (max-width:820px){.days-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media (max-width:480px){.days-grid{grid-template-columns:1fr}}
-.dy{background:var(--blush);border-radius:15px;padding:13px;display:flex;flex-direction:column;gap:4px}
+/* Сроки */
+.days{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+@media (max-width:820px){.days{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:480px){.days{grid-template-columns:1fr}}
+.dy{background:var(--cream);border:1px solid var(--line);border-radius:14px;padding:12px 14px;display:flex;flex-direction:column;gap:4px}
 .dy small{font-size:11px;font-weight:800;text-transform:uppercase;color:var(--rose-deep)}
-.dy b{font-size:14px}
+.dy b{font-size:13.5px}
 .dy span{font-size:12.5px;color:var(--muted)}
-
-/* Таблицы */
-.tbl-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:16px}
-table{width:100%;border-collapse:collapse;font-size:13.5px;min-width:600px}
-th{background:var(--ink);color:var(--sand);text-align:left;padding:11px 14px;font-size:11.5px;text-transform:uppercase;letter-spacing:.05em}
-td{padding:11px 14px;border-top:1px solid var(--line);vertical-align:top}
-tr:nth-child(even) td{background:var(--cream)}
 
 /* Твёрдо / Гипотезы */
 .tv-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
 @media (max-width:700px){.tv-grid{grid-template-columns:1fr}}
-.tv{border-radius:18px;padding:16px 18px;display:flex;flex-direction:column;gap:8px}
+.tv{border-radius:16px;padding:15px 17px;display:flex;flex-direction:column;gap:6px}
 .tv.solid{background:var(--mint-soft);border:1px solid #a9e0cb}
 .tv.var{background:var(--amber-soft);border:1px solid #f0d0a8}
-.tv-badge{display:inline-block;align-self:flex-start;font-size:11px;font-weight:800;text-transform:uppercase;padding:4px 10px;border-radius:999px;background:var(--white)}
+.tv-badge{display:inline-block;align-self:flex-start;font-size:11px;font-weight:800;text-transform:uppercase;padding:3px 9px;border-radius:999px;background:var(--white)}
 .tv.solid .tv-badge{color:#176b4c}
 .tv.var .tv-badge{color:#9a5b18}
-.tv ul{margin:0;padding-left:18px;font-size:13.5px;display:flex;flex-direction:column;gap:5px}
+.tv ul{margin:0;padding-left:17px;font-size:13.5px;display:flex;flex-direction:column;gap:4px}
 
-/* Прототип-плашка */
-.proto-strip{background:var(--ink);color:#fff;border-radius:18px;padding:16px 20px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px}
-.proto-strip b{color:var(--sand);font-size:15px}
-.proto-strip span{font-size:13px;opacity:.9;display:block}
-.proto-btn{background:var(--mint);color:#fff;font-weight:800;font-size:13.5px;padding:10px 18px;border-radius:999px;text-decoration:none;white-space:nowrap}
+/* Выбор */
+.mod-picker{display:flex;flex-wrap:wrap;gap:5px;background:var(--cream);padding:4px;border-radius:999px;border:1px solid var(--line);margin-top:6px}
+.pick-btn{font:inherit;font-size:12px;font-weight:700;border:0;border-radius:999px;padding:6px 12px;background:transparent;color:var(--muted);cursor:pointer}
+.pick-btn.sel-now{background:var(--mint);color:#fff}
+.pick-btn.sel-later{background:var(--amber);color:#fff}
+.pick-btn.sel-no{background:var(--ink);color:#fff}
 
-/* Итоговый выбор */
-.summary-box{background:linear-gradient(135deg,#1f1a1b 0%,#2d2326 100%);color:var(--white);border-radius:26px;padding:26px;display:flex;flex-direction:column;gap:16px;box-shadow:0 16px 40px rgba(31,26,27,.2)}
+.summary-box{background:linear-gradient(135deg,#1f1a1b 0%,#2d2326 100%);color:var(--white);border-radius:24px;padding:24px;display:flex;flex-direction:column;gap:14px}
 .summary-box h2{color:var(--sand)}
 .sum-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
 @media (max-width:700px){.sum-list{grid-template-columns:1fr}}
-.sum-item{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:12px 14px;display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:13.5px}
+.sum-item{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:11px 14px;display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:13.5px}
 .sum-status{font-size:12px;font-weight:800;padding:4px 10px;border-radius:999px;white-space:nowrap}
 .st-now{background:#2a9d74;color:#fff}
 .st-later{background:#c98a4b;color:#fff}
 .st-no{background:rgba(255,255,255,.16);color:#d8c7c9}
 .copy-btn{background:var(--mint);color:#fff;border:0;border-radius:999px;padding:12px 22px;font:inherit;font-weight:800;font-size:14px;cursor:pointer}
 
-.src{font-size:12.5px;color:var(--muted);border-top:1px solid var(--line);padding-top:18px}
+.src{font-size:12.5px;color:var(--muted);border-top:1px solid var(--line);padding-top:16px}
 </style>
 </head>
 <body>
@@ -156,266 +123,222 @@ tr:nth-child(even) td{background:var(--cream)}
 
 <header class="hero">
   <div class="top-row">
-    <span class="brand"><i class="dot"></i>YOGA ROGGELIN · ПРЕДЛОЖЕНИЕ ПО ИТОГАМ ВСТРЕЧИ</span>
-    <a class="back-link" href="../">← Общая стратегия (для команды)</a>
+    <span class="brand"><i class="dot"></i>YOGA ROGGELIN · КОММЕРЧЕСКОЕ ПРЕДЛОЖЕНИЕ ПО МОДУЛЯМ</span>
+    <a class="back-link" href="../">← Общая стратегия</a>
   </div>
-  <h1>4 решения под ваши запросы: цифры, сроки в днях и план старта</h1>
-  <p class="lead">Отдельный документ для Ани по итогам нашей встречи и переписки: без повторения общего аудита, без обещаний вслепую и без ценников в презентации. По каждому блоку - опора на цифры, реальный срок запуска, что отдаём твёрдо на 100% и что замеряем гипотезами.</p>
+  <h1>Конкретные решения под ваши запросы: состав работ, результат и стоимость</h1>
+  <p class="lead">Каждый блок отвечает на конкретную задачу со встречи 16.12: что именно входит в работу, что вы получаете на руки, за сколько дней запускаем и как складывается цена.</p>
   <div class="nav-pills">
-    <a class="nav-pill" href="#reqs">Запрос ↔ Решение</a>
-    <a class="nav-pill" href="#sol1">1. Сценарии и Система</a>
-    <a class="nav-pill" href="#sol2">2. Квизы на флагманы</a>
-    <a class="nav-pill" href="#sol3">3. Детский @spinku_rovno</a>
-    <a class="nav-pill" href="#sol4">4. Сериалы без спикера</a>
-    <a class="nav-pill" href="#plan">Пример контент-плана</a>
-    <a class="nav-pill" href="#choice">Выбор старта</a>
+    <a class="nav-pill" href="#m1">1. Операционная система (85 000 ₽)</a>
+    <a class="nav-pill" href="#m2">2. Квиз-воронки под флагманы</a>
+    <a class="nav-pill" href="#m3">3. Детский акк @spinku_rovno</a>
+    <a class="nav-pill" href="#m4">4. Сериалы без спикера</a>
+    <a class="nav-pill" href="#choice">Выбор модулей</a>
   </div>
 </header>
 
-<!-- ЗАПРОС АНИ -> ОТВЕТ РОМЫ И ЛОГИКА СТАРТА -->
-<section id="reqs">
-  <span class="kicker rose">Итоги встречи и переписки</span>
-  <h2>Что вы озвучили как боль - и как мы это решаем</h2>
-  <div class="qa-grid">
-    <div class="qa-card">
-      <div class="qa-q"><small>Запрос Ани</small>«60 сценариев приходят недокрученными - сижу и дописываю хуки сама. Claude пишет сухую энциклопедию и боится острых связок. Хочется живых смыслов, как у @inna_de_almeida и @avgustina969».</div>
-      <div class="qa-a"><small>Наше решение (Модуль 1)</small>Не трогаем вашего аватара (он уже настроен сильно). Ставим стационарную систему: радар рынка (Apify) + память голоса Оксаны + антиклише-фильтры + движок автосборки видео. Сценарии приходят сразу с хуками.</div>
-    </div>
-    <div class="qa-card">
-      <div class="qa-q"><small>Запрос Ани</small>«Хочу квизы под флагманы и протестировать с автоворонщицей. Дешёвые мини-курсы за 900 ₽ снижают чек, а люди не хотят заниматься».</div>
-      <div class="qa-a"><small>Наше решение (Модуль 2)</small>Вайбкодим серию быстрых тестов-проверок (60 сек без коврика) под каждый ролик. Человек получает диагноз своей причины и сразу переходит на интенсив и флагманы («Корсет Гормональный», «Тело знает», Клуб).</div>
-    </div>
-    <div class="qa-card">
-      <div class="qa-q"><small>Запрос Ани</small>«Есть отличный детский курс "Растём ровно" - внутри базы его берут хорошо, но отдельный аккаунт @spinku_rovno не смогли раскачать. Можно ли поднять его нейронкой?»</div>
-      <div class="qa-a"><small>Наше решение (Модуль 3)</small>Перезапускаем @spinku_rovno отдельно от основного блога: уходим от диагнозов-пугалок и длинных текстов (1 062 зн.) к 10-секундным тестам для мам, игровым сценам, слову ОСАНКА и 2D/нейро-роликам.</div>
-    </div>
-    <div class="qa-card">
-      <div class="qa-q"><small>Запрос Ани</small>«Очень интересны сериалы без участия спикера (например, беременная в советской больнице vs забота). Муж эксперта пробовал 1 серию, но с багами».</div>
-      <div class="qa-a"><small>Наше решение (Модуль 4)</small>Разбираем серию мужа, выбираем формат (AI-скетчи для беременных или 2D для детей) и за ~7 дней собираем пилотную арку на 5 серий с постоянными героями, голосами и кодовым словом.</div>
-    </div>
-  </div>
-
-  <div class="why-now">
-    <h3>Почему запускать 1-й шаг выгоднее сейчас, в декабре (а не «после праздников»)</h3>
-    <div class="why-grid">
-      <div class="why-it"><b>1. Платный трафик в потолке (850К ₽/мес)</b><span>Яндекс (250К), Meta (150-200К) и YouTube (400К) упёрлись в предел. Свободный рычаг роста регистраций сейчас - усиление органики (70% ваших рег) и квиз-воронок.</span></div>
-      <div class="why-it"><b>2. Январь - главный пик спроса на тело</b><span>Сразу после праздников женщины массово ищут решения по животу, отёкам и спине. Если настраивать систему в январе - пик пройдёт мимо.</span></div>
-      <div class="why-it"><b>3. Старт за 5-14 дней без ломки команды</b><span>Мы не заходим «всё сразу за 180К» и не мешаем отделу. Берёте 1-2 модуля сейчас - к январю у вас уже работает разогретая связка.</span></div>
-    </div>
-  </div>
-</section>
-
-<!-- РЕШЕНИЕ 1 -->
-<section class="sol-card" id="sol1">
-  <div class="sol-head">
+<!-- МОДУЛЬ 1 -->
+<section class="mod featured" id="m1">
+  <div class="mod-head">
     <div>
-      <span class="sol-num">Решение 1 · Срок запуска: 10-14 дней</span>
-      <h2>Поток живых сценариев + Операционная система под вашего оператора</h2>
+      <span class="mod-tag">Модуль 1 · Главный фундамент · Срок 10-14 дней</span>
+      <h2>Внедрение операционной системы контента под ключ + сервер + обучение</h2>
+      <div class="mod-picker"><button class="pick-btn sel-now" onclick="setMod('m1','now',this)">Берём сейчас</button><button class="pick-btn" onclick="setMod('m1','later',this)">После НГ</button><button class="pick-btn" onclick="setMod('m1','no',this)">Не нужно</button></div>
     </div>
-    <div class="mod-picker"><button class="pick-btn sel-now" onclick="setMod('m1','now',this)">Берём сейчас</button><button class="pick-btn" onclick="setMod('m1','later',this)">После НГ</button><button class="pick-btn" onclick="setMod('m1','no',this)">Не нужно</button></div>
+    <div class="price-pill">
+      <b>85 000 ₽</b>
+      <span>система 55 000 ₽ + настройка, сервер и обучение</span>
+    </div>
   </div>
 
   <div class="two">
-    <div class="panel">
-      <h3>Пруф из Apify: почему «нейронка пишет чушь» (длина и подача)</h3>
-      <div class="bars">
-        <div class="bar"><span>@avgustina969 (60K)</span><span class="tr"><span class="fl" style="width:4%"></span></span><span class="v">13 зн.</span></div>
-        <div class="bar"><span>@demyanzaiko (58K)</span><span class="tr"><span class="fl" style="width:9%"></span></span><span class="v">87 зн.</span></div>
-        <div class="bar"><span>@inna_de_almeida (125K)</span><span class="tr"><span class="fl" style="width:14%"></span></span><span class="v">141 зн.</span></div>
-        <div class="bar"><span>@gregorypotemkin (16K)</span><span class="tr"><span class="fl" style="width:26%"></span></span><span class="v">267 зн.</span></div>
-        <div class="bar"><span>@anastasiya.lunegova</span><span class="tr"><span class="fl mid" style="width:77%"></span></span><span class="v">816 зн.</span></div>
-        <div class="bar"><span>@spinku_rovno (177)</span><span class="tr"><span class="fl warn" style="width:100%"></span></span><span class="v">1 062 зн.</span></div>
-      </div>
-      <span style="font-size:12.5px;color:var(--muted)">Обычная нейросеть копирует «учебники» на 800-1000 знаков. Мы настраиваем фильтры и память под короткую, острую подачу ваших референсов.</span>
+    <div class="box">
+      <h3>Задача, которую решаем</h3>
+      <ul>
+        <li>Убрать ручную докрутку 60+ сценариев в месяц (чтобы сценарии сразу выходили с сильными хуками в голосе Оксаны, а не «сухим учебником»).</li>
+        <li>Автоматизировать сборку роликов под ваших нейроаватаров (наложение B-roll, архивов на коврике и субтитров) и выкладку в соцсети.</li>
+        <li>Связать команду через единый Telegram-интерфейс, чтобы сотрудники ставили задачи системе без долгого промптинга.</li>
+      </ul>
     </div>
-    <div class="panel">
-      <h3>Что именно мы делаем (не трогая вашего аватара)</h3>
-      <ul style="margin:0;padding-left:18px;font-size:13.5px;display:flex;flex-direction:column;gap:6px">
-        <li><b>Движок смыслов и хуков:</b> парсинг доноров через Apify + отсев клише и сухой энциклопедии до съёмки.</li>
-        <li><b>Встроенная «Монтажная»:</b> закидываете дорожку вашего аватара + папку B-roll и архивов на коврике → автосклейка в готовый MP4.</li>
-        <li><b>Масштабирование каруселей:</b> у вас карусели уже дают ×1,8-1,9 лайков к Reels (109 и 128 против 60 и 68) без съёмок Оксаны.</li>
-        <li><b>Передача системы:</b> ставим комплекс на ваш сервер/ПК и обучаем оператора.</li>
+    <div class="box hi">
+      <h3>Что вы получаете на руки в итоге</h3>
+      <ul>
+        <li><b>Собственную стационарную систему</b> (обезличенную под ваш бренд), развёрнутую на сервере и доступную всей команде.</li>
+        <li><b>Telegram-бота управления для команды:</b> к нему подключаются нужные нейросети (Claude, Codex, Gemini) - сотрудник ставит задачу в чате, система сама распределяет её по движкам и лимитам.</li>
+        <li><b>Настроенную память школы:</b> голос Оксаны, продукты, табу, референсы, загруженные под ваш проект.</li>
+        <li><b>Пошаговые инструкции и обучение</b> управлению системой «под капотом» под каждую задачу.</li>
       </ul>
     </div>
   </div>
 
-  <div class="days-grid">
-    <div class="dy"><small>Дни 1-2</small><b>Паспорт и радар</b><span>За 1 вечер снимаем рынок через Apify, за 1-2 дня собираем голос Оксаны, табу и эталоны.</span></div>
-    <div class="dy"><small>Дни 3-4</small><b>Подключение движков</b><span>Настраиваем «Монтажную» под ваши архивы и B-roll, шлюз заголовков и антиклише.</span></div>
-    <div class="dy"><small>Дни 5-7</small><b>Первая боевая пачка</b><span>Выдаём первые сценарии, ролики и карусели в работу, докручиваем под живую реакцию.</span></div>
-    <div class="dy"><small>Дни 8-14</small><b>Передача оператору</b><span>Разворачиваем систему у вас стационарно, обучаем сотрудника и техотдел.</span></div>
+  <h3>Что внутри системы «под капотом» (пакет движков и скиллов)</h3>
+  <div class="grid-3">
+    <div class="tile"><small>Движок 1 · Аналитика</small><b>Радар рынка (Apify)</b><span>Парсит доноров и ваши аккаунты, достаёт рабочие темы и метрики до начала производства.</span></div>
+    <div class="tile"><small>Движок 2 · Смыслы</small><b>Шлюз хуков и сценариев</b><span>Пишет сценарии для аватаров, карусели и посты с антиклише-фильтрами под ваш тон.</span></div>
+    <div class="tile"><small>Движок 3 · Видео</small><b>Встроенная «Монтажная»</b><span>Берёт дорожку аватара + архивы на коврике + B-roll и автоматически собирает готовый MP4 с субтитрами.</span></div>
+    <div class="tile"><small>Движок 4 · Воронки</small><b>Вайбкодинг квизов и ленд-страниц</b><span>Собирает интерактивные веб-диагностики и посадочные страницы под любую задачу за часы.</span></div>
+    <div class="tile"><small>Движок 5 · Сериалы</small><b>Движки 2D/анимации</b><span>6 готовых форматов мультиков + фабрика форматов по референсу для серийного контента.</span></div>
+    <div class="tile"><small>Движок 6 · Дистрибуция</small><b>Автопостинг и связка с ботом</b><span>Публикация по расписанию и контроль единого кодового слова по всем площадкам.</span></div>
   </div>
 
-  <div class="tbl-wrap"><table><thead><tr><th>Сценарий по охватам (от ваших 6 069 / 6 757)</th><th>За счёт чего растём</th><th>Регистрации и конверсия (честно)</th></tr></thead><tbody>
-    <tr><td><b>Базовый:</b> удержание 6 000 - 7 500 в медиане</td><td>Убираем ручную правку хуков с Ани, выравниваем кодовые слова</td><td><b>Замер под капотом в первые 14 дней</b> (без обещания 6 000 вслепую)</td></tr>
-    <tr><td><b>Рабочий:</b> рост медианы до 9 000 - 12 000</td><td>Радар тем + карусели ×2 + Trial Reels + автовыкладка в 6 сетей</td><td>Пересчёт воронки после замера реального CR вашего бота</td></tr>
-    <tr><td><b>Сильный:</b> 15 000+ и регулярные пики 100К+</td><td>Попадание в живые смыслы без поучения (как в 4 референсах)</td><td>Движение к вашей цели 6 000 рег/мес за счёт роста базы</td></tr>
-  </tbody></table></div>
-
-  <div class="tv-grid">
-    <div class="tv solid"><span class="tv-badge">Твёрдо · За что отвечаем на 100%</span><ul><li>Стационарная система с памятью школы, «Монтажной» и радаром под ваши материалы.</li><li>Поток сценариев без нейро-штампов + обучение вашего оператора работе с системой.</li></ul></div>
-    <div class="tv var"><span class="tv-badge">Гипотезы · Что замеряем по факту</span><ul><li>Частота алгоритмических выстрелов 100К+ и итоговая доходимость лидов до вебинара/ОП.</li></ul></div>
+  <h3>Программа передачи и регламент работы для команды</h3>
+  <div class="days">
+    <div class="dy"><small>Блок 1 (Дни 1-2)</small><b>База и сервер</b><span>Разворачиваем систему на сервере, подключаем Telegram-интерфейс и нейросети (Claude / Codex / Gemini), загружаем паспорт школы.</span></div>
+    <div class="dy"><small>Блок 2 (Дни 3-5)</small><b>Калибровка на ваших задачах</b><span>Настраиваем радар и «Монтажную» под ваши архивы и аватары, прогоняем первую боевую пачку сценариев и роликов.</span></div>
+    <div class="dy"><small>Блок 3 (Дни 6-10)</small><b>Инструкции «под капотом»</b><span>Передаём чёткий регламент: какая команда какой движок запускает, как экономить токены/лимиты и как докручивать выдачу.</span></div>
+    <div class="dy"><small>Блок 4 (Дни 11-14)</small><b>Запуск команды</b><span>Совместная сессия с вашим оператором и руководителем техотдела: закрепляем рабочий ритм в боте.</span></div>
   </div>
-</section>
 
-<!-- РЕШЕНИЕ 2 -->
-<section class="sol-card" id="sol2">
-  <div class="sol-head">
-    <div>
-      <span class="sol-num">Решение 2 · Срок запуска: 5-7 дней под ключ</span>
-      <h2>Квиз-воронки под каждый ролик с переводом напрямую на флагманы</h2>
+  <div class="price-compare">
+    <div class="pc-col">
+      <small>Аналоги на рынке</small>
+      <b>77 000 ₽ - только обучение (без системы)</b>
+      <span>Например, курс Пагиной стоит 77 000 ₽, но вы получаете только уроки - без готовой базы движков, без сервера, без Telegram-бота для команды и без настройки под вашу школу.</span>
     </div>
-    <div class="mod-picker"><button class="pick-btn sel-now" onclick="setMod('m2','now',this)">Берём сейчас</button><button class="pick-btn" onclick="setMod('m2','later',this)">После НГ</button><button class="pick-btn" onclick="setMod('m2','no',this)">Не нужно</button></div>
-  </div>
-
-  <div class="funnel-row">
-    <div class="f-box"><small>Шаг 1 · Ролик</small><b>Живой хук без коврика</b><span>Дилемма, тест у стены, отказ от планок</span></div>
-    <div class="f-box hi"><small>Шаг 2 · Перехват</small><b>Кодовое слово в директ</b><span>Проверенный бот без сбоев выдачи</span></div>
-    <div class="f-box hi"><small>Шаг 3 · Квиз 60 сек</small><b>Диагноз причины</b><span>Не тренировка, а ясность «почему так»</span></div>
-    <div class="f-box"><small>Шаг 4 · Прогрев</small><b>3-дневный интенсив</b><span>Без слива чека на мини-курсах за 900 ₽</span></div>
-    <div class="f-box end"><small>Шаг 5 · Флагман</small><b>«Корсет» · «Тело знает» · Клуб</b><span>42 990-199 900 ₽ / 18 990-159 990 ₽ / 2 900 ₽</span></div>
-  </div>
-
-  <div class="hooks-grid">
-    <div class="hk"><b>1. Бытовая дилемма (как @inna_de_almeida, 424К)</b>«Ты выглядишь стройной или просто научилась втягивать живот, пока не видишь себя сбоку?» → квиз по животу</div>
-    <div class="hk"><b>2. Отказ от того, что бесит</b>«Меня тошнит от планок. Вот что убирает валик внизу живота вместо скручиваний» → разбор диафрагмы</div>
-    <div class="hk"><b>3. Сцена на диване (как @telo_znaet, 14К)</b>«За 2 минуты до подъёма с кровати, чтобы утром не отекало лицо» → чек-ап отёков</div>
-    <div class="hk"><b>4. Проверка за 10 секунд</b>«Встань к стене на 10 сек: если за поясницей проходит кулак - диеты живот не уберут» → квиз осанки</div>
-  </div>
-
-  <div class="proto-strip">
-    <div><b>Прототип квиза под @yoga.roggelin и @telo_znaet уже собран и работает</b><span>Вместе с вашей автоворонщицей докрутим ветки и подключим к вашему боту за 5-7 дней</span></div>
-    <a class="proto-btn" href="../kalkulyatory/">Открыть прототип квиза →</a>
-  </div>
-
-  <div class="days-grid">
-    <div class="dy"><small>День 1</small><b>Аудит ботов</b><span>Проверяем триггеры в директе с автоворонщицей, чиним сбои.</span></div>
-    <div class="dy"><small>Дни 2-4</small><b>3-4 квиза под ролики</b><span>Вайбкодим мобильные тесты под главные боли (живот, отёки, таз, беременность).</span></div>
-    <div class="dy"><small>Дни 5-6</small><b>Связка с ботом</b><span>Передаём ответы в бота, сегментируем базу и ведём на интенсив/флагман.</span></div>
-    <div class="dy"><small>С 7-го дня</small><b>Замер конверсии</b><span>Считаем: клик из рилс → квиз → регистрация → заявка на флагман.</span></div>
+    <div class="pc-vs">VS</div>
+    <div class="pc-col our">
+      <small>Наше предложение</small>
+      <b>85 000 ₽ - система + настройка + сервер + обучение</b>
+      <span>Сама операционная система (55 000 ₽) + полная кастомизация под Yoga Roggelin, установка на сервер, Telegram-интерфейс для отдела и инструкции по управлению (30 000 ₽).</span>
+    </div>
   </div>
 
   <div class="tv-grid">
-    <div class="tv solid"><span class="tv-badge">Твёрдо · За что отвечаем на 100%</span><ul><li>3-4 рабочих квиз-страницы + связка с ботом и трекингом кликов.</li><li>Устранение технических потерь при выдаче по кодовому слову.</li></ul></div>
-    <div class="tv var"><span class="tv-badge">Гипотезы · Что замеряем по факту</span><ul><li>Какая тема квиза даст самую дешёвую регистрацию и итоговый CR в оплату флагманов (замер с 1-й недели).</li></ul></div>
+    <div class="tv solid"><span class="tv-badge">Твёрдо на 100%</span><ul><li>Развёрнутая на сервере система с полным набором движков, настроенная под школу, и обученный оператор.</li></ul></div>
+    <div class="tv var"><span class="tv-badge">Замеряем по факту</span><ul><li>Скорость роста охватов и конверсии после внедрения (зависит от частоты запусков вашей команды).</li></ul></div>
   </div>
 </section>
 
-<!-- РЕШЕНИЕ 3 -->
-<section class="sol-card" id="sol3">
-  <div class="sol-head">
+<!-- МОДУЛЬ 2 -->
+<section class="mod" id="m2">
+  <div class="mod-head">
     <div>
-      <span class="sol-num">Решение 3 · Первые замеры за 14 дней</span>
+      <span class="mod-tag">Модуль 2 · Квизы и воронки · Срок 5-7 дней</span>
+      <h2>Серия квиз-воронок под флагманы («Корсет», «Тело знает», Клуб)</h2>
+      <div class="mod-picker"><button class="pick-btn sel-now" onclick="setMod('m2','now',this)">Берём сейчас</button><button class="pick-btn" onclick="setMod('m2','later',this)">После НГ</button><button class="pick-btn" onclick="setMod('m2','no',this)">Не нужно</button></div>
+    </div>
+    <div class="price-pill">
+      <b>По согласованию</b>
+      <span>ориентир и объём фиксируем в чате</span>
+    </div>
+  </div>
+
+  <div class="two">
+    <div class="box">
+      <h3>Что входит в работу</h3>
+      <ul>
+        <li>Аудит текущих триггеров в директе и боте совместно с вашей автоворонщицей (устранение сбоев, когда кодовое слово не срабатывает).</li>
+        <li>Разработка 3-4 интерактивных квиз-страниц вместо меню из 40+ ссылок и статичных PDF.</li>
+        <li>Интеграция результатов квиза в вашего бота с переводом напрямую на интенсивы и флагманы (без слива среднего чека на мини-курсах за 900 ₽).</li>
+      </ul>
+    </div>
+    <div class="box hi">
+      <h3>Что получаете на руки</h3>
+      <ul>
+        <li><b>3-4 готовые мобильные квиз-воронки</b> (доработка прототипа + новые ветки под ваши основные направления).</li>
+        <li><b>Подключённую аналитику кликов и прохождений</b> на каждом шаге до заявки.</li>
+        <li><b>Надежную связку «ролик → директ → квиз → интенсив/флагман»</b> без потерь трафика.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="tv-grid">
+    <div class="tv solid"><span class="tv-badge">Твёрдо на 100%</span><ul><li>Рабочие квизы без багов, настроенная передача данных в бота и трекинг каждого шага.</li></ul></div>
+    <div class="tv var"><span class="tv-badge">Замеряем по факту</span><ul><li>Конверсию в регистрацию и оплату флагманов с нового квиза (замер с 1-й недели на вашем трафике).</li></ul></div>
+  </div>
+</section>
+
+<!-- МОДУЛЬ 3 -->
+<section class="mod" id="m3">
+  <div class="mod-head">
+    <div>
+      <span class="mod-tag">Модуль 3 · Отдельный проект · Первые замеры за 14 дней</span>
       <h2>Перезапуск детского аккаунта @spinku_rovno («Растём ровно»)</h2>
+      <div class="mod-picker"><button class="pick-btn" onclick="setMod('m3','now',this)">Берём сейчас</button><button class="pick-btn sel-later" onclick="setMod('m3','later',this)">После НГ</button><button class="pick-btn" onclick="setMod('m3','no',this)">Не нужно</button></div>
     </div>
-    <div class="mod-picker"><button class="pick-btn" onclick="setMod('m3','now',this)">Берём сейчас</button><button class="pick-btn sel-later" onclick="setMod('m3','later',this)">После НГ</button><button class="pick-btn" onclick="setMod('m3','no',this)">Не нужно</button></div>
+    <div class="price-pill">
+      <b>По согласованию</b>
+      <span>как отдельный пилотный проект</span>
+    </div>
   </div>
 
   <div class="two">
-    <div class="panel">
-      <h3>Почему @spinku_rovno сейчас стоит (по данным Apify)</h3>
-      <div class="bars">
-        <div class="bar"><span>Подписчики</span><span class="tr"><span class="fl mid" style="width:20%"></span></span><span class="v">493</span></div>
-        <div class="bar"><span>Медиана Reels</span><span class="tr"><span class="fl warn" style="width:8%"></span></span><span class="v">177</span></div>
-        <div class="bar"><span>Лайки / Комм (мед.)</span><span class="tr"><span class="fl warn" style="width:2%"></span></span><span class="v">0 / 0</span></div>
-        <div class="bar"><span>Длина подписи</span><span class="tr"><span class="fl warn" style="width:100%"></span></span><span class="v">1 062 зн.</span></div>
-      </div>
-      <span style="font-size:12.5px;color:var(--muted)">При этом внутри тёплой базы курс «Растём ровно» покупают хорошо - проблема не в продукте, а в заходе через диагнозы («ожирение, сколиоз»).</span>
+    <div class="box">
+      <h3>Что входит в работу</h3>
+      <ul>
+        <li>Полная смена концепции аккаунта (сейчас 493 подписчика, медиана 177 просмотров, 0 комментов из-за длинных диагноз-текстов по 1 062 знака).</li>
+        <li>Переупаковка шапки + сборка детского квиза-чек-апа осанки и стоп + кодовое слово ОСАНКА.</li>
+        <li>Написание 30 сценариев (игровые тесты для мам, бытовые сцены, 2D/нейро-форматы) и выпуск первых 15-20 роликов без съёмок Оксаны.</li>
+      </ul>
     </div>
-    <div class="panel">
-      <h3>Как работают лидеры детской осанки в РФ («Анти-вальгус» и др.)</h3>
-      <ul style="margin:0;padding-left:18px;font-size:13.5px;display:flex;flex-direction:column;gap:6px">
-        <li><b>10-секундные тесты для мам:</b> «Проверь перекос таза / стопы ребёнка у стены за 10 секунд».</li>
-        <li><b>Игровой формат без страшилок:</b> бытовые сцены (тяжёлый рюкзак, гаджеты, уроки) + 2D-мультики, которые смотрят сами дети.</li>
-        <li><b>Короткое слово ОСАНКА → квиз-чек-ап:</b> собираем холодную базу мам отдельно, не руша охваты основного аккаунта.</li>
+    <div class="box hi">
+      <h3>Что получаете на руки</h3>
+      <ul>
+        <li><b>Отдельный работающий канал холодного трафика</b> на курс «Растём ровно», который не портит охваты основного блога.</li>
+        <li><b>Понимание рабочей связки за 14 дней:</b> какие форматы пробивают охваты и дают переходы в детский квиз.</li>
       </ul>
     </div>
   </div>
 
-  <div class="days-grid">
-    <div class="dy"><small>Дни 1-2</small><b>Упаковка и квиз</b><span>Шапка под мам + квиз-чек-ап осанки и стоп ребёнка + слово ОСАНКА.</span></div>
-    <div class="dy"><small>Дни 3-4</small><b>30 сценариев</b><span>Бытовые сцены и тесты для родителей без диагнозов и длинных простыней.</span></div>
-    <div class="dy"><small>Дни 5-14</small><b>Тест 15-20 роликов</b><span>Выпускаем нейро-форматы, 2D-сценки и карусели без съёмок Оксаны.</span></div>
-    <div class="dy"><small>С 3-й недели</small><b>Масштабирование</b><span>Закрепляем 2-3 связки, которые пробили потолок охватов и дали входы в квиз.</span></div>
-  </div>
-
   <div class="tv-grid">
-    <div class="tv solid"><span class="tv-badge">Твёрдо · За что отвечаем на 100%</span><ul><li>Полная смена концепции, 30 сценариев, рабочий квиз осанки и выпуск контента без Оксаны.</li></ul></div>
-    <div class="tv var"><span class="tv-badge">Гипотезы · Что замеряем по факту</span><ul><li>Скорость выхода с 177 просмотров к 1 500-6 000+ и окупаемость холодного трафика на «Растём ровно».</li></ul></div>
+    <div class="tv solid"><span class="tv-badge">Твёрдо на 100%</span><ul><li>Переупакованный аккаунт, квиз осанки, 30 сценариев и выпуск 15-20 роликов.</li></ul></div>
+    <div class="tv var"><span class="tv-badge">Замеряем по факту</span><ul><li>Скорость выхода из 177 просмотров и окупаемость холодных мам на детском продукте.</li></ul></div>
   </div>
 </section>
 
-<!-- РЕШЕНИЕ 4 -->
-<section class="sol-card" id="sol4">
-  <div class="sol-head">
+<!-- МОДУЛЬ 4 -->
+<section class="mod" id="m4">
+  <div class="mod-head">
     <div>
-      <span class="sol-num">Решение 4 · Пилот 5 серий за ~7 дней</span>
-      <h2>Тематические сериалы без спикера (AI-скетчи и 2D-мультики)</h2>
+      <span class="mod-tag">Модуль 4 · Сериалы без спикера · Пилот 5 серий за ~7 дней</span>
+      <h2>Тематические сериалы (AI-скетчи для беременных и 2D для детей)</h2>
+      <div class="mod-picker"><button class="pick-btn" onclick="setMod('m4','now',this)">Берём сейчас</button><button class="pick-btn sel-later" onclick="setMod('m4','later',this)">После НГ</button><button class="pick-btn" onclick="setMod('m4','no',this)">Не нужно</button></div>
     </div>
-    <div class="mod-picker"><button class="pick-btn" onclick="setMod('m4','now',this)">Берём сейчас</button><button class="pick-btn sel-later" onclick="setMod('m4','later',this)">После НГ</button><button class="pick-btn" onclick="setMod('m4','no',this)">Не нужно</button></div>
+    <div class="price-pill">
+      <b>После разбора черновика</b>
+      <span>оценка объёма по серии мужа</span>
+    </div>
   </div>
 
   <div class="two">
-    <div class="panel">
-      <h3>Формат А · Игровой AI-сериал (под @telo_znaet)</h3>
-      <p style="font-size:13.5px;color:var(--muted)">Реалистичные скетчи 25-40 сек на контрасте «советская поликлиника и пренебрежение» vs «как заботятся о беременных у нас». Сначала разбираем черновик серии мужа эксперта.</p>
+    <div class="box">
+      <h3>Что входит в работу</h3>
+      <ul>
+        <li>Разбор тестовой серии мужа эксперта, выбор технологии (реалистичный AI-сериал про беременных/ЖК или 2D-мультфильм).</li>
+        <li>Создание Библии персонажей (2-3 постоянных героя с фиксацией лиц/стиля и голосов).</li>
+        <li>Написание арки на 5 серий по 25-40 сек + озвучка, покадровая сборка, звук и субтитры.</li>
+      </ul>
     </div>
-    <div class="panel">
-      <h3>Формат Б · 2D / Анимационный сериал (под детей и быт)</h3>
-      <p style="font-size:13.5px;color:var(--muted)">На встроенных движках (6 готовых стилей или сборка своего стиля по вашему референсу). Персонаж рисуется 1 раз, дальше серии собираются полуавтоматически.</p>
+    <div class="box hi">
+      <h3>Что получаете на руки</h3>
+      <ul>
+        <li><b>Утверждённых постоянных героев и стиль</b> под ваш бренд.</li>
+        <li><b>5 готовых серий MP4</b> без участия Оксаны в съёмках + замер досматриваемости и репостов для решения о серии на поток.</li>
+      </ul>
     </div>
   </div>
-
-  <div class="days-grid">
-    <div class="dy"><small>День 1</small><b>Разбор черновика</b><span>Смотрим серию мужа, фиксируем планку качества и грань юмора.</span></div>
-    <div class="dy"><small>Дни 2-3</small><b>Библия героев</b><span>Утверждаем 2-3 постоянных персонажей, локации и их голоса.</span></div>
-    <div class="dy"><small>День 4</small><b>Арка 5 серий</b><span>Пишем 5 связанных серий по 25-40 сек с кодовым словом в финале.</span></div>
-    <div class="dy"><small>Дни 5-7</small><b>Сборка и замер</b><span>Озвучиваем, монтируем 5 MP4, замеряем досматриваемость и репосты.</span></div>
-  </div>
-
-  <div class="tv-grid">
-    <div class="tv solid"><span class="tv-badge">Твёрдо · За что отвечаем на 100%</span><ul><li>Библия персонажей, 5 сценариев и 5 готовых серий MP4 без нагрузки на Оксану.</li></ul></div>
-    <div class="tv var"><span class="tv-badge">Гипотезы · Что замеряем по факту</span><ul><li>Реакция на сатиру в теме медицины/ЖК и вирусный прирост подписчиков с серии.</li></ul></div>
-  </div>
-</section>
-
-<!-- ПРИМЕР КОНТЕНТ-ПЛАНА -->
-<section id="plan">
-  <span class="kicker">Наглядный пример на 1 неделю</span>
-  <h2>Как все 4 модуля работают вместе в живом контент-плане</h2>
-  <div class="tbl-wrap"><table>
-    <thead><tr><th>День</th><th>Площадка</th><th>Формат и суть (без «учебника»)</th><th>Кодовое слово / Квиз → Куда ведёт</th></tr></thead>
-    <tbody>
-      <tr><td><b>Пн</b></td><td>@yoga.roggelin + YT + VK</td><td><b>Нейроаватар + B-roll:</b> «Ты выглядишь стройной или просто научилась втягивать живот?»</td><td>Слово <b>ЖИВОТ</b> → квиз 60 сек → «Корсет Гормональный»</td></tr>
-      <tr><td><b>Вт</b></td><td>@telo_znaet + Reels</td><td><b>AI-сериал (серия 1):</b> «Когда в ЖК на 7-м месяце говорят "а что вы хотели, терпите"»</td><td>Слово <b>ЗАБОТА</b> → чек-ап беременности → «Тело знает»</td></tr>
-      <tr><td><b>Ср</b></td><td>@yoga.roggelin</td><td><b>Карусель (×1,8 лайков):</b> «4 признака, что ваш живот выпирает из-за поясницы, а не жира»</td><td>Слово <b>СТЕНА</b> → 10-сек тест → Клуб Miss Yoga</td></tr>
-      <tr><td><b>Чт</b></td><td>@spinku_rovno</td><td><b>2D/игровой тест:</b> «Поставь ребёнка к стене на 10 секунд - посмотри на плечи»</td><td>Слово <b>ОСАНКА</b> → детский квиз → «Растём ровно»</td></tr>
-      <tr><td><b>Пт</b></td><td>Telegram @yogaroggelin</td><td><b>Живой разбор с историей ученицы:</b> почему планки не убрали валик и что сработало за 5 дней</td><td>Прямой переход на квиз-диагностику и ближайший интенсив</td></tr>
-      <tr><td><b>Сб-Вс</b></td><td>Trial Reels (пробники)</td><td><b>Проверка 3 новых хуков</b> на холодную аудиторию («Меня тошнит от планок», «Утром отекает лицо»)</td><td>Лидеры по охвату и CR идут в основную ленту на следующую неделю</td></tr>
-    </tbody>
-  </table></div>
 </section>
 
 <!-- ИТОГОВЫЙ ВЫБОР -->
 <section class="summary-box" id="choice">
   <div>
-    <span class="kicker" style="background:rgba(42,157,116,.24);color:#7ef5c5;border-color:rgba(126,245,197,.4)">Конструктор старта</span>
-    <h2 style="margin-top:8px">Отметьте, что запускаем сейчас (цены обсудим в чате под выбранный набор)</h2>
+    <h2 style="margin-bottom:6px">Выберите модули для старта</h2>
+    <p style="font-size:13.5px;opacity:.85">Отметьте нужные блоки выше и скопируйте итог - согласуем финальный бюджет по выбранному пакету в чате.</p>
   </div>
   <div class="sum-list">
-    <div class="sum-item"><b>1. Операционная система и сценарии (10-14 дн.)</b><span class="sum-status st-now" id="st-m1">Берём сейчас</span></div>
-    <div class="sum-item"><b>2. Квиз-воронки на флагманы (5-7 дн.)</b><span class="sum-status st-now" id="st-m2">Берём сейчас</span></div>
-    <div class="sum-item"><b>3. Перезапуск @spinku_rovno (2 нед.)</b><span class="sum-status st-later" id="st-m3">После НГ</span></div>
-    <div class="sum-item"><b>4. Тематические сериалы (~7 дн. пилот)</b><span class="sum-status st-later" id="st-m4">После НГ</span></div>
+    <div class="sum-item"><b>1. Операционная система + сервер + обучение (85 000 ₽)</b><span class="sum-status st-now" id="st-m1">Берём сейчас</span></div>
+    <div class="sum-item"><b>2. Квиз-воронки на флагманы</b><span class="sum-status st-now" id="st-m2">Берём сейчас</span></div>
+    <div class="sum-item"><b>3. Детский акк @spinku_rovno</b><span class="sum-status st-later" id="st-m3">После НГ</span></div>
+    <div class="sum-item"><b>4. Тематические сериалы (после черновика)</b><span class="sum-status st-later" id="st-m4">После НГ</span></div>
   </div>
   <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px">
-    <span style="font-size:13px;color:#d8c7c9" id="copy-note">Кликните статусы в карточках выше и скопируйте план для согласования стоимости в чате.</span>
-    <button class="copy-btn" onclick="copyChoice()">Скопировать выбранный план в чат</button>
+    <span style="font-size:13px;color:#d8c7c9" id="copy-note">Нажмите кнопку, чтобы скопировать выбранную конфигурацию в чат.</span>
+    <button class="copy-btn" onclick="copyChoice()">Скопировать выбор в чат</button>
   </div>
 </section>
 
 <footer class="src">
-  <p>Расчёты и факты: данные со встречи 16.12.2026 (Яндекс 250К, Meta 150-200К, YouTube 400К, органика 70%, 3 000 рег/мес, цель 6 000+), выгрузка Apify 16-17.12.2026 по @yoga.roggelin, @telo_znaet.roggelin, @spinku_rovno и 5 референсам из переписки.</p>
+  <p>Предложение сформировано по итогам встречи 16.12.2026 и переписки с Анной Дубок.</p>
 </footer>
 
 </div>
@@ -428,10 +351,10 @@ window.addEventListener('scroll', () => {
 }, { passive: true });
 
 const modNames = {
-  m1: '1. Операционная система и сценарии (10-14 дн.)',
-  m2: '2. Квиз-воронки на флагманы (5-7 дн.)',
-  m3: '3. Перезапуск детского акка @spinku_rovno',
-  m4: '4. Тематические сериалы (~7 дн. пилот)'
+  m1: '1. Операционная система + сервер + обучение (85 000 ₽)',
+  m2: '2. Квиз-воронки на флагманы',
+  m3: '3. Детский акк @spinku_rovno',
+  m4: '4. Тематические сериалы (после черновика)'
 };
 const modState = { m1: 'now', m2: 'now', m3: 'later', m4: 'later' };
 const labelMap = { now: ['Берём сейчас', 'st-now'], later: ['После НГ', 'st-later'], no: ['Не нужно', 'st-no'] };
@@ -444,12 +367,11 @@ function setMod(id, val, btn) {
   if (st) { st.textContent = labelMap[val][0]; st.className = 'sum-status ' + labelMap[val][1]; }
 }
 function copyChoice() {
-  const lines = ['Выбранный план по модулям Yoga Roggelin:'];
+  const lines = ['Выбранные модули Yoga Roggelin:'];
   ['m1', 'm2', 'm3', 'm4'].forEach(k => lines.push('- ' + modNames[k] + ': ' + labelMap[modState[k]][0]));
-  lines.push('Готовы обсудить стоимость и дату старта.');
   if (navigator.clipboard && navigator.clipboard.writeText) {
     navigator.clipboard.writeText(lines.join('\n')).then(() => {
-      document.getElementById('copy-note').textContent = '✓ Скопировано! Вставьте текст в чат.';
+      document.getElementById('copy-note').textContent = '✓ Скопировано! Вставьте в чат.';
     });
   }
 }
