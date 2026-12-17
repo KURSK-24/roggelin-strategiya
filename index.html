@@ -297,6 +297,12 @@ section{display:flex;flex-direction:column;gap:22px}
 .nx.on .s{color:var(--sand)}
 .nx .s{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--rose)}
 
+.comp{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+@media (max-width:700px){.comp{grid-template-columns:1fr}}
+.cp{background:var(--blush);border-radius:16px;padding:14px 16px;display:flex;flex-direction:column;gap:4px}
+.cp b{font-size:15px}
+.cp span{font-size:13.5px;color:var(--muted)}
+
 .src{font-size:12.5px;color:var(--muted);border-top:1px solid var(--line);padding-top:18px}
 
 @media (prefers-reduced-motion:reduce){
@@ -501,7 +507,7 @@ section{display:flex;flex-direction:column;gap:22px}
       <div class="bd"><b>Архив упражнений + голос за кадром</b><span>Живые кадры на коврике под озвучку двойника + крупные субтитры</span></div>
     </div>
   </div>
-  <div class="insight"><span class="ic">!</span><p>В контент-заводе сценарий, озвучка вашего аватара, наложение B-roll с архивом на коврике и связка с ботом собираются из <b>одного источника истины</b> - команда не тратит часы на ручную сборку каждого звена</p></div>
+  <div class="insight"><span class="ic">!</span><p>В контент-заводе сценарий, озвучка вашего аватара, наложение B-roll с архивом на коврике и связка с ботом собираются в <b>одной общей базе проекта</b> - команда не тратит часы на ручную сборку каждого звена</p></div>
 </section>
 
 <!-- ЧАСТЬ 1: ТЕХНИЧЕСКАЯ -->
@@ -531,8 +537,8 @@ section{display:flex;flex-direction:column;gap:22px}
     <div class="os-card">
       <span class="os-tag tech">Квизы и лид-магниты</span>
       <h3>Вайбкодинг вместо PDF</h3>
-      <p>Собираем интерактивные веб-диагностики и тесты под каждую ключевую тему или продукт за часы, а не недели. Человек отвечает на 4-6 вопросов и сразу получает свой разбор в боте.</p>
-      <div class="os-io"><b>Вход:</b> тема и логика ветвления · <b>Выход:</b> живая веб-страница + передача в бот</div>
+      <p>Под каждую ключевую тему роликов за вечер собираем свой интерактивный веб-тест без коврика и переодевания. Человек отвечает на 4-6 вопросов, получает разбор причины и идёт в прогрев к флагманам («Корсет Гормональный», «Тело знает», Клуб).</p>
+      <div class="os-io"><b>Вход:</b> тема ролика и логика · <b>Выход:</b> живой квиз + лид в флагманскую воронку</div>
     </div>
     <div class="os-card">
       <span class="os-tag">Движки сериалов и мультиков</span>
@@ -713,13 +719,13 @@ section{display:flex;flex-direction:column;gap:22px}
       <div class="down">↓</div>
       <div class="fstep new">Кодовое слово → автоответ в директ <small>100% синхрон</small></div>
       <div class="down">↓</div>
-      <div class="fstep new">Интерактивный квиз-диагностика 60 сек <small>работает 24/7</small></div>
+      <div class="fstep new">Свой квиз-тест под тему ролика (60 сек без коврика) <small>работает 24/7</small></div>
       <div class="down">↓</div>
-      <div class="fstep">Персональный разбор + прогрев в боте <small>под её симптом</small></div>
+      <div class="fstep">Персональный разбор причины + прогрев в боте <small>без слива чека на мини-курсах</small></div>
       <div class="down">↓</div>
-      <div class="fstep new">Мягкий шаг в клуб / интенсив / флагман <small>без потери занятых</small></div>
+      <div class="fstep new">Прямой вход на интенсив / автовеб и флагман <small>под её симптом</small></div>
       <div class="down">↓</div>
-      <div class="fstep end">Клуб Miss Yoga · «Корсет» · «Тело знает»</div>
+      <div class="fstep end">«Корсет Гормональный» · «Тело знает» · Клуб Miss Yoga</div>
     </div>
   </div>
 
@@ -773,6 +779,16 @@ section{display:flex;flex-direction:column;gap:22px}
     <div class="ref-card anti" style="grid-column:1/-1">
       <div class="rf-head"><b>Анти-ориентир: @anastasiya.lunegova (724,9 тыс.)</b><span class="rf-stat">отписки от шаблонности</span></div>
       <p>Медиана подписи 816 знаков (до 1 998 знаков), карусели с прямым прогревом, однотипные продающие подводки («Пишите ТЕСТ», «Идеальный вход в систему», «Осталось 5 дней до потока»). Аудитория устаёт от ощущения постоянного «конвейера продаж».</p>
+    </div>
+  </div>
+
+  <div class="panel">
+    <h3>Как цеплять тех, кто не хочет тренироваться (живые заходы под квиз и флагманы)</h3>
+    <div class="comp">
+      <div class="cp"><b>1. Бытовая дилемма и провокация</b><span>«Ты выглядишь стройной или просто научилась втягивать живот, пока не видишь себя сбоку?»</span></div>
+      <div class="cp"><b>2. Отказ от того, что всех бесит</b><span>«Меня тошнит от планок. Вот что убирает валик внизу живота вместо скручиваний»</span></div>
+      <div class="cp"><b>3. Сцена на диване вместо «коврика»</b><span>«Упражнение лёжа под сериал вместо часовой тренировки» / «За 2 минуты до подъёма с кровати»</span></div>
+      <div class="cp"><b>4. Быстрая проверка на себе за 10 секунд</b><span>«Встань к стене на 10 секунд: если за поясницей проходит кулак - диеты живот не уберут» → вход в квиз и флагман</span></div>
     </div>
   </div>
 </section>
@@ -838,7 +854,7 @@ section{display:flex;flex-direction:column;gap:22px}
     <div class="gh"><span>Участок</span><span>Как сейчас</span><span></span><span>Что добавляет контент-завод</span></div>
     <div class="gr"><span class="fn">Темы и хуки</span><div class="now">приходят недокрученные сценарии, приходится править хуки вручную</div><span class="ar">→</span><div class="zv">радар конкурентов + антиклише-шлюз: в работу идут только сильные смысловые углы</div></div>
     <div class="gr"><span class="fn">Сборка видео</span><div class="now">ручная склейка B-roll, архивов на коврике и субтитров под аватары</div><span class="ar">→</span><div class="zv">движок «Монтажная» автоматизирует нарезку, перекрытия и титры</div></div>
-    <div class="gr"><span class="fn">Дистрибуция</span><div class="now">ручной перенос по соцсетям и проверка триггеров отнимают время команды</div><span class="ar">→</span><div class="zv">единый источник истины + автопостинг в IG, YouTube, VK, Дзен, TG</div></div>
+    <div class="gr"><span class="fn">Дистрибуция</span><div class="now">ручной перенос по соцсетям и проверка триггеров отнимают время команды</div><span class="ar">→</span><div class="zv">одна общая база проекта + автопостинг в IG, YouTube, VK, Дзен, TG</div></div>
     <div class="gr"><span class="fn">Лид-магниты</span><div class="now">статичные PDF-гайды и длинный список из 40+ ссылок</div><span class="ar">→</span><div class="zv">интерактивные квизы-диагностики под конкретные боли и продукты</div></div>
     <div class="gr"><span class="fn">Новые ветки</span><div class="now">детский аккаунт на паузе, сериалы в стадии первых тестов</div><span class="ar">→</span><div class="zv">отдельный конвейер под @spinku_rovno и сериальные форматы без спикера</div></div>
     <div class="gr"><span class="fn">Telegram-канал</span><div class="now">13 400 подписчиков, 395 просмотров (ERR 2,9%), частые анонсы</div><span class="ar">→</span><div class="zv">живой прогрев с телесными разборами и историями, рост дочитываний</div></div>
