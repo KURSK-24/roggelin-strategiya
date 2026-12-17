@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>Стратегия и контент-завод для Yoga Roggelin</title>
+<title>Операционная система контента и воронок для Yoga Roggelin</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap">
@@ -21,22 +21,26 @@
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--cream);color:var(--ink);font-family:var(--body);font-size:15.5px;line-height:1.55;overflow-x:hidden}
 
-/* Прогресс-бар чтения */
 .progress-top{position:fixed;top:0;left:0;height:4px;width:0;background:linear-gradient(90deg,var(--rose),var(--mint));z-index:999;transition:width .12s linear}
 
-.wrap{max-width:1060px;margin:0 auto;padding-block:0 72px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:flex;flex-direction:column;gap:64px}
+.wrap{max-width:1080px;margin:0 auto;padding-block:0 72px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:flex;flex-direction:column;gap:64px}
 h1,h2,h3{margin:0;text-wrap:balance;line-height:1.15}
 h2{font-family:var(--body);font-weight:800;font-size:clamp(22px,3.4vw,33px);letter-spacing:-.015em}
 h3{font-weight:700;font-size:16px}
 p{margin:0}
 section{display:flex;flex-direction:column;gap:22px}
 
-/* Scroll reveal */
 .reveal{opacity:0;transform:translateY(24px);transition:opacity .65s cubic-bezier(.2,.75,.25,1),transform .65s cubic-bezier(.2,.75,.25,1)}
 .reveal.in{opacity:1;transform:none}
 
 .kicker{display:inline-flex;align-self:flex-start;background:var(--mint-soft);color:var(--ink);font-weight:700;font-size:13px;padding:6px 14px;border-radius:999px;border:1px solid #b5e4d2}
-.sub{color:var(--muted);max-width:68ch}
+.part-banner{background:linear-gradient(135deg,#251d1f 0%,#3a282b 100%);color:var(--white);border-radius:24px;padding:24px 28px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:14px;border-left:8px solid var(--mint);box-shadow:0 12px 32px rgba(31,26,27,.14)}
+.part-banner.content-part{border-left-color:var(--rose)}
+.part-banner small{display:block;text-transform:uppercase;letter-spacing:.1em;font-weight:800;font-size:11.5px;color:var(--sand);margin-bottom:4px}
+.part-banner h2{color:var(--white);font-size:clamp(21px,3vw,29px)}
+.part-banner .for-who{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);border-radius:999px;padding:7px 14px;font-size:13px;font-weight:700;color:var(--sand);white-space:nowrap}
+
+.sub{color:var(--muted);max-width:70ch}
 .insight{background:var(--ink);color:var(--white);border-radius:20px;padding:18px 22px;display:flex;gap:14px;align-items:flex-start;box-shadow:0 12px 32px rgba(31,26,27,.12)}
 .insight b{color:var(--sand)}
 .insight .ic{flex:none;width:32px;height:32px;border-radius:50%;background:var(--mint);color:var(--white);display:grid;place-items:center;font-weight:800}
@@ -51,49 +55,49 @@ section{display:flex;flex-direction:column;gap:22px}
 .hero .brand{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.16);backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:7px 16px;font-weight:800;letter-spacing:.08em;font-size:12.5px;align-self:flex-start}
 .hero .dot{width:8px;height:8px;border-radius:50%;background:#7ef5c5;box-shadow:0 0 0 4px rgba(126,245,197,.28);animation:pulseDot 2.2s infinite}
 @keyframes pulseDot{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.28);opacity:.7}}
-.hero h1{font-family:var(--display);font-size:clamp(30px,5.1vw,50px);font-weight:800;letter-spacing:-.01em}
-.hero .lead{font-size:16.5px;opacity:.95;max-width:54ch}
+.hero h1{font-family:var(--display);font-size:clamp(29px,4.8vw,48px);font-weight:800;letter-spacing:-.01em}
+.hero .lead{font-size:16px;opacity:.95;max-width:56ch}
 .hero .meta{display:flex;flex-wrap:wrap;gap:8px}
 .hero .meta span{background:rgba(255,255,255,.16);border-radius:999px;padding:5px 12px;font-size:13px;backdrop-filter:blur(4px)}
 .hero-btns{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
-.hero-cta{display:inline-flex;align-items:center;gap:8px;background:var(--white);color:var(--rose-deep);font-weight:800;font-size:14.5px;padding:13px 22px;border-radius:999px;text-decoration:none;box-shadow:0 8px 24px rgba(0,0,0,.16);transition:transform .22s ease,background .22s ease,box-shadow .22s ease}
+.hero-cta{display:inline-flex;align-items:center;gap:8px;background:var(--white);color:var(--rose-deep);font-weight:800;font-size:14px;padding:12px 20px;border-radius:999px;text-decoration:none;box-shadow:0 8px 24px rgba(0,0,0,.16);transition:transform .22s ease,background .22s ease,box-shadow .22s ease}
 .hero-cta:hover{transform:translateY(-2px);background:var(--mint-soft);color:var(--ink);box-shadow:0 12px 28px rgba(0,0,0,.22)}
 .hero-cta.ghost{background:rgba(255,255,255,.15);color:var(--white);border:1px solid rgba(255,255,255,.35);box-shadow:none}
 .hero-cta.ghost:hover{background:rgba(255,255,255,.26);color:var(--white)}
 
-.hero .ph{position:relative;z-index:2;max-width:400px;justify-self:center;width:100%}
+.hero .ph{position:relative;z-index:2;max-width:390px;justify-self:center;width:100%}
 .hero .ph img{width:100%;aspect-ratio:1/1;object-fit:cover;object-position:center top;border-radius:26px;display:block;border:4px solid var(--sand);box-shadow:0 20px 44px rgba(0,0,0,.25)}
-.hero .ph .tag{position:absolute;left:-10px;bottom:18px;background:var(--white);color:var(--ink);font-weight:700;border-radius:999px;padding:9px 15px;font-size:13.5px;max-width:92%;box-shadow:0 10px 26px rgba(0,0,0,.2);animation:floatTag 4s ease-in-out infinite}
+.hero .ph .tag{position:absolute;left:-10px;bottom:18px;background:var(--white);color:var(--ink);font-weight:700;border-radius:999px;padding:9px 15px;font-size:13px;max-width:92%;box-shadow:0 10px 26px rgba(0,0,0,.2);animation:floatTag 4s ease-in-out infinite}
 @keyframes floatTag{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
 
-/* Скрины-карточки Instagram профилей */
-.ig-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
-@media (max-width:760px){.ig-cards{grid-template-columns:1fr}}
-.ig-card{background:var(--white);border-radius:22px;padding:18px 20px;border:1px solid var(--line);display:flex;flex-direction:column;gap:14px;box-shadow:0 6px 20px rgba(184,105,106,.06);transition:transform .25s ease,box-shadow .25s ease}
+/* Instagram карточки */
+.ig-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+@media (max-width:900px){.ig-cards{grid-template-columns:1fr}}
+.ig-card{background:var(--white);border-radius:22px;padding:18px;border:1px solid var(--line);display:flex;flex-direction:column;gap:12px;box-shadow:0 6px 20px rgba(184,105,106,.06);transition:transform .25s ease,box-shadow .25s ease}
 .ig-card:hover{transform:translateY(-3px);box-shadow:0 14px 32px rgba(184,105,106,.12)}
-.ig-top{display:flex;align-items:center;gap:14px}
-.ig-ava{width:68px;height:68px;border-radius:50%;padding:3px;background:linear-gradient(45deg,#f58529,#dd2a7b,#8134af);flex:none}
-.ig-ava img{width:100%;height:100%;object-fit:cover;border-radius:50%;border:2.5px solid var(--white);display:block}
+.ig-card.kids{border-color:#e9b3b9;background:linear-gradient(180deg,#fff 0%,#fff8f8 100%)}
+.ig-top{display:flex;align-items:center;gap:12px}
+.ig-ava{width:58px;height:58px;border-radius:50%;padding:3px;background:linear-gradient(45deg,#f58529,#dd2a7b,#8134af);flex:none;display:grid;place-items:center;color:#fff;font-weight:800;font-size:18px}
+.ig-ava img{width:100%;height:100%;object-fit:cover;border-radius:50%;border:2px solid var(--white);display:block}
 .ig-head{min-width:0;flex:1}
-.ig-handle{font-weight:800;font-size:16px;display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.ig-handle{font-weight:800;font-size:15px;display:flex;align-items:center;gap:6px;flex-wrap:wrap}
 .ig-badge{font-size:11px;font-weight:700;background:var(--blush);color:var(--rose-deep);padding:2px 8px;border-radius:999px}
 .ig-badge.hot{background:var(--mint-soft);color:#176b4c}
-.ig-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:6px}
-.ig-st{background:var(--cream);border-radius:10px;padding:6px 8px;text-align:center}
-.ig-st b{display:block;font-size:15px;font-weight:800;color:var(--ink);font-variant-numeric:tabular-nums}
-.ig-st span{font-size:11px;color:var(--muted)}
-.ig-bio{font-size:13.5px;color:var(--muted);background:var(--cream);border-radius:14px;padding:10px 12px;line-height:1.45}
+.ig-badge.warn{background:var(--alert-soft);color:var(--alert)}
+.ig-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:6px}
+.ig-st{background:var(--cream);border-radius:10px;padding:6px 4px;text-align:center}
+.ig-st b{display:block;font-size:14px;font-weight:800;color:var(--ink);font-variant-numeric:tabular-nums}
+.ig-st span{font-size:10.5px;color:var(--muted)}
+.ig-bio{font-size:13px;color:var(--muted);background:var(--cream);border-radius:14px;padding:10px 12px;line-height:1.45}
 .ig-bio b{color:var(--ink)}
-.ig-link{font-size:12.5px;color:var(--rose-deep);font-weight:700;display:flex;align-items:center;gap:6px}
+.ig-link{font-size:12px;color:var(--rose-deep);font-weight:700;display:flex;align-items:center;gap:6px}
 
-/* Плашки-цифры */
 .nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px}
 .num{background:var(--white);border-radius:20px;padding:18px;display:flex;flex-direction:column;gap:4px;border:1px solid var(--line);transition:transform .22s ease,border-color .22s ease}
 .num:hover{transform:translateY(-3px);border-color:var(--rose)}
 .num b{font-size:30px;font-weight:800;color:var(--rose);font-variant-numeric:tabular-nums;line-height:1.1}
 .num span{font-size:13.5px;color:var(--muted)}
 
-/* Графики полосками с анимацией */
 .panel{background:var(--white);border-radius:22px;padding:20px 22px;display:flex;flex-direction:column;gap:14px;min-width:0;border:1px solid var(--line);box-shadow:0 4px 18px rgba(31,26,27,.03)}
 .two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
 @media (max-width:760px){.two{grid-template-columns:1fr}}
@@ -108,7 +112,6 @@ section{display:flex;flex-direction:column;gap:22px}
 .bar .v{font-weight:700;font-variant-numeric:tabular-nums;text-align:right}
 .cap{font-size:12.5px;color:var(--muted)}
 
-/* Галерея топ-роликов с вкладками */
 .gal-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px}
 .gal-tabs{display:inline-flex;background:var(--white);border:1px solid var(--line);border-radius:999px;padding:4px;gap:4px}
 .gal-tabs button{font:inherit;font-size:13.5px;font-weight:700;border:0;border-radius:999px;padding:8px 14px;background:transparent;color:var(--muted);cursor:pointer;transition:background .2s,color .2s}
@@ -126,7 +129,6 @@ section{display:flex;flex-direction:column;gap:22px}
 .g .lbl b{font-size:17px;color:var(--rose-deep);font-variant-numeric:tabular-nums;line-height:1.1}
 .g .lbl small{font-size:11.5px;color:var(--muted)}
 
-/* Раскадровка нейроаватара */
 .frames{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
 @media (max-width:700px){.frames{grid-template-columns:1fr}}
 .fr{background:var(--white);border-radius:20px;overflow:hidden;border:1px solid var(--line);display:flex;flex-direction:column}
@@ -144,53 +146,61 @@ section{display:flex;flex-direction:column;gap:22px}
 .mm-box small{display:block;font-size:11.5px;color:var(--muted);text-transform:uppercase;letter-spacing:.06em;font-weight:700;margin-bottom:3px}
 .mm-vs{font-weight:800;color:var(--alert);font-size:18px;text-align:center}
 
-/* Калькулятор ФОТ 9 человек */
-.calc-fot{background:linear-gradient(135deg,#272122 0%,#1a1617 100%);color:var(--white);border-radius:24px;padding:24px;display:grid;grid-template-columns:1.15fr 1fr;gap:24px;align-items:center;box-shadow:0 16px 38px rgba(31,26,27,.18)}
-@media (max-width:760px){.calc-fot{grid-template-columns:1fr}}
-.calc-fot h3{color:var(--sand);font-size:19px;margin-bottom:6px}
-.calc-fot p{font-size:14px;opacity:.88}
-.slider-wrap{margin-top:14px;display:flex;flex-direction:column;gap:8px}
-.slider-row{display:flex;justify-content:space-between;align-items:center;font-size:13.5px}
-.slider-row b{color:var(--sand);font-size:17px;font-variant-numeric:tabular-nums}
-input[type=range]{width:100%;accent-color:var(--mint);cursor:pointer;height:8px}
-.fot-out{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.fot-tile{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:14px;display:flex;flex-direction:column;gap:3px}
-.fot-tile.hi{background:rgba(42,157,116,.22);border-color:rgba(126,245,197,.4)}
-.fot-tile small{font-size:12px;opacity:.8}
-.fot-tile b{font-size:22px;font-weight:800;color:var(--sand);font-variant-numeric:tabular-nums;line-height:1.15}
-.fot-tile.hi b{color:#7ef5c5}
-
-/* Что сделали */
 .done{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
 @media (max-width:900px){.done{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:460px){.done{grid-template-columns:1fr}}
-.dn{background:var(--white);border-radius:18px;padding:14px 16px;display:flex;flex-direction:column;gap:8px;min-width:0;border:1px solid var(--line);transition:transform .22s ease}
-.dn:hover{transform:translateY(-2px)}
+.dn{background:var(--white);border-radius:18px;padding:14px 16px;display:flex;flex-direction:column;gap:8px;min-width:0;border:1px solid var(--line)}
 .dn .h{display:flex;align-items:center;gap:8px;font-weight:800}
 .dn .ok{width:22px;height:22px;border-radius:50%;background:var(--mint);color:var(--white);display:grid;place-items:center;font-size:13px;flex:none;font-style:normal}
 .dn ul{margin:0;padding-left:17px;font-size:13.5px;display:flex;flex-direction:column;gap:4px}
 
-/* Запрос */
 .req{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
 @media (max-width:640px){.req{grid-template-columns:1fr}}
-.rq{background:var(--white);border-radius:18px;padding:15px 17px;display:flex;flex-direction:column;gap:6px;border-left:6px solid var(--rose);border-top:1px solid var(--line);border-right:1px solid var(--line);border-bottom:1px solid var(--line);transition:transform .22s ease}
-.rq:hover{transform:translateX(3px)}
+.rq{background:var(--white);border-radius:18px;padding:15px 17px;display:flex;flex-direction:column;gap:6px;border-left:6px solid var(--rose);border-top:1px solid var(--line);border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
 .rq .why{font-size:13px;color:var(--muted)}
 
-/* Рычаги */
-.levers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
-@media (max-width:860px){.levers{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media (max-width:520px){.levers{grid-template-columns:1fr}}
-.lv{background:var(--white);border-radius:20px;padding:16px 18px;display:flex;flex-direction:column;gap:10px;min-width:0;border:1px solid var(--line);transition:transform .22s ease,box-shadow .22s ease}
-.lv:hover{transform:translateY(-3px);box-shadow:0 12px 26px rgba(184,105,106,.1)}
-.lv .fromto{display:grid;grid-template-columns:1fr auto 1fr;gap:6px;align-items:center;text-align:center}
-.lv .fromto div{border-radius:12px;padding:8px 6px;font-size:13px;line-height:1.3}
-.lv .fromto .a{background:var(--blush)}
-.lv .fromto .b{background:var(--mint-soft);font-weight:700}
-.lv .fromto i{font-style:normal;color:var(--rose);font-weight:800}
-.lv p{font-size:13.5px;color:var(--muted)}
+/* Модули ОС IvanOS */
+.os-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+@media (max-width:860px){.os-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:540px){.os-grid{grid-template-columns:1fr}}
+.os-card{background:var(--white);border-radius:20px;padding:18px;border:1px solid var(--line);display:flex;flex-direction:column;gap:8px;transition:transform .22s ease,box-shadow .22s ease}
+.os-card:hover{transform:translateY(-3px);box-shadow:0 12px 26px rgba(31,26,27,.08)}
+.os-tag{display:inline-block;align-self:flex-start;font-size:11px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;padding:4px 10px;border-radius:999px;background:var(--blush);color:var(--rose-deep)}
+.os-tag.tech{background:var(--mint-soft);color:#176b4c}
+.os-card h3{font-size:15.5px}
+.os-card p{font-size:13.5px;color:var(--muted)}
+.os-io{margin-top:auto;padding-top:10px;border-top:1px dashed var(--line);font-size:12.5px;color:var(--ink)}
+.os-io b{color:var(--rose-deep)}
 
-/* Воронка до/после */
+/* 3-этажный интерактивный завод */
+.factory-stage{background:radial-gradient(circle at 20% 10%,#2c2125 0%,#191316 58%,#110d0f 100%);border:1px solid rgba(255,255,255,.12);border-radius:26px;padding:22px;color:#fff;box-shadow:0 20px 48px rgba(31,26,27,.26);overflow:hidden}
+.factory-top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;margin-bottom:14px}
+.factory-live{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:#7ef5c5;background:rgba(42,157,116,.18);padding:5px 12px;border-radius:999px;border:1px solid rgba(126,245,197,.35)}
+.factory-dot{width:8px;height:8px;border-radius:50%;background:#2dd4bf;box-shadow:0 0 10px #2dd4bf;animation:pulseDot 1.4s infinite}
+.factory-controls{display:flex;gap:6px;flex-wrap:wrap}
+.f-btn{background:rgba(255,255,255,.08);color:#f3e8e8;border:1px solid rgba(255,255,255,.16);border-radius:10px;padding:6px 11px;font:inherit;font-size:12px;font-weight:700;cursor:pointer;transition:all .16s ease}
+.f-btn:hover{background:rgba(255,255,255,.16)}
+.f-btn.active{background:var(--rose);border-color:var(--sand);color:#fff}
+.factory-svg-wrap{width:100%;overflow-x:auto}
+.factory-svg{width:100%;min-width:720px;height:auto;display:block}
+.pipe-flow{stroke-dasharray:10 8;animation:pipeMove 1.2s linear infinite}
+.pipe-return{stroke-dasharray:8 8;animation:pipeBack 2s linear infinite}
+.factory-stage.paused .pipe-flow,.factory-stage.paused .pipe-return,.factory-stage.paused .gear-spin{animation-play-state:paused}
+.gear-spin{transform-box:fill-box;transform-origin:center;animation:spinGear 4s linear infinite}
+@keyframes pipeMove{to{stroke-dashoffset:-36}}
+@keyframes pipeBack{to{stroke-dashoffset:32}}
+@keyframes spinGear{to{transform:rotate(360deg)}}
+.f-node{cursor:pointer;transition:opacity .2s ease}
+.f-node .f-box{transition:stroke-width .2s ease,filter .2s ease}
+.f-node.active .f-box{stroke-width:3;filter:drop-shadow(0 0 14px rgba(126,245,197,.45))}
+.factory-logic{margin-top:14px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:16px;padding:14px 16px;display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px}
+@media (max-width:740px){.factory-logic{grid-template-columns:1fr}}
+.fl-col{background:rgba(0,0,0,.22);border-radius:12px;padding:10px 12px}
+.fl-col small{display:block;font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--sand);margin-bottom:4px}
+.fl-col.out small{color:#7ef5c5}
+.fl-col p{font-size:13.5px;color:#f8fafc;line-height:1.4}
+
+/* Воронки и идеи */
 .flows{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
 @media (max-width:760px){.flows{grid-template-columns:1fr}}
 .flow{background:var(--white);border-radius:22px;padding:18px;display:flex;flex-direction:column;gap:8px;align-items:stretch;border:1px solid var(--line)}
@@ -204,21 +214,54 @@ input[type=range]{width:100%;accent-color:var(--mint);cursor:pointer;height:8px}
 .fstep.end small{color:var(--white)}
 .down{text-align:center;color:var(--rose);font-weight:800;line-height:1}
 
-.ideas{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
-@media (max-width:760px){.ideas{grid-template-columns:1fr}}
-.idea{background:var(--white);border-radius:18px;padding:14px 16px;display:flex;flex-direction:column;gap:6px;border-top:5px solid var(--rose);border-left:1px solid var(--line);border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
-.idea.lm{border-top-color:var(--mint)}
-.idea .tp{font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;font-weight:700;color:var(--muted)}
-.idea ul{margin:0;padding-left:18px;font-size:14px;display:flex;flex-direction:column;gap:4px}
-
-/* Прототип баннер */
 .proto-box{background:linear-gradient(135deg,var(--ink) 0%,#312527 100%);color:var(--white);border-radius:24px;padding:24px 26px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px;box-shadow:0 14px 36px rgba(31,26,27,.16)}
 .proto-box h3{color:var(--sand);font-size:19px}
 .proto-box p{opacity:.9;font-size:14.5px;max-width:58ch;margin-top:4px}
 .proto-btn{display:inline-flex;align-items:center;gap:8px;background:var(--mint);color:var(--white);font-weight:800;font-size:15px;padding:14px 24px;border-radius:999px;text-decoration:none;white-space:nowrap;transition:transform .2s,background .2s}
 .proto-btn:hover{transform:translateY(-2px);background:#238763}
+.proto-pics{display:flex;align-items:center;gap:10px}
+.proto-pics img{width:64px;height:82px;object-fit:cover;object-position:center top;border-radius:12px;border:2px solid var(--sand)}
 
-/* Что забирает завод */
+/* Референсы Ани */
+.ref-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+@media (max-width:740px){.ref-grid{grid-template-columns:1fr}}
+.ref-card{background:var(--white);border-radius:20px;padding:18px;border:1px solid var(--line);display:flex;flex-direction:column;gap:8px}
+.ref-card.anti{border-color:#e9b3b9;background:#fff8f8}
+.ref-card .rf-head{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+.ref-card .rf-head b{font-size:16px}
+.ref-card .rf-stat{font-size:12px;font-weight:800;padding:4px 10px;border-radius:999px;background:var(--mint-soft);color:#176b4c}
+.ref-card.anti .rf-stat{background:var(--alert-soft);color:var(--alert)}
+.ref-card p{font-size:13.5px;color:var(--muted)}
+.ref-card .rf-take{font-size:13px;background:var(--cream);border-radius:12px;padding:9px 12px;color:var(--ink)}
+
+/* Сериалы и рычаги */
+.serial-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+@media (max-width:740px){.serial-cards{grid-template-columns:1fr}}
+.sc-card{background:var(--white);border-radius:22px;padding:20px;border:1px solid var(--line);display:flex;flex-direction:column;gap:10px}
+.sc-card .sc-steps{display:flex;flex-direction:column;gap:8px;margin-top:4px}
+.sc-step{background:var(--cream);border-radius:12px;padding:9px 12px;font-size:13.5px}
+.sc-step b{color:var(--rose-deep)}
+
+.levers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+@media (max-width:860px){.levers{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:520px){.levers{grid-template-columns:1fr}}
+.lv{background:var(--white);border-radius:20px;padding:16px 18px;display:flex;flex-direction:column;gap:10px;min-width:0;border:1px solid var(--line)}
+.lv .fromto{display:grid;grid-template-columns:1fr auto 1fr;gap:6px;align-items:center;text-align:center}
+.lv .fromto div{border-radius:12px;padding:8px 6px;font-size:13px;line-height:1.3}
+.lv .fromto .a{background:var(--blush)}
+.lv .fromto .b{background:var(--mint-soft);font-weight:700}
+.lv .fromto i{font-style:normal;color:var(--rose);font-weight:800}
+.lv p{font-size:13.5px;color:var(--muted)}
+
+.vstrip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+@media (max-width:720px){.vstrip{grid-template-columns:1fr}}
+.vs-card{background:var(--white);border-radius:20px;overflow:hidden;border:1px solid var(--line);display:flex;flex-direction:column}
+.vs-card img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:center top;display:block}
+.vs-card .vb{padding:12px 14px;display:flex;flex-direction:column;gap:4px}
+.vs-card .vb b{font-size:14.5px;color:var(--ink)}
+.vs-card .vb span{font-size:13px;color:var(--muted)}
+.vs-badge{display:inline-block;align-self:flex-start;font-size:11px;font-weight:800;padding:3px 9px;border-radius:999px;background:var(--mint-soft);color:#176b4c;margin-bottom:2px}
+
 .guess{display:flex;flex-direction:column;gap:10px}
 .gr{display:grid;grid-template-columns:180px minmax(0,1fr) 34px minmax(0,1fr);gap:10px;align-items:stretch}
 @media (max-width:760px){.gr{grid-template-columns:1fr}.gr .ar{transform:rotate(90deg);justify-self:center}}
@@ -230,7 +273,6 @@ input[type=range]{width:100%;accent-color:var(--mint);cursor:pointer;height:8px}
 .gh{display:grid;grid-template-columns:180px minmax(0,1fr) 34px minmax(0,1fr);gap:10px;font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;font-weight:700;color:var(--muted)}
 @media (max-width:760px){.gh{display:none}}
 
-/* Ритм */
 .rhythm{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
 @media (max-width:860px){.rhythm{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:460px){.rhythm{grid-template-columns:1fr}}
@@ -241,71 +283,19 @@ input[type=range]{width:100%;accent-color:var(--mint);cursor:pointer;height:8px}
 .you b{margin-right:6px}
 .chip{background:var(--blush);border-radius:999px;padding:6px 12px;font-size:13.5px}
 
-/* Интерактивный чек-лист встречи */
-.check{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
-@media (max-width:640px){.check{grid-template-columns:1fr}}
-.ck{background:var(--white);border-radius:16px;padding:12px 14px;display:grid;grid-template-columns:auto 1fr;gap:10px;align-items:start;font-size:14px;border:1px solid var(--line);cursor:pointer;user-select:none;transition:background .2s,border-color .2s}
-.ck:hover{border-color:var(--rose)}
-.ck .bx{width:22px;height:22px;border:2px solid var(--rose);border-radius:7px;margin-top:2px;display:grid;place-items:center;font-weight:800;font-size:13px;color:var(--white);transition:background .2s,border-color .2s}
-.ck.checked{background:var(--mint-soft);border-color:var(--mint)}
-.ck.checked .bx{background:var(--mint);border-color:var(--mint)}
-.ck.checked .bx::after{content:"✓"}
-.ck small{display:block;color:var(--muted);font-size:12.5px;margin-top:2px}
+.ideas{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+@media (max-width:760px){.ideas{grid-template-columns:1fr}}
+.idea{background:var(--white);border-radius:18px;padding:16px;display:flex;flex-direction:column;gap:6px;border-top:5px solid var(--rose);border-left:1px solid var(--line);border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+.idea.lm{border-top-color:var(--mint)}
+.idea .tp{font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;font-weight:700;color:var(--muted)}
+.idea ul{margin:0;padding-left:18px;font-size:14px;display:flex;flex-direction:column;gap:4px}
 
-/* Следующий шаг */
 .next{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
 @media (max-width:760px){.next{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .nx{border-radius:18px;padding:14px 16px;background:var(--white);display:flex;flex-direction:column;gap:4px;border:1px solid var(--line)}
 .nx.on{background:var(--ink);color:var(--white);border-color:var(--ink)}
 .nx.on .s{color:var(--sand)}
 .nx .s{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--rose)}
-
-/* Конкуренты */
-.comp{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
-@media (max-width:700px){.comp{grid-template-columns:1fr}}
-.cp{background:var(--blush);border-radius:16px;padding:14px 16px;display:flex;flex-direction:column;gap:4px}
-.cp b{font-size:15px}
-.cp span{font-size:13.5px;color:var(--muted)}
-
-/* Живой анимированный конвейер контент-завода */
-.conv-stage{background:radial-gradient(circle at 18% 15%,#2b2024 0%,#1a1417 55%,#120e10 100%);border:1px solid rgba(255,255,255,.1);border-radius:24px;padding:22px 22px 18px;color:#fff;box-shadow:0 18px 44px rgba(31,26,27,.24);overflow:hidden}
-.conv-top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;margin-bottom:12px}
-.conv-live{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:#7ef5c5;background:rgba(42,157,116,.16);padding:5px 12px;border-radius:999px;border:1px solid rgba(126,245,197,.32)}
-.conv-dot{width:8px;height:8px;border-radius:50%;background:#2dd4bf;box-shadow:0 0 10px #2dd4bf;animation:pulseDot 1.4s infinite}
-.conv-controls{display:flex;gap:6px;flex-wrap:wrap}
-.conv-btn{background:rgba(255,255,255,.08);color:#f3e8e8;border:1px solid rgba(255,255,255,.16);border-radius:10px;padding:6px 11px;font:inherit;font-size:12px;font-weight:700;cursor:pointer;transition:all .16s ease}
-.conv-btn:hover{background:rgba(255,255,255,.16)}
-.conv-btn.active{background:var(--rose);border-color:var(--sand);color:#fff}
-.conv-svg-wrap{width:100%;overflow-x:auto}
-.conv-svg{width:100%;min-width:680px;height:auto;display:block}
-.belt-dash{stroke-dasharray:12 10;animation:beltMove 1.1s linear infinite}
-.return-dash{stroke-dasharray:8 10;animation:returnMove 2.2s linear infinite}
-.conv-stage.paused .belt-dash,.conv-stage.paused .return-dash,.conv-stage.paused .gear-spin{animation-play-state:paused}
-.gear-spin{transform-box:fill-box;transform-origin:center;animation:spinGear 4s linear infinite}
-.station-g{cursor:pointer;transition:opacity .25s ease}
-.station-g .st-box{transition:stroke-width .25s ease,filter .25s ease}
-.station-g.active .st-box{stroke-width:3;filter:drop-shadow(0 0 14px rgba(126,245,197,.45))}
-.conv-ticker{margin-top:12px;padding:13px 16px;border-radius:14px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px}
-.conv-ticker-step{font-size:14px;color:#f8fafc;line-height:1.45;flex:1;min-width:240px}
-.conv-ticker-step b{color:var(--sand)}
-.conv-ticker-out{font-size:12px;font-weight:700;padding:5px 11px;border-radius:8px;background:rgba(42,157,116,.2);color:#7ef5c5;white-space:nowrap}
-@keyframes beltMove{to{stroke-dashoffset:-44}}
-@keyframes returnMove{to{stroke-dashoffset:36}}
-@keyframes spinGear{to{transform:rotate(360deg)}}
-
-/* Визуальная лента примеров каруселей и болей */
-.vstrip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
-@media (max-width:720px){.vstrip{grid-template-columns:1fr}}
-.vs-card{background:var(--white);border-radius:20px;overflow:hidden;border:1px solid var(--line);display:flex;flex-direction:column;transition:transform .25s ease}
-.vs-card:hover{transform:translateY(-3px)}
-.vs-card img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:center top;display:block}
-.vs-card .vb{padding:12px 14px;display:flex;flex-direction:column;gap:4px}
-.vs-card .vb b{font-size:14.5px;color:var(--ink)}
-.vs-card .vb span{font-size:13px;color:var(--muted)}
-.vs-badge{display:inline-block;align-self:flex-start;font-size:11px;font-weight:800;padding:3px 9px;border-radius:999px;background:var(--mint-soft);color:#176b4c;margin-bottom:2px}
-
-.proto-pics{display:flex;align-items:center;gap:10px}
-.proto-pics img{width:64px;height:82px;object-fit:cover;object-position:center top;border-radius:12px;border:2px solid var(--sand)}
 
 .src{font-size:12.5px;color:var(--muted);border-top:1px solid var(--line);padding-top:18px}
 
@@ -323,28 +313,29 @@ input[type=range]{width:100%;accent-color:var(--mint);cursor:pointer;height:8px}
 
 <header class="hero">
   <div class="hero-l">
-    <span class="brand"><i class="dot"></i>YOGA ROGGELIN · РАЗБОР К ВСТРЕЧЕ</span>
-    <h1>Один контент-завод вместо отдела из 9&nbsp;человек</h1>
-    <p class="lead">Как перевести выпуск 120-180 видео в месяц и размножение по всем соцсетям из ручного труда 9 сотрудников в единую систему с 1 оператором, поднять охваты и закрыть слив заявок в воронках</p>
+    <span class="brand"><i class="dot"></i>YOGA ROGGELIN · АУДИТ И АРХИТЕКТУРА СИСТЕМЫ</span>
+    <h1>Контент-завод и система роста для Yoga Roggelin</h1>
+    <p class="lead">Как усилить текущую команду школы на базе операционной системы IvanOS: вернуть 6 000+ органических регистраций в месяц, автоматизировать монтаж, выкладку и квиз-воронки и запустить новые форматы (детский аккаунт и сериалы)</p>
     <div class="meta">
       <span>Оксана Роггелин и Анна Дубок</span>
-      <span>80 постов Instagram + YouTube + Telegram</span>
-      <span>16.12.2026</span>
+      <span>3 аккаунта Instagram + YouTube + Telegram</span>
+      <span>Обновлено 17.12.2026</span>
     </div>
     <div class="hero-btns">
-      <a class="hero-cta" href="kalkulyatory/">Открыть прототип диагностики →</a>
-      <a class="hero-cta ghost" href="#avatar-audit">Смотреть разбор аватара</a>
+      <a class="hero-cta" href="#part-tech">Часть 1 · Техническая (для техотдела)</a>
+      <a class="hero-cta ghost" href="#part-content">Часть 2 · Контент и Сериалы</a>
+      <a class="hero-cta ghost" href="kalkulyatory/">Прототип квиза →</a>
     </div>
   </div>
   <div class="ph">
     <img src="assets/oksana-main.jpg" alt="Оксана Роггелин">
-    <span class="tag">Оксана Роггелин · 236 тыс. в Instagram</span>
+    <span class="tag">Оксана Роггелин · 237 тыс. в Instagram</span>
   </div>
 </header>
 
 <section class="reveal">
-  <span class="kicker">Что мы уже разобрали</span>
-  <h2>Живой срез обоих Instagram, сайта, YouTube и Telegram</h2>
+  <span class="kicker">Аудит текущих площадок</span>
+  <h2>Живой срез трёх аккаунтов Instagram, YouTube и Telegram</h2>
   <div class="ig-cards">
     <div class="ig-card">
       <div class="ig-top">
@@ -358,8 +349,8 @@ input[type=range]{width:100%;accent-color:var(--mint);cursor:pointer;height:8px}
           </div>
         </div>
       </div>
-      <div class="ig-bio"><b>ОКСАНА РОГГЕЛИН - ГОРМОНАЛЬНАЯ ЙОГА | ПОХУДЕНИЕ | ЖЕНСКОЕ ЗДОРОВЬЕ</b><br>Системное восстановление женского тела · Более 15 тыс. женщин прошли программы · 10 лет с главным принципом «не навреди»</div>
-      <div class="ig-link">🔗 Шапка ведёт в Telegram @yogaroggelin (сейчас ERR 2,9%)</div>
+      <div class="ig-bio"><b>Гормональная йога · Похудение · Женское здоровье</b><br>Системное восстановление тела · 15+ тыс. учениц</div>
+      <div class="ig-link">🔗 Ведёт в Telegram @yogaroggelin (ERR 2,9%)</div>
     </div>
     <div class="ig-card">
       <div class="ig-top">
@@ -373,42 +364,44 @@ input[type=range]{width:100%;accent-color:var(--mint);cursor:pointer;height:8px}
           </div>
         </div>
       </div>
-      <div class="ig-bio"><b>ОКСАНА РОГГЕЛИН | Подготовка к родам и реабилитация после</b><br>7 лет готовлю к родам и восстановлению после них · Интенсив «Я готовлюсь: беременность легче - роды мягче»</div>
-      <div class="ig-link">🔗 Шапка ведёт на 2 лендинга: ya_gotova_intensive и 8nedel</div>
+      <div class="ig-bio"><b>Подготовка к родам и восстановление после</b><br>Интенсив «Я готовлюсь» + «Тело знает»</div>
+      <div class="ig-link">🔗 Ведёт на 2 лендинга интенсивов</div>
+    </div>
+    <div class="ig-card kids">
+      <div class="ig-top">
+        <div class="ig-ava" style="background:linear-gradient(45deg,#b8696a,#2a9d74)">👶</div>
+        <div class="ig-head">
+          <div class="ig-handle">@spinku_rovno <span class="ig-badge warn">точка роста</span></div>
+          <div class="ig-stats">
+            <div class="ig-st"><b>106</b><span>постов</span></div>
+            <div class="ig-st"><b>493</b><span>подписчика</span></div>
+            <div class="ig-st"><b>177</b><span>медиана Reels</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="ig-bio"><b>Осанка и стопы ребёнка · «Растём ровно»</b><br>Длинные подписи (1 062 зн.), заход через диагнозы</div>
+      <div class="ig-link">🔗 0 комментариев в медиане, нет кодовых слов</div>
     </div>
   </div>
   <div class="done">
-    <div class="dn"><span class="h"><i class="ok">✓</i>Instagram</span><ul><li>2 аккаунта, 236 679 подписчиков</li><li>80 свежих постов разобраны по охватам и кодовым словам</li></ul></div>
+    <div class="dn"><span class="h"><i class="ok">✓</i>Instagram</span><ul><li>3 аккаунта школы разобраны по охватам</li><li>80+15 постов проверены по кодовым словам</li></ul></div>
+    <div class="dn"><span class="h"><i class="ok">✓</i>Референсы</span><ul><li>Разобраны 4 донора вкуса и 1 анти-пример</li><li>Сняты реальные метрики и длина текстов</li></ul></div>
     <div class="dn"><span class="h"><i class="ok">✓</i>Остальные сети</span><ul><li>YouTube ~574 тыс., VK ~80,3 тыс.</li><li>Дзен ~66,8 тыс., Telegram 13,4 тыс.</li></ul></div>
-    <div class="dn"><span class="h"><i class="ok">✓</i>Продукты</span><ul><li>Клуб Miss Yoga, «Восстановление» 9 990-24 990 ₽</li><li>«Корсет» 42 990-199 900 ₽, «Тело знает» 18 990-159 990 ₽</li></ul></div>
-    <div class="dn"><span class="h"><i class="ok">✓</i>Конкуренты</span><ul><li>FitStars, #Sekta, Елена Волкова, Лунегова, Блинова, Bloomcare</li><li>Тренд: доказательная анатомия и мягкий фитнес</li></ul></div>
-    <div class="dn"><span class="h"><i class="ok">✓</i>Рынок</span><ul><li>Онлайн-фитнес РФ +23% до 10,7 млрд ₽ (Smart Ranking)</li><li>46% россиян выбирают мягкие практики от стресса</li></ul></div>
+    <div class="dn"><span class="h"><i class="ok">✓</i>Продукты</span><ul><li>Клуб Miss Yoga, «Восстановление»</li><li>«Корсет», «Тело знает», «Растём ровно»</li></ul></div>
+    <div class="dn"><span class="h"><i class="ok">✓</i>Цель</span><ul><li>Вернуть 6 000+ органических рег/мес</li><li>Усилить команду без смены состава</li></ul></div>
   </div>
 </section>
 
 <section class="reveal">
-  <span class="kicker">Ваш запрос, как мы его читаем по переписке и цифрам</span>
-  <h2>Что, судя по всему, вам важно решить сейчас</h2>
-  <div class="req">
-    <div class="rq"><b>Заменить тяжёлый конвейер из 9 человек одной системой</b><span class="why">из переписки: 9 человек в отделе делают 120-180 видео и адаптации в месяц, ищете способ выпускать тот же объём и множить по соцсетям по-другому</span></div>
-    <div class="rq"><b>Поднять конверсию из просмотров в заявки (кодовые слова)</b><span class="why">на @yoga.roggelin медиана 6 069 просмотров и всего 3 комментария; ролик на 205 тыс. просмотров дал 52 комментария (CR 0,03%)</span></div>
-    <div class="rq"><b>Оживить Telegram и подтянуть охваты базы YouTube</b><span class="why">в Telegram при 13 400 подписчиков медиана 395 просмотров (ERR 2,9%, падение -28% за 2 недели), на YouTube при 574 тыс. - медиана 2 071 просмотр</span></div>
-    <div class="rq"><b>Соединить нейроаватары с системой тем и воронок</b><span class="why">нейроаватары у вас выглядят отлично и снимают нагрузку со спикера, но сам аватар не отвечает за виральный заголовок и конверсию в оплату</span></div>
-  </div>
-  <p class="cap">Это наш разбор по открытым данным и переписке. На встрече поправим вашими словами и сверим внутреннюю статистику бота</p>
-</section>
-
-<section class="reveal">
-  <span class="kicker">1 · Где вы сейчас</span>
-  <h2>Сильные охваты в Instagram, но слив на конверсии в заявки</h2>
+  <span class="kicker">Что показал аудит открытых данных</span>
+  <h2>Сильные охваты в Instagram, но потери на конверсии и просадка в базе</h2>
   <div class="nums">
-    <div class="num"><b data-count="236679">236 679</b><span>подписчиков в двух Instagram (@yoga.roggelin + @telo_znaet)</span></div>
+    <div class="num"><b data-count="236679">236 679</b><span>подписчиков в двух основных Instagram (@yoga + @telo_znaet)</span></div>
     <div class="num"><b>6 069 / 6 757</b><span>типичный просмотр Reels (@yoga / @telo_znaet), пик до 205 тыс.</span></div>
-    <div class="num"><b>3 / 5</b><span>типичное число комментариев на Reels при 33/40 и 26/40 постах с кодовым словом</span></div>
+    <div class="num"><b>3 / 5</b><span>типичное число комментариев на Reels при кодовых словах</span></div>
     <div class="num"><b data-count="395">395</b><span>типичный просмотр в Telegram при 13 400 подписчиков (ERR 2,9%)</span></div>
   </div>
 
-  <!-- Интерактивная галерея реальных обложек топ-роликов -->
   <div class="panel">
     <div class="gal-head">
       <div>
@@ -490,72 +483,220 @@ input[type=range]{width:100%;accent-color:var(--mint);cursor:pointer;height:8px}
   </div>
 </section>
 
-<!-- Покадровый разбор нейроаватара -->
 <section class="reveal" id="avatar-audit">
-  <span class="kicker">2 · Покадровый разбор аватара Dg2XLl6SKb6</span>
-  <h2>Как вы делаете нейроаватар - и где теряются заявки прямо в этом ролике</h2>
-  <p class="sub">Мы разобрали ролик Dg2XLl6SKb6 (21 364 просмотра, 66 сек) по кадрам. Монтаж собран умно - именно поэтому зритель не отличает цифрового двойника от живой съёмки</p>
+  <span class="kicker">Покадровый разбор аватара Dg2XLl6SKb6</span>
+  <h2>Ваши нейроаватары сделаны сильно - но теряется связка с воронкой</h2>
+  <p class="sub">Аватар Оксаны выглядит натурально благодаря перекрытию нижней половины кадра и архивным вставкам. Узкое место здесь не картинка, а рассинхрон между словами в ролике, подписью и триггером бота</p>
   <div class="frames">
     <div class="fr">
       <div class="im"><img src="assets/avatar_frame_2s.jpg" alt="Кадр 0:02"><span class="tm">0:02 · Digital Twin</span></div>
-      <div class="bd"><b>Двойник + градиентный B-roll снизу</b><span>Статичный аватар Оксаны с петличкой RØDE, но нижняя половина перекрыта видео-вставкой - скрыты руки и корпус</span></div>
+      <div class="bd"><b>Двойник + градиентный B-roll снизу</b><span>Статичный аватар Оксаны с петличкой RØDE, нижняя половина перекрыта видео-вставкой</span></div>
     </div>
     <div class="fr">
       <div class="im"><img src="assets/avatar_frame_15s.jpg" alt="Кадр 0:15"><span class="tm">0:15 · Перебив</span></div>
-      <div class="bd"><b>Смена визуального перебива</b><span>Перекрытие держит внимание зрителя на истории в кадре - мозг не всматривается в мимику нейросети</span></div>
+      <div class="bd"><b>Смена визуального перебива</b><span>Перекрытие держит внимание зрителя на истории в кадре</span></div>
     </div>
     <div class="fr">
       <div class="im"><img src="assets/avatar_frame_45s.jpg" alt="Кадр 0:45"><span class="tm">0:45 · Живой архив</span></div>
-      <div class="bd"><b>Архив упражнений + голос за кадром</b><span>Во второй половине идут живые кадры Оксаны на коврике под озвучку двойника + крупные субтитры по 1 слову</span></div>
+      <div class="bd"><b>Архив упражнений + голос за кадром</b><span>Живые кадры на коврике под озвучку двойника + крупные субтитры</span></div>
     </div>
   </div>
   <div class="mismatch">
-    <div class="mm-box"><small>Что написал копирайтер в подписи Dg2XLl6SKb6</small><b>✍️ «ЛЁГКОСТЬ» в комментариях</b> - и я лично расскажу и покажу, что делать…</div>
+    <div class="mm-box"><small>Что написано в подписи Dg2XLl6SKb6</small><b>✍️ «ЛЁГКОСТЬ» в комментариях</b> - и я лично расскажу и покажу, что делать…</div>
     <div class="mm-vs">≠</div>
     <div class="mm-box"><small>Что реально пишут люди в комментариях</small><b>«Клуб», «клуб», «Клуб», «Клуб»</b> - потому что внутри видео спикер зовёт на другое слово</div>
   </div>
-  <div class="insight"><span class="ic">!</span><p>Именно так проявляется <b>главная проблема отдела из 9 человек</b>: сценарист, монтажёр, аватар и SMM-щик работают в разных звеньях. В контент-заводе сценарий, озвучка аватара, подпись и триггер бота собираются из <b>одного источника истины</b> - рассинхрон и потеря заявок исключены</p></div>
+  <div class="insight"><span class="ic">!</span><p>Когда сценарий, подпись и бот живут в разных звеньях, происходят рассинхроны и тихие сбои (как неотработавшее кодовое слово в директе). В единой системе <b>источник истины один</b>: сценарий, подпись и триггер бота собираются связно</p></div>
+</section>
+
+<!-- ЧАСТЬ 1: ТЕХНИЧЕСКАЯ -->
+<section class="reveal" id="part-tech">
+  <div class="part-banner">
+    <div>
+      <small>Часть 1 · Техническая архитектура</small>
+      <h2>Операционная система IvanOS и передаваемый «Контент-завод»</h2>
+    </div>
+    <span class="for-who">Для руководителя техотдела и автоворонщицы</span>
+  </div>
+  <p class="sub">Не разрозненные промпты в чатах и не облачный сервис с шаблонной кнопкой. Это стационарный программный комплекс, который разворачивается под ваш проект (на сервере или компьютере оператора, с управлением из Telegram или рабочего интерфейса) и подключается к вашим папкам с исходниками, фото и видео</p>
+
+  <div class="os-grid">
+    <div class="os-card">
+      <span class="os-tag tech">Ядро системы</span>
+      <h3>ИИ-агент с памятью проекта</h3>
+      <p>Агент держит в постоянной памяти паспорт школы: голос Оксаны, продуктовую матрицу, табу в подаче, прошлые удачные и провальные темы. Управляет набором из 250+ плагинов и скиллов.</p>
+      <div class="os-io"><b>Вход:</b> задача голосом/текстом · <b>Выход:</b> готовый пакет без «энциклопедии»</div>
+    </div>
+    <div class="os-card">
+      <span class="os-tag tech">Движок «Монтажная»</span>
+      <h3>Автосборка видео и аватаров</h3>
+      <p>Закидываете аудио/видео дорожку вашего аватара или живого эфира + папку B-roll и архивов на коврике. Движок сам вырезает паузы, накладывает градиент, перебивы и субтитры.</p>
+      <div class="os-io"><b>Вход:</b> дорожка + архив · <b>Выход:</b> готовый MP4 под формат Reels/Shorts</div>
+    </div>
+    <div class="os-card">
+      <span class="os-tag tech">Квизы и лид-магниты</span>
+      <h3>Вайбкодинг вместо PDF</h3>
+      <p>Собираем интерактивные веб-диагностики и тесты под каждую ключевую тему или продукт за часы, а не недели. Человек отвечает на 4-6 вопросов и сразу получает свой разбор в боте.</p>
+      <div class="os-io"><b>Вход:</b> тема и логика ветвления · <b>Выход:</b> живая веб-страница + передача в бот</div>
+    </div>
+    <div class="os-card">
+      <span class="os-tag">Движки сериалов и мультиков</span>
+      <h3>6 форматов + Фабрика по примеру</h3>
+      <p>Встроенные движки для анимационных и многоперсонажных роликов: единый герой, озвучка, сценарий и монтаж по таймингам. Фабрика умеет снять механику с вашего референса.</p>
+      <div class="os-io"><b>Вход:</b> сценарий / референс · <b>Выход:</b> готовая серия MP4</div>
+    </div>
+    <div class="os-card">
+      <span class="os-tag">Радар и шлюз заголовков</span>
+      <h3>Парсинг рынка через Apify</h3>
+      <p>Регулярно снимаем метрики конкурентов и ваших площадок. Каждая тема и хук проходят проверку по гейту качества до того, как уходят в съёмку или генерацию.</p>
+      <div class="os-io"><b>Вход:</b> список доноров · <b>Выход:</b> банк проверенных тем и хуков</div>
+    </div>
+    <div class="os-card">
+      <span class="os-tag tech">Дистрибуция и боты</span>
+      <h3>Единое слово и автовыкладка</h3>
+      <p>Синхронное кодовое слово в видео, подписи и автоответе. Контроль триггеров в директе (чтобы лиды не терялись без ответа) и расписание автопостинга в 6 площадок.</p>
+      <div class="os-io"><b>Вход:</b> готовые единицы · <b>Выход:</b> публикации + сквозная аналитика</div>
+    </div>
+  </div>
+</section>
+
+<!-- 3-ЭТАЖНЫЙ ИНТЕРАКТИВНЫЙ ЗАВОД -->
+<section class="reveal">
+  <span class="kicker">Визуальная архитектура завода</span>
+  <h2>Как работают три этажа контент-завода на базе IvanOS</h2>
+  <p class="sub">Нажимайте на любой этаж или цех на схеме - ниже сразу отобразится точная логика: что поступает на вход, какой движок срабатывает и что уходит на следующий этап</p>
+
+  <div class="factory-stage" id="factory-stage">
+    <div class="factory-top">
+      <div class="factory-live"><span class="factory-dot"></span>Стационарная система · 3 этажа производства</div>
+      <div class="factory-controls">
+        <button class="f-btn active" id="fb-0" onclick="setFStep(0,true)">Этаж 1 · Данные и Радар</button>
+        <button class="f-btn" id="fb-1" onclick="setFStep(1,true)">Этаж 2 · Сценарии и Монтажная</button>
+        <button class="f-btn" id="fb-2" onclick="setFStep(2,true)">Этаж 2 · Сериалы и Квизы</button>
+        <button class="f-btn" id="fb-3" onclick="setFStep(3,true)">Этаж 3 · Постинг и Воронка</button>
+        <button class="f-btn" id="fb-4" onclick="setFStep(4,true)">↺ Лифт аналитики</button>
+        <button class="f-btn" id="fb-play" onclick="toggleFPlay()">⏸ Пауза</button>
+      </div>
+    </div>
+
+    <div class="factory-svg-wrap">
+      <svg class="factory-svg" viewBox="0 0 1020 470" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="floorGrad" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0%" stop-color="#cd7f7f"/>
+            <stop offset="50%" stop-color="#e8cbb0"/>
+            <stop offset="100%" stop-color="#2a9d74"/>
+          </linearGradient>
+          <filter id="fglow"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+        </defs>
+
+        <!-- Каркас здания завода -->
+        <rect x="20" y="14" width="900" height="442" rx="22" fill="#181214" stroke="#3c2c31" stroke-width="2"/>
+        <!-- Разделители этажей -->
+        <line x1="20" y1="162" x2="920" y2="162" stroke="#3c2c31" stroke-width="2" stroke-dasharray="6 6"/>
+        <line x1="20" y1="312" x2="920" y2="312" stroke="#3c2c31" stroke-width="2" stroke-dasharray="6 6"/>
+
+        <!-- Подписи этажей слева -->
+        <text x="38" y="42" fill="#7ef5c5" font-size="11" font-weight="800" font-family="Montserrat, sans-serif">ЭТАЖ 3 · ДИСТРИБУЦИЯ И ВОРОНКИ</text>
+        <text x="38" y="190" fill="#f3d7bd" font-size="11" font-weight="800" font-family="Montserrat, sans-serif">ЭТАЖ 2 · ПРОИЗВОДСТВЕННЫЕ ЦЕХА (ДВИЖКИ IVANOS)</text>
+        <text x="38" y="340" fill="#f3c5c5" font-size="11" font-weight="800" font-family="Montserrat, sans-serif">ЭТАЖ 1 · ФУНДАМЕНТ, ПАМЯТЬ И РАДАР</text>
+
+        <!-- Потоки данных снизу вверх -->
+        <path d="M 220 356 L 220 296" stroke="#e8cbb0" stroke-width="3" class="pipe-flow"/>
+        <path d="M 480 356 L 480 296" stroke="#e8cbb0" stroke-width="3" class="pipe-flow"/>
+        <path d="M 740 356 L 740 296" stroke="#e8cbb0" stroke-width="3" class="pipe-flow"/>
+
+        <path d="M 220 206 L 220 146" stroke="#2a9d74" stroke-width="3" class="pipe-flow"/>
+        <path d="M 480 206 L 480 146" stroke="#2a9d74" stroke-width="3" class="pipe-flow"/>
+        <path d="M 740 206 L 740 146" stroke="#2a9d74" stroke-width="3" class="pipe-flow"/>
+
+        <!-- Едущие импульсы вверх -->
+        <circle r="5" fill="#7ef5c5" filter="url(#fglow)"><animateMotion dur="2.6s" repeatCount="indefinite" path="M 220 356 L 220 146"/></circle>
+        <circle r="5" fill="#f3d7bd" filter="url(#fglow)"><animateMotion dur="2.6s" begin="0.8s" repeatCount="indefinite" path="M 480 356 L 480 146"/></circle>
+        <circle r="5" fill="#cd7f7f" filter="url(#fglow)"><animateMotion dur="2.6s" begin="1.6s" repeatCount="indefinite" path="M 740 356 L 740 146"/></circle>
+
+        <!-- ЭТАЖ 1: ФУНДАМЕНТ -->
+        <g class="f-node active" id="fn-0" onclick="setFStep(0,true)">
+          <rect class="f-box" x="40" y="356" width="860" height="84" rx="16" fill="#251a1d" stroke="#cd7f7f" stroke-width="2"/>
+          <rect x="60" y="372" width="250" height="52" rx="10" fill="#181214" stroke="#4d373d"/>
+          <text x="74" y="394" fill="#fff" font-size="13" font-weight="800" font-family="Montserrat, sans-serif">Паспорт проекта (Память)</text>
+          <text x="74" y="412" fill="#c7b6b8" font-size="11" font-family="Montserrat, sans-serif">Голос Оксаны · Продукты · Табу</text>
+
+          <rect x="335" y="372" width="265" height="52" rx="10" fill="#181214" stroke="#4d373d"/>
+          <text x="349" y="394" fill="#fff" font-size="13" font-weight="800" font-family="Montserrat, sans-serif">Радар рынка (Apify)</text>
+          <text x="349" y="412" fill="#c7b6b8" font-size="11" font-family="Montserrat, sans-serif">Срез доноров · Отбор хуков до съёмки</text>
+
+          <rect x="625" y="372" width="255" height="52" rx="10" fill="#181214" stroke="#4d373d"/>
+          <text x="639" y="394" fill="#fff" font-size="13" font-weight="800" font-family="Montserrat, sans-serif">Банк исходников</text>
+          <text x="639" y="412" fill="#c7b6b8" font-size="11" font-family="Montserrat, sans-serif">Дорожки аватара · Архив · B-roll</text>
+        </g>
+
+        <!-- ЭТАЖ 2, ЛЕВАЯ ЧАСТЬ: СЦЕНАРИИ И МОНТАЖНАЯ -->
+        <g class="f-node" id="fn-1" onclick="setFStep(1,true)">
+          <rect class="f-box" x="40" y="206" width="420" height="90" rx="16" fill="#251e18" stroke="#e8cbb0" stroke-width="2"/>
+          <rect x="56" y="220" width="185" height="62" rx="10" fill="#181310" stroke="#534234"/>
+          <text x="68" y="242" fill="#f3d7bd" font-size="12.5" font-weight="800" font-family="Montserrat, sans-serif">Цех сценариев</text>
+          <text x="68" y="260" fill="#c7b6b8" font-size="11" font-family="Montserrat, sans-serif">Живые хуки + 1 кодовое слово</text>
+          <text x="68" y="274" fill="#c7b6b8" font-size="10.5" font-family="Montserrat, sans-serif">Антиклише-фильтр</text>
+
+          <rect x="255" y="220" width="190" height="62" rx="10" fill="#181310" stroke="#534234"/>
+          <text x="267" y="242" fill="#f3d7bd" font-size="12.5" font-weight="800" font-family="Montserrat, sans-serif">Цех «Монтажная»</text>
+          <text x="267" y="260" fill="#c7b6b8" font-size="11" font-family="Montserrat, sans-serif">Аватар + B-roll + субтитры</text>
+          <text x="267" y="274" fill="#c7b6b8" font-size="10.5" font-family="Montserrat, sans-serif">Чистка пауз в авто-MP4</text>
+        </g>
+
+        <!-- ЭТАЖ 2, ПРАВАЯ ЧАСТЬ: СЕРИАЛЫ И КВИЗЫ -->
+        <g class="f-node" id="fn-2" onclick="setFStep(2,true)">
+          <rect class="f-box" x="480" y="206" width="420" height="90" rx="16" fill="#1d2224" stroke="#93c5fd" stroke-width="2"/>
+          <rect x="496" y="220" width="190" height="62" rx="10" fill="#121618" stroke="#364857"/>
+          <text x="508" y="242" fill="#bfdbfe" font-size="12.5" font-weight="800" font-family="Montserrat, sans-serif">Цех «Сериалы»</text>
+          <text x="508" y="260" fill="#c7b6b8" font-size="11" font-family="Montserrat, sans-serif">6 форматов мультиков + AI</text>
+          <text x="508" y="274" fill="#c7b6b8" font-size="10.5" font-family="Montserrat, sans-serif">Без участия спикера</text>
+
+          <rect x="700" y="220" width="185" height="62" rx="10" fill="#121618" stroke="#364857"/>
+          <text x="712" y="242" fill="#bfdbfe" font-size="12.5" font-weight="800" font-family="Montserrat, sans-serif">Цех «Квизы»</text>
+          <text x="712" y="260" fill="#c7b6b8" font-size="11" font-family="Montserrat, sans-serif">Интерактивные диагностики</text>
+          <text x="712" y="274" fill="#c7b6b8" font-size="10.5" font-family="Montserrat, sans-serif">Вместо статичных PDF</text>
+        </g>
+
+        <!-- ЭТАЖ 3: ВЫХОД И ВОРОНКИ -->
+        <g class="f-node" id="fn-3" onclick="setFStep(3,true)">
+          <rect class="f-box" x="40" y="56" width="860" height="90" rx="16" fill="#132520" stroke="#2a9d74" stroke-width="2"/>
+          <rect x="60" y="72" width="260" height="58" rx="10" fill="#0d1a16" stroke="#235746"/>
+          <text x="74" y="95" fill="#7ef5c5" font-size="13" font-weight="800" font-family="Montserrat, sans-serif">Автопостинг в 6 сетей</text>
+          <text x="74" y="114" fill="#c7b6b8" font-size="11" font-family="Montserrat, sans-serif">3 IG · Trial Reels · YouTube · VK · TG</text>
+
+          <rect x="340" y="72" width="265" height="58" rx="10" fill="#0d1a16" stroke="#235746"/>
+          <text x="354" y="95" fill="#7ef5c5" font-size="13" font-weight="800" font-family="Montserrat, sans-serif">Перехват 24/7 в боте</text>
+          <text x="354" y="114" fill="#c7b6b8" font-size="11" font-family="Montserrat, sans-serif">Кодовое слово → Директ → Квиз</text>
+
+          <rect x="625" y="72" width="255" height="58" rx="10" fill="#0d1a16" stroke="#235746"/>
+          <text x="639" y="95" fill="#7ef5c5" font-size="13" font-weight="800" font-family="Montserrat, sans-serif">Регистрации и продажи</text>
+          <text x="639" y="114" fill="#c7b6b8" font-size="11" font-family="Montserrat, sans-serif">Мини-продукт · Клуб · Флагманы</text>
+        </g>
+
+        <!-- ЛИФТ АНАЛИТИКИ СПРАВА -->
+        <g class="f-node" id="fn-4" onclick="setFStep(4,true)">
+          <rect class="f-box" x="935" y="56" width="68" height="384" rx="16" fill="#172320" stroke="#2dd4bf" stroke-width="2"/>
+          <line x1="969" y1="84" x2="969" y2="412" stroke="#2dd4bf" stroke-width="3" class="pipe-return"/>
+          <text x="969" y="250" text-anchor="middle" fill="#7ef5c5" font-size="11.5" font-weight="800" font-family="Montserrat, sans-serif" transform="rotate(-90 969 250)">↺ ЛИФТ АНАЛИТИКИ (ДАННЫЕ → В ЭТАЖ 1)</text>
+          <path d="M 900 100 L 935 100" stroke="#2dd4bf" stroke-width="2.5" class="pipe-flow"/>
+          <path d="M 935 398 L 900 398" stroke="#2dd4bf" stroke-width="2.5" class="pipe-flow"/>
+        </g>
+      </svg>
+    </div>
+
+    <div class="factory-logic">
+      <div class="fl-col"><small>Что на входе</small><p id="fl-in">Паспорт школы (голос Оксаны, продукты, табу), срез конкурентов через Apify и папка с исходниками/дорожками</p></div>
+      <div class="fl-col"><small>Что делает система</small><p id="fl-proc">ИИ-агент сверяет идеи с памятью проекта, отсеивает клише и шаблоны, формирует банк сильных тем и единые кодовые слова</p></div>
+      <div class="fl-col out"><small>Что на выходе</small><p id="fl-out">Готовый план-банк проверенных хуков и сценариев передаётся в цеха второго этажа без ручной докрутки</p></div>
+    </div>
+  </div>
 </section>
 
 <section class="reveal">
-  <span class="kicker">3 · Охваты и производство</span>
-  <h2>Как поднять охваты и конверсию: шесть рычагов</h2>
-  <div class="levers">
-    <div class="lv"><h3>Радар тем</h3><div class="fromto"><div class="a">мотивация и дубли заголовков</div><i>→</i><div class="b">темы, которые залетают сейчас</div></div><p>Каждые 2 недели снимаем срез конкурентов и ваших топ-роликов. В работу идут только проверенные крючки</p></div>
-    <div class="lv"><h3>Шлюз заголовков</h3><div class="fromto"><div class="a">сразу в генерацию / съёмку</div><i>→</i><div class="b">отбор до производства</div></div><p>Каждый заголовок проходит проверку на интригу и конкретную боль до того, как тратится время на монтаж</p></div>
-    <div class="lv"><h3>Проверка тем</h3><div class="fromto"><div class="a">выкладка на базу сразу</div><i>→</i><div class="b">Trial Reels (пробный режим)</div></div><p>Проверяем новые углы и форматы на холодной аудитории, в основную ленту заходят только лидеры</p></div>
-    <div class="lv"><h3>Единое кодовое слово</h3><div class="fromto"><div class="a">«ЛЁГКОСТЬ» vs «Клуб»</div><i>→</i><div class="b">100% синхрон видео + подпись + бот</div></div><p>Поднимаем CR с 0,03% к 1-2,7% за счёт точного попадания в боль и безошибочной связки с автоответом</p></div>
-    <div class="lv"><h3>Оживление Telegram</h3><div class="fromto"><div class="a">17 ссылок на один интенсив</div><i>→</i><div class="b">живой прогрев + микро-польза</div></div><p>Поднимаем ERR с 2,9% за счёт коротких телесных разборов, историй учениц и разных точек входа</p></div>
-    <div class="lv"><h3>Умная дистрибуция</h3><div class="fromto"><div class="a">ручная адаптация командой</div><i>→</i><div class="b">автопостинг + карусели + SEO</div></div><p>Масштабируем карусели (они уже дают ×2 лайков), ленивые рилсы и статьи в Яндекс/Дзен без перегрузки команды</p></div>
-  </div>
-  <div class="vstrip">
-    <div class="vs-card">
-      <img src="assets/yoga_taz.jpg" alt="Точечная боль ТАЗ">
-      <div class="vb"><span class="vs-badge">CR 1,23% · в 40× выше виралки</span><b>Точечная боль: слово «ТАЗ»</b><span>4 315 просмотров → 53 комментария. Узкая женская проблема даёт живые заявки сразу</span></div>
-    </div>
-    <div class="vs-card">
-      <img src="assets/yoga_car1.jpg" alt="Карусель @yoga.roggelin">
-      <div class="vb"><span class="vs-badge">×1,8 лайков к Reels</span><b>Карусели в @yoga.roggelin</b><span>Медиана лайков 109 против 60 у Reels. Дешёвый формат, который отлично сохраняют и дочитывают</span></div>
-    </div>
-    <div class="vs-card">
-      <img src="assets/telo_car1.jpg" alt="Карусель @telo_znaet.roggelin">
-      <div class="vb"><span class="vs-badge">×1,9 лайков к Reels</span><b>Карусели в @telo_znaet</b><span>Медиана лайков 128 против 68 у Reels - готовая точка масштабирования без съёмок Оксаны</span></div>
-    </div>
-  </div>
-  <div class="panel">
-    <h3>Ориентиры ниши: с кем вы конкурируете за внимание женщины 25-45+</h3>
-    <div class="comp">
-      <div class="cp"><b>FitStars (лидер рынка, ~21% онлайн-фитнеса РФ)</b><span>Подписка + короткие сценарии «10 минут с утра», агрессивный контент-маркетинг на широкую боль без изнуряющих тренировок</span></div>
-      <div class="cp"><b>Елена Волкова / Анастасия Лунегова / Мария Блинова</b><span>Сильная доказательная подача: «внутренний блок», дыхание + диафрагма + тазовое дно, тесты до/после прямо в контенте</span></div>
-      <div class="cp"><b>Bloomcare (Анна Грикевич) и #Sekta</b><span>Бережное восстановление после родов и при диастазе, короткие тематические мини-курсы под одну конкретную проблему</span></div>
-      <div class="cp"><b>Ваше преимущество</b><span>Огромное доверие (574K YouTube, 236K Instagram, 15 000+ учениц), авторская методика и уже освоенные нейроаватары</span></div>
-    </div>
-  </div>
-</section>
-
-<section class="reveal">
-  <span class="kicker">4 · Воронки и точки слива</span>
-  <h2>Путь клиентки: сейчас и с вечнозелёной связкой</h2>
+  <span class="kicker">Техника воронок и лид-магнитов</span>
+  <h2>Путь клиентки: сейчас и с технической связкой 24/7</h2>
   <div class="flows">
     <div class="flow">
       <h3>Сейчас (видно снаружи)</h3>
@@ -565,23 +706,23 @@ input[type=range]{width:100%;accent-color:var(--mint);cursor:pointer;height:8px}
       <div class="down">↓</div>
       <div class="fstep gap">Нет персональной диагностики за 2 минуты</div>
       <div class="down">↓</div>
-      <div class="fstep">3-дневный интенсив по расписанию (10:00 / 15:00 / 19:00) <small>занятые выпадают</small></div>
+      <div class="fstep">3-дневный интенсив по расписанию <small>занятые выпадают</small></div>
       <div class="down">↓</div>
-      <div class="fstep gap">Нет недорогого первого шага (мини-продукта)</div>
+      <div class="fstep gap">Бывают сбои в выдаче по кодовому слову</div>
       <div class="down">↓</div>
       <div class="fstep end">Клуб (год) или курс 18 990 - 64 990 ₽</div>
     </div>
     <div class="flow">
-      <h3>Предлагаем (параллельно вашим интенсивам)</h3>
-      <div class="fstep">Ролик с крючком под одну боль <small>завод + ваши аватары</small></div>
+      <h3>С системой (параллельно интенсивам)</h3>
+      <div class="fstep">Ролик с точным хуком под одну боль <small>радар + ваш аватар</small></div>
       <div class="down">↓</div>
-      <div class="fstep new">Кодовое слово в комментариях → автоответ в директ <small>100% синхрон</small></div>
+      <div class="fstep new">Кодовое слово → автоответ в директ <small>100% синхрон</small></div>
       <div class="down">↓</div>
-      <div class="fstep new">Интерактивная диагностика за 60 секунд в боте <small>работает 24/7</small></div>
+      <div class="fstep new">Интерактивный квиз-диагностика 60 сек <small>работает 24/7</small></div>
       <div class="down">↓</div>
-      <div class="fstep">Персональный разбор + прогрев в Telegram <small>под её симптом</small></div>
+      <div class="fstep">Персональный разбор + прогрев в боте <small>под её симптом</small></div>
       <div class="down">↓</div>
-      <div class="fstep new">Мини-продукт (3-5 дней, быстрый телесный эффект) <small>первый лёгкий платёж</small></div>
+      <div class="fstep new">Мягкий шаг в клуб / интенсив / флагман <small>без потери занятых</small></div>
       <div class="down">↓</div>
       <div class="fstep end">Клуб Miss Yoga · «Корсет» · «Тело знает»</div>
     </div>
@@ -594,251 +735,157 @@ input[type=range]{width:100%;accent-color:var(--mint);cursor:pointer;height:8px}
         <img src="assets/telo_top2_88cm.jpg" alt="@telo_znaet">
       </div>
       <div>
-        <h3>Мы уже собрали живой пошаговый квиз-диагностику под оба аккаунта</h3>
-        <p>Две вкладки с фото Оксаны: экспресс-диагностика «Почему живот выпирает, а тело отекает?» для @yoga.roggelin и чек-ап для @telo_znaet.roggelin</p>
+        <h3>Живой прототип квиз-диагностики уже собран под оба аккаунта</h3>
+        <p>Две вкладки: экспресс-диагностика «Почему живот выпирает, а тело отекает?» для @yoga.roggelin и чек-ап для @telo_znaet.roggelin</p>
       </div>
     </div>
     <a class="proto-btn" href="kalkulyatory/">Пройти прототип →</a>
   </div>
+</section>
 
-  <div class="ideas">
-    <div class="idea lm"><span class="tp">Бесплатный шаг · @yoga.roggelin</span><ul><li>интерактивная диагностика за 60 секунд: отёки, живот, осанка или диафрагма</li><li>персональная 10-минутная практика под выявленную причину сразу в боте</li></ul></div>
-    <div class="idea lm"><span class="tp">Бесплатный шаг · @telo_znaet.roggelin</span><ul><li>чек-ап «Бережная подготовка и восстановление» по этапу (планирование / беременность / после родов)</li><li>карта безопасных упражнений без риска для диастаза и тазового дна</li></ul></div>
-    <div class="idea"><span class="tp">Мини-продукт (обсудим на встрече)</span><ul><li>короткий практикум на 5-7 дней по 10 минут «Убираем утренние отёки и тяжесть»</li><li>тест-драйв «Дыхание и глубокий кор» как мост к клубу и курсу «Корсет»</li></ul></div>
+<!-- ЧАСТЬ 2: КОНТЕНТ, ДЕТСКИЙ АКК И СЕРИАЛЫ -->
+<section class="reveal" id="part-content">
+  <div class="part-banner content-part">
+    <div>
+      <small>Часть 2 · Контент, детский аккаунт и сериалы</small>
+      <h2>Смыслы, рост охватов, перезапуск @spinku_rovno и сериалы</h2>
+    </div>
+    <span class="for-who">Для отдела контента</span>
+  </div>
+  <p class="sub">Мы прогнали через Apify 5 аккаунтов из переписки, чтобы на цифрах показать, почему «преподавательские» рилсы выгорают и за счёт чего растут живые блоги</p>
+
+  <div class="ref-grid">
+    <div class="ref-card">
+      <div class="rf-head"><b>@inna_de_almeida (753,6 тыс.)</b><span class="rf-stat">медиана 125 081 · пик 424 тыс.</span></div>
+      <p>Подпись в среднем 141 знак. Никаких лекций - хлёсткий парадокс идентичности в 1 строку («Ты женственная или красиво упакованная усталость?»).</p>
+      <div class="rf-take"><b>Что берём для йоги:</b> бить не в «делай упражнение от спины», а в точное состояние женщины («ты выглядишь спокойной или просто держишься на зубах?»).</div>
+    </div>
+    <div class="ref-card">
+      <div class="rf-head"><b>@avgustina969 (207,7 тыс.)</b><span class="rf-stat">медиана 60 026 · пик 369 тыс.</span></div>
+      <p>Подпись в среднем 13 знаков! Личность, самоирония, живой бэкстейдж («как я не ржу, пока снимаю»). Люди подписываются на живого человека.</p>
+      <div class="rf-take"><b>Что берём для йоги:</b> короткие подписи, самоирония и честные закулисные эмоции вместо сухой экспертности.</div>
+    </div>
+    <div class="ref-card">
+      <div class="rf-head"><b>@gregorypotemkin (151,9 тыс.)</b><span class="rf-stat">медиана 16 142 · пик 227 тыс.</span></div>
+      <p>Взрослые наблюдения из 12-летней практики («мужские слёзы после развода», «женщины в 45 молодеют»), подписи ~267 знаков, 67 комментов в медиане.</p>
+      <div class="rf-take"><b>Что берём для йоги:</b> реальные наблюдения из практики с ученицами без шаблонных «3 шагов к успеху».</div>
+    </div>
+    <div class="ref-card">
+      <div class="rf-head"><b>@demyanzaiko (689,6 тыс.)</b><span class="rf-stat">медиана 58 144 · пик 243 тыс.</span></div>
+      <p>Подпись ~87 знаков. Харизма, юмор, ответы хейтерам и конкретная фишка/движение, которое сразу хочется повторить для себя.</p>
+      <div class="rf-take"><b>Что берём для йоги:</b> 1 яркая телесная фишка за 15 секунд, которую зрительница проверяет на себе прямо сейчас.</div>
+    </div>
+    <div class="ref-card anti" style="grid-column:1/-1">
+      <div class="rf-head"><b>Анти-ориентир: @anastasiya.lunegova (724,9 тыс.)</b><span class="rf-stat">отписки от шаблонности</span></div>
+      <p>Медиана подписи 816 знаков (до 1 998 знаков), карусели с прямым прогревом, однотипные продающие подводки («Пишите ТЕСТ», «Идеальный вход в систему», «Осталось 5 дней до потока»). Аудитория устаёт от ощущения постоянного «конвейера продаж».</p>
+    </div>
   </div>
 </section>
 
 <section class="reveal">
-  <span class="kicker">5 · Точка перелома</span>
-  <h2>9 человек в ручном конвейере → 1 контент-завод</h2>
-  <p class="sub">Ваши нейроаватары уже закрыли съёмку спикера. Следующий шаг - собрать вокруг них единый контент-завод, который заменяет рутину 9 сотрудников и управляется одним оператором</p>
+  <span class="kicker">Направление 1 · Перезапуск детского аккаунта</span>
+  <h2>Отдельный рост @spinku_rovno без просадки основного блога</h2>
+  <div class="levers">
+    <div class="lv"><h3>Тон подачи</h3><div class="fromto"><div class="a">диагнозы и страх («ожирение, сколиоз»)</div><i>→</i><div class="b">игровые ситуации и забота</div></div><p>Сейчас 177 просмотров и 0 комментов, потому что мамы устали от запугивания. Переходим на бытовые сцены (рюкзак, гаджеты, уроки).</p></div>
+    <div class="lv"><h3>Длина и призыв</h3><div class="fromto"><div class="a">тексты по 1 062 знака + ссылка в шапке</div><i>→</i><div class="b">короткий хук + кодовое слово</div></div><p>Убираем простыни текста из описаний. В конце ролика - один лёгкий шаг (например, «ОСАНКА» в комментарии → чек-ап ребёнка за 1 минуту).</p></div>
+    <div class="lv"><h3>Производство</h3><div class="fromto"><div class="a">зависимость от съёмок Оксаны</div><i>→</i><div class="b">нейро-форматы + 2D/AI-серии</div></div><p>Аккаунт можно полностью вести на движках контент-завода: короткие игровые мини-истории и мультяшные разборы, которые дети смотрят сами.</p></div>
+  </div>
+</section>
 
-  <!-- ЖИВОЙ АНИМИРОВАННЫЙ КОНВЕЙЕР-МУЛЬТИК КОНТЕНТ-ЗАВОДА -->
-  <div class="conv-stage" id="conv-stage">
-    <div class="conv-top">
-      <div class="conv-live"><span class="conv-dot"></span>Контент-завод в работе · 24/7</div>
-      <div class="conv-controls">
-        <button class="conv-btn active" id="cb-0" onclick="setConvStep(0, true)">1. Мозг</button>
-        <button class="conv-btn" id="cb-1" onclick="setConvStep(1, true)">2. Постинг</button>
-        <button class="conv-btn" id="cb-2" onclick="setConvStep(2, true)">3. Бот и Квиз</button>
-        <button class="conv-btn" id="cb-3" onclick="setConvStep(3, true)">4. Касса</button>
-        <button class="conv-btn" id="cb-4" onclick="setConvStep(4, true)" style="border-color:rgba(232,203,176,.55);color:#f3d7bd">✦ Аватар + Монтаж</button>
-        <button class="conv-btn" id="cb-play" onclick="toggleConvPlay()">⏸ Пауза</button>
+<section class="reveal">
+  <span class="kicker">Направление 2 · Сериалы без участия спикера</span>
+  <h2>Как устроено производство тематических сериалов в системе</h2>
+  <p class="sub">Сериалы решают задачу виральных охватов и эмоционального вовлечения без нагрузки на расписание Оксаны. В зависимости от площадки и задачи используются 2 технологии</p>
+
+  <div class="serial-cards">
+    <div class="sc-card">
+      <span class="os-tag">Формат А · Игровой AI-сериал</span>
+      <h3>Реалистичные скетчи (например, про беременных и ЖК)</h3>
+      <p>Контраст «пренебрежительное отношение в поликлинике» vs «как заботятся о беременных у нас».</p>
+      <div class="sc-steps">
+        <div class="sc-step"><b>1. Библия героев (1 раз на старт):</b> создаём и утверждаем 2-3 постоянных персонажей и локации с сохранением лица и голоса в каждой серии.</div>
+        <div class="sc-step"><b>2. Арка на 5-10 серий:</b> пишем серию по 25-40 сек с покадровой разбивкой, острым диалогом и переходом к кодовому слову.</div>
+        <div class="sc-step"><b>3. Сборка сцен:</b> озвучка ролей, генерация коротких планов с липсинком, шумы, музыка и динамичные субтитры.</div>
       </div>
     </div>
-
-    <div class="conv-svg-wrap">
-      <svg class="conv-svg" viewBox="0 0 1000 375" xmlns="http://www.w3.org/2000/svg">
-        <defs>
-          <linearGradient id="beltGrad" x1="0" y1="0" x2="1" y2="0">
-            <stop offset="0%" stop-color="#cd7f7f"/>
-            <stop offset="35%" stop-color="#e8cbb0"/>
-            <stop offset="70%" stop-color="#2a9d74"/>
-            <stop offset="100%" stop-color="#10b981"/>
-          </linearGradient>
-          <filter id="glow"><feGaussianBlur stdDeviation="3.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-        </defs>
-
-        <!-- Основная конвейерная лента -->
-        <rect x="45" y="184" width="910" height="24" rx="12" fill="#291f22" stroke="#47373c" stroke-width="2"/>
-        <line x1="65" y1="196" x2="935" y2="196" stroke="url(#beltGrad)" stroke-width="5" stroke-linecap="round" class="belt-dash"/>
-
-        <!-- Вращающиеся ролики конвейера -->
-        <g class="gear-spin"><circle cx="70" cy="196" r="7" fill="#181214" stroke="#d8b293" stroke-width="2"/><line x1="65" y1="196" x2="75" y2="196" stroke="#d8b293" stroke-width="2"/></g>
-        <g class="gear-spin"><circle cx="295" cy="196" r="7" fill="#181214" stroke="#d8b293" stroke-width="2"/><line x1="290" y1="196" x2="300" y2="196" stroke="#d8b293" stroke-width="2"/></g>
-        <g class="gear-spin"><circle cx="525" cy="196" r="7" fill="#181214" stroke="#d8b293" stroke-width="2"/><line x1="520" y1="196" x2="530" y2="196" stroke="#d8b293" stroke-width="2"/></g>
-        <g class="gear-spin"><circle cx="755" cy="196" r="7" fill="#181214" stroke="#d8b293" stroke-width="2"/><line x1="750" y1="196" x2="760" y2="196" stroke="#d8b293" stroke-width="2"/></g>
-        <g class="gear-spin"><circle cx="930" cy="196" r="7" fill="#181214" stroke="#d8b293" stroke-width="2"/><line x1="925" y1="196" x2="935" y2="196" stroke="#d8b293" stroke-width="2"/></g>
-
-        <!-- Обратная ветка аналитики -->
-        <path d="M 865 212 L 865 268 Q 865 280 853 280 L 147 280 Q 135 280 135 268 L 135 212" fill="none" stroke="#47373c" stroke-width="3"/>
-        <path d="M 865 212 L 865 268 Q 865 280 853 280 L 147 280 Q 135 280 135 268 L 135 212" fill="none" stroke="#2dd4bf" stroke-width="2.5" class="return-dash"/>
-        <rect x="352" y="266" width="296" height="26" rx="13" fill="#1a1417" stroke="#2dd4bf" stroke-width="1.2"/>
-        <text x="500" y="283" text-anchor="middle" fill="#7ef5c5" font-size="11.5" font-weight="700" font-family="Montserrat, sans-serif">↺ Аналитика возвращается в Цех 1 (что дало заявки)</text>
-
-        <!-- Едущие капсулы-пакеты -->
-        <g filter="url(#glow)">
-          <rect x="-38" y="-12" width="76" height="24" rx="12" fill="#b8696a" stroke="#f3d7bd" stroke-width="1.5"/>
-          <text x="0" y="4" text-anchor="middle" fill="#fff" font-size="11" font-weight="800" font-family="Montserrat, sans-serif">150 видео</text>
-          <animateMotion dur="5.2s" repeatCount="indefinite" path="M 140 196 L 380 196"/>
-        </g>
-        <g filter="url(#glow)">
-          <rect x="-36" y="-12" width="72" height="24" rx="12" fill="#c98a4b" stroke="#fde68a" stroke-width="1.5"/>
-          <text x="0" y="4" text-anchor="middle" fill="#fff" font-size="11" font-weight="800" font-family="Montserrat, sans-serif">Охваты</text>
-          <animateMotion dur="5.2s" begin="1.3s" repeatCount="indefinite" path="M 380 196 L 620 196"/>
-        </g>
-        <g filter="url(#glow)">
-          <rect x="-36" y="-12" width="72" height="24" rx="12" fill="#2a9d74" stroke="#99f6e4" stroke-width="1.5"/>
-          <text x="0" y="4" text-anchor="middle" fill="#fff" font-size="11" font-weight="800" font-family="Montserrat, sans-serif">Лид в бот</text>
-          <animateMotion dur="5.2s" begin="2.6s" repeatCount="indefinite" path="M 620 196 L 860 196"/>
-        </g>
-
-        <!-- ЦЕХ 1 -->
-        <g class="station-g active" id="st-0" onclick="setConvStep(0, true)">
-          <rect class="st-box" x="28" y="24" width="214" height="142" rx="16" fill="#24191c" stroke="#cd7f7f" stroke-width="2"/>
-          <rect x="44" y="38" width="84" height="20" rx="10" fill="rgba(205,127,127,0.22)"/>
-          <text x="86" y="52" text-anchor="middle" fill="#f3c5c5" font-size="10.5" font-weight="800" font-family="Montserrat, sans-serif">ЦЕХ 1 · МОЗГ</text>
-          <text x="44" y="82" fill="#fff" font-size="15" font-weight="800" font-family="Montserrat, sans-serif">Радар тем +</text>
-          <text x="44" y="101" fill="#fff" font-size="15" font-weight="800" font-family="Montserrat, sans-serif">Шлюз заголовков</text>
-          <text x="44" y="126" fill="#c7b6b8" font-size="11.5" font-family="Montserrat, sans-serif">• Сценарии в голосе Оксаны</text>
-          <text x="44" y="144" fill="#c7b6b8" font-size="11.5" font-family="Montserrat, sans-serif">• Единое кодовое слово</text>
-          <line x1="135" y1="166" x2="135" y2="184" stroke="#cd7f7f" stroke-width="3"/>
-        </g>
-
-        <!-- ЦЕХ 2 -->
-        <g class="station-g" id="st-1" onclick="setConvStep(1, true)">
-          <rect class="st-box" x="270" y="24" width="214" height="142" rx="16" fill="#251e18" stroke="#e8cbb0" stroke-width="2"/>
-          <rect x="286" y="38" width="96" height="20" rx="10" fill="rgba(232,203,176,0.2)"/>
-          <text x="334" y="52" text-anchor="middle" fill="#f3d7bd" font-size="10.5" font-weight="800" font-family="Montserrat, sans-serif">ЦЕХ 2 · ВЫКЛАДКА</text>
-          <text x="286" y="82" fill="#fff" font-size="15" font-weight="800" font-family="Montserrat, sans-serif">Автопостинг →</text>
-          <text x="286" y="101" fill="#fff" font-size="15" font-weight="800" font-family="Montserrat, sans-serif">6 площадок</text>
-          <text x="286" y="126" fill="#c7b6b8" font-size="11.5" font-family="Montserrat, sans-serif">• 2 IG + Trial Reels + карусели</text>
-          <text x="286" y="144" fill="#c7b6b8" font-size="11.5" font-family="Montserrat, sans-serif">• YouTube, VK, Дзен, Telegram</text>
-          <line x1="377" y1="166" x2="377" y2="184" stroke="#e8cbb0" stroke-width="3"/>
-        </g>
-
-        <!-- ЦЕХ 3 -->
-        <g class="station-g" id="st-2" onclick="setConvStep(2, true)">
-          <rect class="st-box" x="512" y="24" width="214" height="142" rx="16" fill="#142420" stroke="#2a9d74" stroke-width="2"/>
-          <rect x="528" y="38" width="94" height="20" rx="10" fill="rgba(42,157,116,0.24)"/>
-          <text x="575" y="52" text-anchor="middle" fill="#7ef5c5" font-size="10.5" font-weight="800" font-family="Montserrat, sans-serif">ЦЕХ 3 · ПЕРЕХВАТ</text>
-          <text x="528" y="82" fill="#fff" font-size="15" font-weight="800" font-family="Montserrat, sans-serif">Автоответ +</text>
-          <text x="528" y="101" fill="#fff" font-size="15" font-weight="800" font-family="Montserrat, sans-serif">Квиз 60 секунд</text>
-          <text x="528" y="126" fill="#c7b6b8" font-size="11.5" font-family="Montserrat, sans-serif">• Кодовое слово → Директ</text>
-          <text x="528" y="144" fill="#c7b6b8" font-size="11.5" font-family="Montserrat, sans-serif">• Персональный разбор 24/7</text>
-          <line x1="619" y1="166" x2="619" y2="184" stroke="#2a9d74" stroke-width="3"/>
-        </g>
-
-        <!-- ЦЕХ 4 -->
-        <g class="station-g" id="st-3" onclick="setConvStep(3, true)">
-          <rect class="st-box" x="754" y="24" width="218" height="142" rx="16" fill="#11241d" stroke="#10b981" stroke-width="2"/>
-          <rect x="770" y="38" width="84" height="20" rx="10" fill="rgba(16,185,129,0.22)"/>
-          <text x="812" y="52" text-anchor="middle" fill="#6ee7b7" font-size="10.5" font-weight="800" font-family="Montserrat, sans-serif">ЦЕХ 4 · КАССА</text>
-          <text x="770" y="82" fill="#fff" font-size="15" font-weight="800" font-family="Montserrat, sans-serif">Мини-продукт →</text>
-          <text x="770" y="101" fill="#fff" font-size="15" font-weight="800" font-family="Montserrat, sans-serif">Флагманы школы</text>
-          <text x="770" y="126" fill="#c7b6b8" font-size="11.5" font-family="Montserrat, sans-serif">• Практикум → Клуб Miss Yoga</text>
-          <text x="770" y="144" fill="#c7b6b8" font-size="11.5" font-family="Montserrat, sans-serif">• «Корсет» и «Тело знает»</text>
-          <line x1="863" y1="166" x2="863" y2="184" stroke="#10b981" stroke-width="3"/>
-        </g>
-
-        <!-- ЦЕХ АВАТАР + МОНТАЖ -->
-        <path d="M 377 208 L 377 308" fill="none" stroke="#e8cbb0" stroke-width="2.5" stroke-dasharray="6 5"/>
-        <g class="station-g" id="st-4" onclick="setConvStep(4, true)">
-          <rect class="st-box" x="130" y="308" width="740" height="56" rx="14" fill="#2a1b20" stroke="#e8cbb0" stroke-width="2" stroke-dasharray="7 4"/>
-          <rect x="148" y="324" width="176" height="24" rx="12" fill="rgba(232,203,176,0.2)"/>
-          <text x="236" y="340" text-anchor="middle" fill="#f3d7bd" font-size="10.5" font-weight="800" font-family="Montserrat, sans-serif">✦ АВАТАР + АВТО-МОНТАЖ</text>
-          <text x="340" y="333" fill="#fff" font-size="14" font-weight="800" font-family="Montserrat, sans-serif">Цифровой двойник Оксаны + B-roll + архив на коврике + субтитры</text>
-          <text x="340" y="351" fill="#d8c7c9" font-size="11.5" font-family="Montserrat, sans-serif">Собирается автоматически вместо ручной связки из 9 человек · управляет 1 оператор</text>
-        </g>
-      </svg>
-    </div>
-
-    <div class="conv-ticker">
-      <div class="conv-ticker-step" id="conv-msg"><b>Цех 1 · Мозг:</b> Каждые 2 недели снимаем срез конкурентов, отсекаем слабые заголовки и пишем сценарии в голосе Оксаны с единым кодовым словом</div>
-      <div class="conv-ticker-out" id="conv-out">Передаёт в Цех 2 → Пакет 150 видео</div>
+    <div class="sc-card">
+      <span class="os-tag tech">Формат Б · 2D / Анимационный сериал</span>
+      <h3>Мульт-серии на движках IvanOS (идеально для детей и быта)</h3>
+      <p>Подходит для @spinku_rovno и лёгких вирусных историй, где не нужен фотореализм.</p>
+      <div class="sc-steps">
+        <div class="sc-step"><b>1. 6 готовых стилей + Фабрика форматов:</b> берём готовый стиль или снимаем механику с вашего примера (темп, планы, титры) и создаём своего героя.</div>
+        <div class="sc-step"><b>2. Конвейерная сборка:</b> по готовому сценарию движок сам генерирует озвучку, меняет позы/планы, накладывает субтитры и собирает MP4.</div>
+        <div class="sc-step"><b>3. Масштабирование:</b> после согласования 1-й пилотной серии выпуск следующих серий идёт на потоке.</div>
+      </div>
     </div>
   </div>
 
-  <!-- Интерактивный калькулятор ФОТ -->
-  <div class="calc-fot">
-    <div>
-      <h3>Посчитайте стоимость ручного конвейера из 9 человек</h3>
-      <p>Подвиньте ползунок под вашу реальную среднюю ставку 1 сотрудника в контент-отделе - увидите, сколько уходит на ФОТ в месяц и в год</p>
-      <div class="slider-wrap">
-        <div class="slider-row"><span>Средняя зарплата 1 сотрудника:</span><b id="salVal">45 000 ₽</b></div>
-        <input type="range" id="salRange" min="25000" max="100000" step="5000" value="45000">
-      </div>
+  <div class="vstrip">
+    <div class="vs-card">
+      <img src="assets/yoga_taz.jpg" alt="Точечная боль ТАЗ">
+      <div class="vb"><span class="vs-badge">CR 1,23% · в 40× выше виралки</span><b>Точечная боль: слово «ТАЗ»</b><span>4 315 просмотров → 53 комментария. Узкая женская проблема даёт заявки сразу</span></div>
     </div>
-    <div class="fot-out">
-      <div class="fot-tile"><small>ФОТ 9 человек в месяц</small><b id="fotMonth">405 000 ₽</b></div>
-      <div class="fot-tile"><small>ФОТ 9 человек за год</small><b id="fotYear">4,86 млн ₽</b></div>
-      <div class="fot-tile hi" style="grid-column:1/-1"><small>1 контент-завод (нейросети + аватар + локальный монтаж + автопостинг)</small><b>1 система + 1 оператор</b></div>
+    <div class="vs-card">
+      <img src="assets/yoga_car1.jpg" alt="Карусель @yoga.roggelin">
+      <div class="vb"><span class="vs-badge">×1,8 лайков к Reels</span><b>Карусели в @yoga.roggelin</b><span>Медиана лайков 109 против 60 у Reels. Отлично дочитывают и сохраняют</span></div>
+    </div>
+    <div class="vs-card">
+      <img src="assets/telo_car1.jpg" alt="Карусель @telo_znaet.roggelin">
+      <div class="vb"><span class="vs-badge">×1,9 лайков к Reels</span><b>Карусели в @telo_znaet</b><span>Медиана лайков 128 против 68 у Reels - готовая точка роста без съёмок Оксаны</span></div>
     </div>
   </div>
+</section>
 
+<section class="reveal">
+  <span class="kicker">Усиление текущей работы</span>
+  <h2>Как контент-завод дополняет процессы вашей команды</h2>
   <div class="guess">
-    <div class="gh"><span>Участок</span><span>Как у вас сейчас (отдел 9 человек)</span><span></span><span>Что делает 1 контент-завод</span></div>
-    <div class="gr"><span class="fn">Темы и заголовки</span><div class="now">отдел придумывает 120-180 тем, бывают дубли и общая мотивация</div><span class="ar">→</span><div class="zv">радар конкурентов каждые 2 недели + шлюз заголовков до съёмки</div></div>
-    <div class="gr"><span class="fn">Сценарии и тексты</span><div class="now">пишут редакторы и сценаристы вручную под каждый ролик</div><span class="ar">→</span><div class="zv">обученные нейро-скиллы в голосе Оксаны: сценарии для аватаров, карусели, посты</div></div>
-    <div class="gr"><span class="fn">Монтаж аватаров</span><div class="now">монтажёры вручную накладывают B-roll, архив и субтитры</div><span class="ar">→</span><div class="zv">автоматический движок монтажа: паузы, субтитры, врезки и архив на коврике за минуты</div></div>
-    <div class="gr"><span class="fn">Адаптация и постинг</span><div class="now">команда вручную разносит ролики по соцсетям, случаются рассинхроны</div><span class="ar">→</span><div class="zv">автопостинг по расписанию (IG, YouTube, VK, Дзен, TG) с единым кодовым словом</div></div>
-    <div class="gr"><span class="fn">Telegram-канал</span><div class="now">13 400 подписчиков, 395 просмотров, частые анонсы одного интенсива</div><span class="ar">→</span><div class="zv">регулярный прогрев с живыми разборами, рост ERR и дожим тёплой базы</div></div>
-    <div class="gr"><span class="fn">Сквозная аналитика</span><div class="now">контроль объёма («150-180 видео вышло»)</div><span class="ar">→</span><div class="zv">отчёт по всей цепочке: тема → охват → кодовое слово → бот → оплата</div></div>
+    <div class="gh"><span>Участок</span><span>Как сейчас</span><span></span><span>Что добавляет контент-завод</span></div>
+    <div class="gr"><span class="fn">Темы и хуки</span><div class="now">приходят недокрученные сценарии, приходится править хуки вручную</div><span class="ar">→</span><div class="zv">радар конкурентов + антиклише-шлюз: в работу идут только сильные смысловые углы</div></div>
+    <div class="gr"><span class="fn">Сборка видео</span><div class="now">ручная склейка B-roll, архивов на коврике и субтитров под аватары</div><span class="ar">→</span><div class="zv">движок «Монтажная» автоматизирует нарезку, перекрытия и титры</div></div>
+    <div class="gr"><span class="fn">Дистрибуция</span><div class="now">ручной перенос по соцсетям, случаются рассинхроны кодовых слов</div><span class="ar">→</span><div class="zv">единый источник истины + автопостинг в IG, YouTube, VK, Дзен, TG</div></div>
+    <div class="gr"><span class="fn">Лид-магниты</span><div class="now">статичные PDF-гайды и длинный список из 40+ ссылок</div><span class="ar">→</span><div class="zv">интерактивные квизы-диагностики под конкретные боли и продукты</div></div>
+    <div class="gr"><span class="fn">Новые ветки</span><div class="now">детский аккаунт на паузе, сериалы в стадии первых тестов</div><span class="ar">→</span><div class="zv">отдельный конвейер под @spinku_rovno и сериальные форматы без спикера</div></div>
+    <div class="gr"><span class="fn">Telegram-канал</span><div class="now">13 400 подписчиков, 395 просмотров (ERR 2,9%), частые анонсы</div><span class="ar">→</span><div class="zv">живой прогрев с телесными разборами и историями, рост дочитываний</div></div>
   </div>
+
   <div class="rhythm">
     <div class="rh"><div class="hd">Каждый день</div><ul><li>ролики с аватарами и ленивые рилсы</li><li>кросспост в YouTube, VK, Дзен</li><li>автоответы на кодовые слова 24/7</li></ul></div>
-    <div class="rh"><div class="hd">Каждую неделю</div><ul><li>живые посты и прогрев в Telegram</li><li>карусели и SEO-статьи для Яндекса</li><li>сводка: охват, слова, входы в бот, заявки</li></ul></div>
-    <div class="rh"><div class="hd">Каждые 2 недели</div><ul><li>свежий срез конкурентов по йоге и фитнесу</li><li>разбор ваших лидеров и аутсайдеров</li><li>новый банк проверенных тем и хуков</li></ul></div>
-    <div class="rh"><div class="hd">Каждый месяц</div><ul><li>сквозной разбор воронок по обоим аккаунтам</li><li>усиление связок с лучшей окупаемостью</li><li>тест нового лид-магнита или мини-продукта</li></ul></div>
+    <div class="rh"><div class="hd">Каждую неделю</div><ul><li>живые посты и прогрев в Telegram</li><li>карусели и серии для детского акка</li><li>сводка: охват, слова, входы в бот</li></ul></div>
+    <div class="rh"><div class="hd">Каждые 2 недели</div><ul><li>свежий срез конкурентов и доноров</li><li>разбор лидеров и аутсайдеров</li><li>обновление банка проверенных хуков</li></ul></div>
+    <div class="rh"><div class="hd">Каждый месяц</div><ul><li>сквозной разбор воронок и квизов</li><li>усиление связок с лучшей конверсией</li><li>запуск новой темы или мини-сериала</li></ul></div>
   </div>
-  <div class="you"><b>Остаётся за Оксаной и вами:</b><span class="chip">экспертное «да» на готовое</span><span class="chip">живые эфиры и новые практики</span><span class="chip">стратегические решения по продуктам</span></div>
+  <div class="you"><b>Фокус Оксаны и руководства:</b><span class="chip">экспертное «да» на готовое</span><span class="chip">живые эфиры и новые практики</span><span class="chip">стратегия и развитие продуктов</span></div>
 </section>
 
 <section class="reveal">
-  <span class="kicker">6 · Как мы это строим</span>
-  <h2>Контент-завод под вашу инфраструктуру и команду</h2>
-  <div class="next">
-    <div class="nx"><span class="s">Шаг 1</span><b>Аудит и архитектура</b><span class="cap">разбираем реальные роли 9 сотрудников, бота и текущие связки</span></div>
-    <div class="nx"><span class="s">Шаг 2</span><b>Воронки и диагностики</b><span class="cap">собираем кодовые слова, тесты и короткие ступеньки к флагманам</span></div>
-    <div class="nx"><span class="s">Шаг 3</span><b>Автоматизация рутины</b><span class="cap">радар тем, шлюз заголовков, авто-монтаж аватаров, автопостинг</span></div>
-    <div class="nx on"><span class="s">Шаг 4</span><b>Обучаем систему</b><span>на голосе и методике Оксаны. Получается единый конвейер, а не разрозненные нейросети</span></div>
-  </div>
-  <h3>Формат работы выбираете вы</h3>
+  <span class="kicker">Варианты внедрения</span>
+  <h2>Как можем двигаться дальше (обсуждаем по модулям в чате)</h2>
   <div class="ideas">
-    <div class="idea lm"><span class="tp">Вариант 1</span><b>Внедряем и передаём оператору</b><span class="cap">переводим выпуск 120-180 единиц на 1 контент-завод и обучаем вашего сотрудника</span></div>
-    <div class="idea lm"><span class="tp">Вариант 2</span><b>Запускаем воронки и завод под ключ</b><span class="cap">настраиваем всю связку от заголовка до оплаты и передаём на поддержку</span></div>
-    <div class="idea"><span class="tp">Вариант 3</span><b>Ведём как маркетинговое агентство</b><span class="cap">берём на себя радар тем, воронки, прогревы и еженедельную аналитику</span></div>
-  </div>
-</section>
-
-<section class="reveal">
-  <span class="kicker">7 · На встрече (можно отмечать кликом)</span>
-  <h2>Что уточним за 30 минут, чтобы собрать точный план</h2>
-  <div class="check">
-    <div class="ck" onclick="this.classList.toggle('checked')"><span class="bx"></span><span>Состав и ФОТ контент-отдела из 9 человек<small>какие роли, сколько стоит команда в месяц, какую долю видео делают аватары</small></span></div>
-    <div class="ck" onclick="this.classList.toggle('checked')"><span class="bx"></span><span>Какой сервис и тариф используете под аватары<small>HeyGen / ElevenLabs, сколько тратите на генерацию и сколько времени идёт на монтаж</small></span></div>
-    <div class="ck" onclick="this.classList.toggle('checked')"><span class="bx"></span><span>Сравнение живых видео и нейроаватаров<small>как отличается досматриваемость и конверсия в директ</small></span></div>
-    <div class="ck" onclick="this.classList.toggle('checked')"><span class="bx"></span><span>Что происходит после кодового слова в директе<small>автоответ, бот, ссылка на лендинг или менеджер</small></span></div>
-    <div class="ck" onclick="this.classList.toggle('checked')"><span class="bx"></span><span>Как работает бот @yoga_roggelin_bot и база<small>сколько контактов в базе, какая платформа (GetCourse / BotHelp / Salebot)</small></span></div>
-    <div class="ck" onclick="this.classList.toggle('checked')"><span class="bx"></span><span>Какие продукты сейчас главные по выручке<small>клуб Miss Yoga, «Корсет», «Тело знает» или запуски</small></span></div>
-    <div class="ck" onclick="this.classList.toggle('checked')"><span class="bx"></span><span>Есть ли уже недорогой мини-продукт<small>или продажи идут только через бесплатные интенсивы</small></span></div>
-    <div class="ck" onclick="this.classList.toggle('checked')"><span class="bx"></span><span>Как устроена дистрибуция в YouTube, VK и Дзен<small>кто адаптирует и откуда сегодня больше всего оплат</small></span></div>
-  </div>
-</section>
-
-<section class="reveal">
-  <span class="kicker">Дальше</span>
-  <h2>Следующий шаг - короткий созвон</h2>
-  <div class="next">
-    <div class="nx"><span class="s">Сделано</span><b>Разбор по открытым данным</b><span class="cap">80 постов Instagram, покадровый разбор аватара, YouTube, Telegram, прототип диагностики</span></div>
-    <div class="nx on"><span class="s">Сейчас</span><b>Встреча</b><span>сверяем роли 9 сотрудников, внутренние цифры бота и цели школы</span></div>
-    <div class="nx"><span class="s">После встречи</span><b>Точная стратегия</b><span class="cap">архитектура контент-завода, автоворонки, мини-продукты, план внедрения по неделям</span></div>
-    <div class="nx"><span class="s">Затем</span><b>Запуск системы</b><span class="cap">первые замеры охватов, кодовых слов и переходов в бот</span></div>
+    <div class="idea lm"><span class="tp">Модуль 1 · Технический</span><b>Разворачиваем систему для команды</b><span class="cap">передаём и настраиваем под вас пакет IvanOS (движки, Монтажная, радар, квизы, автовыкладка) и обучаем вашего оператора / техотдел</span></div>
+    <div class="idea lm"><span class="tp">Модуль 2 · Отдельный проект</span><b>Запускаем детское направление / сериалы</b><span class="cap">берём на себя раскачку @spinku_rovno или пилотную серию квизов/сериалов как отдельную тестовую площадку</span></div>
+    <div class="idea"><span class="tp">Модуль 3 · Совместная работа</span><b>Аутсорс выбранных цехов</b><span class="cap">регулярно закрываем радар тем, сценарии, квиз-воронки и аналитику в связке с вашей командой</span></div>
   </div>
 </section>
 
 <footer class="src">
-  <p>Данные: выгрузка Instagram @yoga.roggelin (184 988 подписчиков, 40 постов 22.11-15.12.2026) и @telo_znaet.roggelin (51 691 подписчик, 40 постов 27.11-15.12.2026), покадровый разбор ролика Dg2XLl6SKb6, сайт yoga-roggelin.ru, YouTube @yoga.roggelin (15 видео 30.11-15.12.2026), Telegram @yogaroggelin (43 поста 27.11-15.12.2026), открытые данные VK и Дзен на 16.12.2026. «Типичный просмотр» - медиана выборки. Все фото, аватарки и обложки роликов взяты из открытых аккаунтов и официального сайта школы</p>
+  <p>Данные: выгрузка Instagram @yoga.roggelin (184 988 подписчиков, 40 постов 22.11-15.12.2026), @telo_znaet.roggelin (51 691 подписчик, 40 постов 27.11-15.12.2026), @spinku_rovno (493 подписчика, 15 постов), а также референсы @avgustina969, @gregorypotemkin, @inna_de_almeida, @demyanzaiko и @anastasiya.lunegova (по 15 постов на 17.12.2026), покадровый разбор Dg2XLl6SKb6, YouTube @yoga.roggelin (15 видео), Telegram @yogaroggelin (43 поста). «Типичный просмотр» - медиана выборки.</p>
 </footer>
 
 </div>
 
 <script>
-// 1. Прогресс-бар чтения
 const bar = document.getElementById('progressTop');
 window.addEventListener('scroll', () => {
   const h = document.documentElement.scrollHeight - window.innerHeight;
   bar.style.width = h > 0 ? Math.min(100, (window.scrollY / h) * 100) + '%' : '0%';
 }, { passive: true });
 
-// 2. Scroll reveal + анимация полосок и счётчиков
 const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 const revealEls = document.querySelectorAll('.reveal');
 
 function animateBars(root) {
-  root.querySelectorAll('.fl[data-w]').forEach(el => {
-    el.style.width = el.dataset.w;
-  });
+  root.querySelectorAll('.fl[data-w]').forEach(el => { el.style.width = el.dataset.w; });
 }
 
 function animateCounts(root) {
@@ -875,7 +922,6 @@ if (reduced || !('IntersectionObserver' in window)) {
   revealEls.forEach(el => io.observe(el));
 }
 
-// 3. Вкладки галереи топ-роликов
 document.querySelectorAll('.gal-tabs button').forEach(btn => {
   btn.addEventListener('click', () => {
     document.querySelectorAll('.gal-tabs button').forEach(b => b.setAttribute('aria-selected', 'false'));
@@ -886,56 +932,60 @@ document.querySelectorAll('.gal-tabs button').forEach(btn => {
   });
 });
 
-// 4. Интерактивный калькулятор ФОТ 9 человек
-const salRange = document.getElementById('salRange');
-const salVal = document.getElementById('salVal');
-const fotMonth = document.getElementById('fotMonth');
-const fotYear = document.getElementById('fotYear');
-function updateFot() {
-  const s = parseInt(salRange.value, 10);
-  const m = s * 9;
-  const y = m * 12;
-  salVal.textContent = s.toLocaleString('ru-RU') + ' ₽';
-  fotMonth.textContent = m.toLocaleString('ru-RU') + ' ₽';
-  fotYear.textContent = (y / 1000000).toFixed(2).replace('.', ',') + ' млн ₽';
-}
-salRange.addEventListener('input', updateFot);
-updateFot();
-// 5. Анимация живого конвейера (мультик по 4 цехам + цех Аватар/Монтаж)
-const convSteps = [
-  { msg: '<b>Цех 1 · Мозг:</b> Каждые 2 недели снимаем срез конкурентов, отсекаем слабые заголовки и пишем сценарии в голосе Оксаны с единым кодовым словом', out: 'Передаёт в Цех 2 → Пакет 150 видео' },
-  { msg: '<b>Цех 2 · Выкладка:</b> Автопостинг разносит ролики и карусели в 2 Instagram, Trial Reels, YouTube, VK, Дзен и Telegram без ручной адаптации и рассинхрона', out: 'Передаёт в Цех 3 → Холодные охваты' },
-  { msg: '<b>Цех 3 · Перехват:</b> Автоответ за 10 сек ловит кодовое слово, ведёт в Telegram-бот и запускает пошаговую диагностику 60 сек 24/7 (занятые не выпадают)', out: 'Передаёт в Цех 4 → Тёплого лида' },
-  { msg: '<b>Цех 4 · Касса:</b> Женщина пробует короткий мини-продукт и мягко переходит в клуб Miss Yoga, «Корсет» или «Тело знает», а сквозная аналитика уходит в Цех 1', out: '↺ Возврат аналитики → Цех 1' },
-  { msg: '<b>✦ Аватар + Авто-монтаж:</b> Нейродвойник Оксаны автоматически соединяется с нижним B-roll, живым архивом на коврике и субтитрами - 1 оператор вместо 9 сотрудников', out: '⚡ Встраивается в Цех 2' }
-];
-let convIdx = 0, convPlaying = true, convTimer = null;
-function setConvStep(idx, manual) {
-  convIdx = idx;
-  for (let i = 0; i < 5; i++) {
-    const st = document.getElementById('st-' + i);
-    const cb = document.getElementById('cb-' + i);
-    if (st) st.classList.toggle('active', i === idx);
-    if (cb) cb.classList.toggle('active', i === idx);
+// Логика 3-этажного завода
+const fSteps = [
+  {
+    in: 'Паспорт школы (голос Оксаны, продукты, табу), срез конкурентов через Apify и папка с исходниками/дорожками',
+    proc: 'ИИ-агент сверяет идеи с памятью проекта, отсеивает клише и шаблоны, формирует банк сильных тем и единые кодовые слова',
+    out: 'Готовый план-банк проверенных хуков и сценариев передаётся в цеха второго этажа без ручной докрутки'
+  },
+  {
+    in: 'Проверенные темы с 1-го этажа + аудио/видео дорожка аватара + папка с B-roll и архивом на коврике',
+    proc: 'Цех сценариев пишет живые хуки (без учебника), а движок «Монтажная» вырезает паузы, накладывает градиент, перебивы и субтитры',
+    out: 'Готовые MP4-ролики и карусели с единым кодовым словом поступают на 3-й этаж в автовыкладку'
+  },
+  {
+    in: 'Сценарий арки или референс ролика + запрос на диагностику под конкретную боль / продукт школы',
+    proc: 'Цех «Сериалы» собирает серии на 2D/AI-персонажах без спикера, а цех «Квизы» вайбкодит интерактивный веб-тест под тему',
+    out: 'Готовые серии для @spinku_rovno / @telo_znaet и рабочая квиз-страница, привязанная к боту'
+  },
+  {
+    in: 'Готовые ролики, карусели, серии и ссылки на квизы со 2-го этажа',
+    proc: 'Автопостинг разносит пакет по 6 площадкам (3 IG, YouTube, VK, Дзен, TG), бот ловит кодовое слово и ведёт через квиз к продукту',
+    out: 'Стабильный поток органических регистраций 24/7 без ручного переноса и сбоев в директе'
+  },
+  {
+    in: 'Данные по просмотрам, комментариям, кликам в квизе и реальным регистрациям с 3-го этажа',
+    proc: 'Лифт аналитики возвращает цифры на 1-й этаж: какие хуки, темы и форматы дали заявки, а какие сработали вхолостую',
+    out: 'Следующий цикл контента строится только на связках, которые принесли регистрации и оплаты'
   }
-  const m = document.getElementById('conv-msg');
-  const o = document.getElementById('conv-out');
-  if (m) m.innerHTML = convSteps[idx].msg;
-  if (o) o.textContent = convSteps[idx].out;
-  if (manual && convPlaying) { clearInterval(convTimer); startConvLoop(); }
+];
+let fIdx = 0, fPlaying = true, fTimer = null;
+function setFStep(idx, manual) {
+  fIdx = idx;
+  for (let i = 0; i < 5; i++) {
+    const fn = document.getElementById('fn-' + i);
+    const fb = document.getElementById('fb-' + i);
+    if (fn) fn.classList.toggle('active', i === idx);
+    if (fb) fb.classList.toggle('active', i === idx);
+  }
+  document.getElementById('fl-in').textContent = fSteps[idx].in;
+  document.getElementById('fl-proc').textContent = fSteps[idx].proc;
+  document.getElementById('fl-out').textContent = fSteps[idx].out;
+  if (manual && fPlaying) { clearInterval(fTimer); startFLoop(); }
 }
-function startConvLoop() {
-  convTimer = setInterval(() => setConvStep((convIdx + 1) % 5, false), 3400);
+function startFLoop() {
+  fTimer = setInterval(() => setFStep((fIdx + 1) % 5, false), 4200);
 }
-function toggleConvPlay() {
-  convPlaying = !convPlaying;
-  const stg = document.getElementById('conv-stage');
-  const btn = document.getElementById('cb-play');
-  if (stg) stg.classList.toggle('paused', !convPlaying);
-  if (btn) btn.textContent = convPlaying ? '⏸ Пауза' : '▶ Старт';
-  if (convPlaying) startConvLoop(); else clearInterval(convTimer);
+function toggleFPlay() {
+  fPlaying = !fPlaying;
+  const stg = document.getElementById('factory-stage');
+  const btn = document.getElementById('fb-play');
+  if (stg) stg.classList.toggle('paused', !fPlaying);
+  if (btn) btn.textContent = fPlaying ? '⏸ Пауза' : '▶ Старт';
+  if (fPlaying) startFLoop(); else clearInterval(fTimer);
 }
-if (!reduced) startConvLoop();
+if (!reduced) startFLoop();
 </script>
 </body>
 </html>
