@@ -2442,7 +2442,7 @@ details[open] > .cekh-sum .cekh-plus{transform:rotate(45deg);background:#7ef5c5;
     </div>
 
     <div class="sum-item">
-      <div class="sum-item-info"><b>3. Детский проект @spinku_rovno («Растём ровно» · ставим с нашей ОС)</b><small>150 000 ₽ в 1-й месяц (включая установку ОС), со 2-го месяца — 100 000 ₽ / мес</small></div>
+      <div class="sum-item-info"><b>3. Детский проект @spinku_rovno («Растём ровно» · 3 месяца под ключ с ОС)</b><small>150 000 ₽ (1-й мес. с ОС) + 100 000 ₽ (2-й мес.) + 100 000 ₽ (3-й мес.) = 350 000 ₽ · до НГ: 300 000 ₽ за всё</small></div>
       <div class="sum-ctrl">
         <div class="menu-pick" id="mp-m3">
           <button type="button" class="mp-btn on-no" onclick="setMod('m3','no',this)">Не беру</button>
@@ -2528,27 +2528,30 @@ function calcBucket(target) {
 
   if (hasM1) {
     firstMonth += 150000;
-    // 1-я задача (m2 или m4) уже входит в 150 000 ₽; если выбраны обе — вторая +100 000 ₽
     if (hasM2 && hasM4) firstMonth += 100000;
     if (hasM3) firstMonth += 100000;
   } else {
     if (hasM2) firstMonth += 100000;
     if (hasM4) firstMonth += 100000;
-    // Детский проект без m1 подтягивает установку ОС в 1-й мес. -> 150 000 ₽
     if (hasM3) firstMonth += 150000;
   }
 
   if (hasM3) nextMonths += 100000;
   if (hasM4) nextMonths += 100000;
-  return { firstMonth, nextMonths };
+  return { firstMonth, nextMonths, hasM3, onlyM3: hasM3 && !hasM1 && !hasM2 && !hasM4 };
 }
 
 function formatTotalText(b) {
   if (b.firstMonth === 0 && b.nextMonths === 0) return { main: '0 ₽', sub: 'Не выбрано' };
   const main = fmtRub(b.firstMonth) + ' в 1-й мес.';
-  const sub = b.nextMonths > 0
+  let sub = b.nextMonths > 0
     ? 'Со 2-го месяца: ' + fmtRub(b.nextMonths) + ' / мес'
     : 'Пакет 1-го месяца (включая внедрение / 4 воронки)';
+  if (b.onlyM3) {
+    sub = 'Далее 2-й и 3-й мес. по 100 000 ₽ (350 000 ₽) · единым платежом до НГ: 300 000 ₽ с ОС';
+  } else if (b.hasM3) {
+    sub += ' · детский пакет целиком до НГ: 300 000 ₽';
+  }
   return { main, sub };
 }
 
