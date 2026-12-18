@@ -2446,13 +2446,13 @@ details[open] > .cekh-sum .cekh-plus{transform:rotate(45deg);background:#7ef5c5;
     </div>
 
     <div class="sum-item">
-      <div class="sum-item-info"><b>3. Детский проект @spinku_rovno («Растём ровно»)</b><small>100 000 ₽ / мес отдельно · с ОС 1-й мес. входит в 150 000 ₽ при оплате 2-го мес. (итого 250К за 2 мес. / 350К за 3 мес.)</small></div>
+      <div class="sum-item-info"><b>3. Детский проект @spinku_rovno («Растём ровно»)</b><small>Без ОС: 150 + 100 + 100 (350К за 3 мес. / 300К до НГ) · с ОС 1-й мес. входит в 150 000 ₽ при оплате 2-го мес. (250К)</small></div>
       <div class="sum-ctrl">
         <div class="menu-pick" id="mp-m3">
           <button type="button" class="mp-btn on-no" onclick="setKids(0,this)">Не беру</button>
-          <button type="button" class="mp-btn" onclick="setKids(1,this)">1 мес. (без ОС)</button>
-          <button type="button" class="mp-btn" onclick="setKids(2,this)">2 мес.</button>
-          <button type="button" class="mp-btn" onclick="setKids(3,this)">3 мес.</button>
+          <button type="button" class="mp-btn" onclick="setKids(1,this)">1 мес. (150К)</button>
+          <button type="button" class="mp-btn" onclick="setKids(2,this)">2 мес. (250К)</button>
+          <button type="button" class="mp-btn" onclick="setKids(3,this)">3 мес. (350К)</button>
         </div>
       </div>
     </div>
@@ -2555,12 +2555,13 @@ function recalcTotals() {
     else if (nowTasks === 1) subParts.push('выбранная задача вошла в 150 000 ₽');
     else subParts.push('1-я задача вошла в 150 000 ₽ + доп. задачи по 100 000 ₽');
   } else {
-    firstMonth = nowTasks * 100000;
-    if (firstMonth > 0) subParts.push('отдельные задачи по 100 000 ₽ без ОС');
+    const otherTasks = (modState.m2 === 'now' ? 1 : 0) + (modState.m4 === 'now' ? 1 : 0);
+    firstMonth = otherTasks * 100000 + (kidsMonths > 0 ? 150000 : 0);
+    if (firstMonth > 0) subParts.push(kidsMonths > 0 ? 'детский 1-й мес. 150 000 ₽' : 'отдельные задачи по 100 000 ₽ без ОС');
   }
 
-  if (kidsMonths === 2) subParts.push(hasOS ? '2-й мес. детского: +100 000 ₽ (итого 250 000 ₽)' : '2-й мес. детского: +100 000 ₽ (итого 200 000 ₽)');
-  if (kidsMonths === 3) subParts.push(hasOS ? '2-й и 3-й мес. детского по +100 000 ₽ (итого 350 000 ₽)' : '2-й и 3-й мес. детского по +100 000 ₽ (итого 300 000 ₽)');
+  if (kidsMonths === 2) subParts.push('2-й мес. детского: +100 000 ₽ (итого 250 000 ₽ за 2 мес.)');
+  if (kidsMonths === 3) subParts.push('2-й и 3-й мес. детского по +100 000 ₽ (350 000 ₽, или 300 000 ₽ до НГ)');
   if (modState.m4 === 'now') subParts.push('продление сериала со 2-го мес.: 100 000 ₽/мес');
 
   document.getElementById('totNow').textContent = firstMonth === 0 ? '0 ₽' : fmtRub(firstMonth) + ' (1-й мес.)';
