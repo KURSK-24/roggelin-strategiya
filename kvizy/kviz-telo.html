@@ -15,8 +15,9 @@
   .wrap{max-width:660px;margin:28px auto;padding:0 16px 60px}
   .card{background:var(--card);border:1.5px solid var(--line);border-radius:24px;padding:26px;box-shadow:0 14px 36px rgba(13,41,35,.08)}
   .badge{display:inline-block;background:var(--acc2);color:var(--acc);font-size:11.5px;font-weight:800;text-transform:uppercase;letter-spacing:.05em;padding:4px 11px;border-radius:999px;margin-bottom:10px}
-  .q-hero-img{width:100%;height:190px;object-fit:cover;object-position:center 22%;border-radius:16px;margin-bottom:14px;display:block;border:1px solid var(--line)}
-  .g-opt img{width:100%;height:110px;object-fit:cover;object-position:center 20%;border-radius:10px;margin-bottom:6px;display:block}
+  .q-hero-img{width:100%;height:auto;max-height:260px;object-fit:contain;background:var(--acc2);border-radius:16px;margin-bottom:14px;display:block;border:1px solid var(--line)}
+  .zone-ico{width:100%;height:74px;background:var(--acc2);border-radius:12px;display:flex;align-items:center;justify-content:center;margin-bottom:6px}
+  .zone-ico svg{width:54px;height:54px}
   h1{margin:0 0 8px;font-size:24px;line-height:1.2}
   .steps-dots{display:flex;gap:8px;margin:14px 0 20px}
   .sd{flex:1;height:6px;border-radius:999px;background:var(--acc2)}
@@ -45,7 +46,7 @@
 </div>
 <div class="wrap">
   <div class="card">
-    <img class="q-hero-img" src="../assets/telo_top2_88cm.jpg" alt="Тест подвижности и зажимов">
+    <img class="q-hero-img" src="../assets/kviz2_telo.jpg" alt="Тест подвижности и зажимов">
     <span class="badge">Прототип квиза №2 · Изумрудная гамма · Карта зажимов</span>
     <h1>Где тело теряет энергию и подвижность? Карта за 3 шага</h1>
     <p style="margin:0;color:var(--muted);font-size:14px">Визуальный выбор зон напряжения — на выходе персональный маршрут восстановления в «Тело знает» или Клуб.</p>
@@ -72,12 +73,18 @@
   </div>
 </div>
 <script>
+const zoneSvgs = {
+  neck: '<svg viewBox="0 0 64 64" fill="none"><circle cx="32" cy="18" r="9" stroke="#0d2923" stroke-width="3"/><path d="M22 36c0-5 4-8 10-8s10 3 10 8v12H22V36z" fill="#bfe8dc" stroke="#0d2923" stroke-width="2.5"/><circle cx="32" cy="28" r="5" fill="#0f8c6e" opacity=".75"/></svg>',
+  chest: '<svg viewBox="0 0 64 64" fill="none"><path d="M16 20c5-4 27-4 32 0l4 24H12l4-24z" fill="#bfe8dc" stroke="#0d2923" stroke-width="2.5"/><path d="M32 18v26M22 28c4 3 16 3 20 0" stroke="#0f8c6e" stroke-width="3" stroke-linecap="round"/></svg>',
+  pelvis: '<svg viewBox="0 0 64 64" fill="none"><path d="M18 18h28l-4 18c-3 7-17 7-20 0l-4-18z" fill="#bfe8dc" stroke="#0d2923" stroke-width="2.5"/><circle cx="32" cy="30" r="6" fill="#0f8c6e" opacity=".8"/></svg>',
+  body: '<svg viewBox="0 0 64 64" fill="none"><circle cx="32" cy="13" r="6" stroke="#0d2923" stroke-width="2.5"/><path d="M32 20v20M18 27l14-4 14 4M24 54l8-14 8 14" stroke="#0f8c6e" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg>'
+};
 const qs = [
   { q: '1/3. Какая зона беспокоит и сковывает сильнее всего?', opts: [
-    ['Шея и воротник', 'Затекание к обеду, головные боли', '../assets/telo_top1_74k.jpg'],
-    ['Грудной отдел и лопатки', 'Сутулость, сложно дышать полной грудью', '../assets/telo_top3_45cm.jpg'],
-    ['Поясница и таз', 'Тянет после ходьбы или долгого стояния', '../assets/yoga_top1_205k.jpg'],
-    ['Всё тело «деревянное»', 'Общая скованность и упадок сил', '../assets/telo_car1.jpg']
+    ['Шея и воротник', 'Затекание к обеду, головные боли', 'neck'],
+    ['Грудной отдел и лопатки', 'Сутулость, сложно дышать полной грудью', 'chest'],
+    ['Поясница и таз', 'Тянет после ходьбы или долгого стояния', 'pelvis'],
+    ['Всё тело «деревянное»', 'Общая скованность и упадок сил', 'body']
   ]},
   { q: '2/3. Что больше всего мешает начать заниматься регулярно?', opts: [['Нет времени на часовые тренировки', 'Нужно 10-15 минут дома', ''], ['Боюсь сделать хуже больной спине', 'Нужна бережная техника без боли', ''], ['Начинаю и через неделю бросаю', 'Нужен короткий понятный ритуал', ''], ['Не знаю, с каких упражнений начать', 'Нужен готовый пошаговый план', '']] },
   { q: '3/3. Какой результат хочется почувствовать уже через 7 дней?', opts: [['Лёгкость в шее и ясную голову', 'Снять зажим плеч и затылка', ''], ['Ровную спину без усилий', 'Раскрыть грудной отдел', ''], ['Мягкую поясницу без боли утром', 'Разгрузить таз и крестец', ''], ['Прилив энергии вместо усталости', 'Включить мягкое движение каждый день', '']] }
@@ -94,10 +101,10 @@ function render() {
   document.getElementById('qText').textContent = qs[step].q;
   const box = document.getElementById('qOpts');
   box.innerHTML = '';
-  qs[step].opts.forEach(([t, s, img]) => {
+  qs[step].opts.forEach(([t, s, iconKey]) => {
     const b = document.createElement('button');
     b.className = 'g-opt';
-    b.innerHTML = `${img ? `<img src="${img}" alt="${t}">` : ''}<b>${t}</b><span>${s}</span>`;
+    b.innerHTML = `${iconKey ? `<div class="zone-ico">${zoneSvgs[iconKey]}</div>` : ''}<b>${t}</b><span>${s}</span>`;
     b.onclick = () => {
       picks.push(t); step++;
       if (step < qs.length) render(); else showRes();
