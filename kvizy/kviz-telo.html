@@ -15,6 +15,8 @@
   .wrap{max-width:660px;margin:28px auto;padding:0 16px 60px}
   .card{background:var(--card);border:1.5px solid var(--line);border-radius:24px;padding:26px;box-shadow:0 14px 36px rgba(13,41,35,.08)}
   .badge{display:inline-block;background:var(--acc2);color:var(--acc);font-size:11.5px;font-weight:800;text-transform:uppercase;letter-spacing:.05em;padding:4px 11px;border-radius:999px;margin-bottom:10px}
+  .q-hero-img{width:100%;height:190px;object-fit:cover;object-position:center 22%;border-radius:16px;margin-bottom:14px;display:block;border:1px solid var(--line)}
+  .g-opt img{width:100%;height:110px;object-fit:cover;object-position:center 20%;border-radius:10px;margin-bottom:6px;display:block}
   h1{margin:0 0 8px;font-size:24px;line-height:1.2}
   .steps-dots{display:flex;gap:8px;margin:14px 0 20px}
   .sd{flex:1;height:6px;border-radius:999px;background:var(--acc2)}
@@ -43,6 +45,7 @@
 </div>
 <div class="wrap">
   <div class="card">
+    <img class="q-hero-img" src="../assets/telo_top2_88cm.jpg" alt="Тест подвижности и зажимов">
     <span class="badge">Прототип квиза №2 · Изумрудная гамма · Карта зажимов</span>
     <h1>Где тело теряет энергию и подвижность? Карта за 3 шага</h1>
     <p style="margin:0;color:var(--muted);font-size:14px">Визуальный выбор зон напряжения — на выходе персональный маршрут восстановления в «Тело знает» или Клуб.</p>
@@ -70,9 +73,14 @@
 </div>
 <script>
 const qs = [
-  { q: '1/3. Какая зона беспокоит и сковывает сильнее всего?', opts: [['Шея и воротник', 'Затекание к обеду, головные боли'], ['Грудной отдел и лопатки', 'Сутулость, сложно дышать полной грудью'], ['Поясница и таз', 'Тянет после ходьбы или долгого стояния'], ['Всё тело «деревянное»', 'Общая скованность и упадок сил']] },
-  { q: '2/3. Что больше всего мешает начать заниматься регулярно?', opts: [['Нет времени на часовые тренировки', 'Нужно 10-15 минут дома'], ['Боюсь сделать хуже больной спине', 'Нужна бережная техника без боли'], ['Начинаю и через неделю бросаю', 'Нужен короткий понятный ритуал'], ['Не знаю, с каких упражнений начать', 'Нужен готовый пошаговый план']] },
-  { q: '3/3. Какой результат хочется почувствовать уже через 7 дней?', opts: [['Лёгкость в шее и ясную голову', 'Снять зажим плеч и затылка'], ['Ровную спину без усилий', 'Раскрыть грудной отдел'], ['Мягкую поясницу без боли утром', 'Разгрузить таз и крестец'], ['Прилив энергии вместо усталости', 'Включить мягкое движение каждый день']] }
+  { q: '1/3. Какая зона беспокоит и сковывает сильнее всего?', opts: [
+    ['Шея и воротник', 'Затекание к обеду, головные боли', '../assets/telo_top1_74k.jpg'],
+    ['Грудной отдел и лопатки', 'Сутулость, сложно дышать полной грудью', '../assets/telo_top3_45cm.jpg'],
+    ['Поясница и таз', 'Тянет после ходьбы или долгого стояния', '../assets/yoga_top1_205k.jpg'],
+    ['Всё тело «деревянное»', 'Общая скованность и упадок сил', '../assets/telo_car1.jpg']
+  ]},
+  { q: '2/3. Что больше всего мешает начать заниматься регулярно?', opts: [['Нет времени на часовые тренировки', 'Нужно 10-15 минут дома', ''], ['Боюсь сделать хуже больной спине', 'Нужна бережная техника без боли', ''], ['Начинаю и через неделю бросаю', 'Нужен короткий понятный ритуал', ''], ['Не знаю, с каких упражнений начать', 'Нужен готовый пошаговый план', '']] },
+  { q: '3/3. Какой результат хочется почувствовать уже через 7 дней?', opts: [['Лёгкость в шее и ясную голову', 'Снять зажим плеч и затылка', ''], ['Ровную спину без усилий', 'Раскрыть грудной отдел', ''], ['Мягкую поясницу без боли утром', 'Разгрузить таз и крестец', ''], ['Прилив энергии вместо усталости', 'Включить мягкое движение каждый день', '']] }
 ];
 let step = 0, picks = [];
 function startQuiz() {
@@ -86,10 +94,10 @@ function render() {
   document.getElementById('qText').textContent = qs[step].q;
   const box = document.getElementById('qOpts');
   box.innerHTML = '';
-  qs[step].opts.forEach(([t, s]) => {
+  qs[step].opts.forEach(([t, s, img]) => {
     const b = document.createElement('button');
     b.className = 'g-opt';
-    b.innerHTML = `<b>${t}</b><span>${s}</span>`;
+    b.innerHTML = `${img ? `<img src="${img}" alt="${t}">` : ''}<b>${t}</b><span>${s}</span>`;
     b.onclick = () => {
       picks.push(t); step++;
       if (step < qs.length) render(); else showRes();
