@@ -2560,7 +2560,7 @@ function formatTotalText(b) {
   const firstMonth = b.once + b.monthly;
   return {
     main: parts.join(' + '),
-    sub: 'Итого в 1-й месяц: ' + fmtRub(firstMonth)
+    sub: 'В 1-й месяц: ' + fmtRub(firstMonth) + (b.monthly > 0 ? ' · со 2-го мес: ' + fmtRub(b.monthly) + '/мес' : '')
   };
 }
 
