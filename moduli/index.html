@@ -2455,19 +2455,14 @@ details[open] > .cekh-sum .cekh-plus{transform:rotate(45deg);background:#7ef5c5;
     </div>
 
     <div class="sum-item">
-      <div class="sum-item-info"><b>3. Детский проект @spinku_rovno («Растём ровно»)</b><small>150 000 ₽ (1-й мес.) + 100 000 ₽ + 100 000 ₽ (или с ОС от 2 мес. = 250К)</small></div>
+      <div class="sum-item-info"><b>3. Детский проект @spinku_rovno («Растём ровно»)</b><small>Полный план работ, экономика и условия — в отдельном КП</small></div>
       <div class="sum-ctrl">
-        <button type="button" class="sum-more-btn" onclick="toggleSumMore('more-m3',this)">Подробнее +</button>
+        <a href="../deti/?v=22" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:6px;background:#ef233c;color:#fff;font-size:12px;font-weight:800;padding:7px 13px;border-radius:999px;text-decoration:none">Подробнее о проекте →</a>
         <div class="menu-pick" id="mp-m3">
           <button type="button" class="mp-btn on-no" onclick="setKids(0,this)">Не беру</button>
-          <button type="button" class="mp-btn" onclick="setKids(1,this)">1 мес. (150К)</button>
-          <button type="button" class="mp-btn" onclick="setKids(2,this)">2 мес. (250К)</button>
-          <button type="button" class="mp-btn" onclick="setKids(3,this)">3 мес. (350К)</button>
+          <button type="button" class="mp-btn" onclick="setKids(3,this)">Сейчас</button>
+          <button type="button" class="mp-btn" onclick="setKids(-1,this)">После НГ</button>
         </div>
-      </div>
-      <div class="sum-more-body" id="more-m3">
-        <b>Без ОС:</b> ведение проекта под ключ на нашей системе - 150 000 ₽ (1-й мес.) + 100 000 ₽ (2-й мес.) + 100 000 ₽ (3-й мес.) = 350 000 ₽ (либо 300 000 ₽ единым платежом до НГ).<br>
-        <b>Вместе с ОС:</b> 1-й месяц ведения детского проекта уже входит в 150 000 ₽ ОС при условии оплаты 2-го месяца (итого 250 000 ₽ за 2 мес. / 350 000 ₽ за 3 мес.).
       </div>
     </div>
 
@@ -2547,7 +2542,6 @@ function setMod(id, val, btn) {
 }
 
 function setKids(m, btn) {
-  if (modState.m1 === 'now' && m === 1) m = 2; // С ОС для детского минимум 2 мес. (1-й входит в 150К + 2-й 100К = 250К)
   kidsMonths = m;
   syncKidsUi();
   recalcTotals();
@@ -2557,14 +2551,16 @@ function syncKidsUi() {
   const grp = document.getElementById('mp-m3');
   if (!grp) return;
   const btns = grp.querySelectorAll('.mp-btn');
-  btns.forEach(b => b.classList.remove('on-no', 'on-now'));
-  if (btns[kidsMonths]) btns[kidsMonths].classList.add(kidsMonths === 0 ? 'on-no' : 'on-now');
-  if (btns[1]) btns[1].style.display = (modState.m1 === 'now') ? 'none' : 'inline-block';
+  btns.forEach(b => b.classList.remove('on-no', 'on-now', 'on-later'));
+  if (kidsMonths === 0 && btns[0]) btns[0].classList.add('on-no');
+  else if (kidsMonths > 0 && btns[1]) btns[1].classList.add('on-now');
+  else if (kidsMonths === -1 && btns[2]) btns[2].classList.add('on-later');
 }
 
 function recalcTotals() {
   const hasOS = modState.m1 === 'now';
-  const nowTasks = (modState.m2 === 'now' ? 1 : 0) + (modState.m4 === 'now' ? 1 : 0) + (kidsMonths > 0 ? 1 : 0);
+  const hasKidsNow = kidsMonths > 0;
+  const nowTasks = (modState.m2 === 'now' ? 1 : 0) + (modState.m4 === 'now' ? 1 : 0) + (hasKidsNow ? 1 : 0);
 
   let firstMonth = 0;
   let subParts = [];
@@ -2575,27 +2571,27 @@ function recalcTotals() {
     else subParts.push('1-я задача вошла в 150 000 ₽ + доп. задачи по 100 000 ₽');
   } else {
     const otherTasks = (modState.m2 === 'now' ? 1 : 0) + (modState.m4 === 'now' ? 1 : 0);
-    firstMonth = otherTasks * 100000 + (kidsMonths > 0 ? 150000 : 0);
-    if (firstMonth > 0) subParts.push(kidsMonths > 0 ? 'детский 1-й мес. 150 000 ₽' : 'отдельные задачи по 100 000 ₽ без ОС');
+    firstMonth = otherTasks * 100000 + (hasKidsNow ? 150000 : 0);
+    if (firstMonth > 0) subParts.push(hasKidsNow ? 'детский 1-й мес. 150 000 ₽' : 'отдельные задачи по 100 000 ₽ без ОС');
   }
 
-  if (kidsMonths === 2) subParts.push('2-й мес. детского: +100 000 ₽ (итого 250 000 ₽ за 2 мес.)');
-  if (kidsMonths === 3) subParts.push('2-й и 3-й мес. детского по +100 000 ₽ (350 000 ₽, или 300 000 ₽ до НГ)');
+  if (hasKidsNow) subParts.push('далее 2-й и 3-й мес. детского по +100 000 ₽ (условия внутри детского КП)');
   if (modState.m4 === 'now') subParts.push('продление сериала со 2-го мес.: 100 000 ₽/мес');
 
   document.getElementById('totNow').textContent = firstMonth === 0 ? '0 ₽' : fmtRub(firstMonth) + ' (1-й мес.)';
   document.getElementById('totNowSub').textContent = subParts.length ? subParts.join(' · ') : 'Выберите нужные модули выше';
 
   const laterOS = modState.m1 === 'later' ? 1 : 0;
-  const laterTasks = (modState.m2 === 'later' ? 1 : 0) + (modState.m4 === 'later' ? 1 : 0);
-  const laterSum = laterOS ? (150000 + Math.max(0, laterTasks - 1) * 100000) : (laterTasks * 100000);
+  const laterKids = kidsMonths === -1 ? 1 : 0;
+  const laterOther = (modState.m2 === 'later' ? 1 : 0) + (modState.m4 === 'later' ? 1 : 0);
+  const laterSum = laterOS ? (150000 + Math.max(0, laterOther + laterKids - 1) * 100000) : (laterOther * 100000 + laterKids * 150000);
   document.getElementById('totLater').textContent = laterSum > 0 ? '+ ' + fmtRub(laterSum) : '0 ₽';
   document.getElementById('totLaterSub').textContent = laterSum > 0 ? 'Задачи, перенесённые на январь' : 'Не выбрано';
 }
 
 function copyChoice() {
   const label = { now: 'Берём сейчас', later: 'После НГ', no: 'Не беру' };
-  const kidsLbl = kidsMonths === 0 ? 'Не беру' : kidsMonths + ' мес.';
+  const kidsLbl = kidsMonths === 0 ? 'Не беру' : kidsMonths > 0 ? 'Берём сейчас' : 'После НГ';
   const lines = [
     'Выбранная конфигурация Yoga Roggelin:',
     '- ' + modNames.m1 + ': ' + label[modState.m1],
