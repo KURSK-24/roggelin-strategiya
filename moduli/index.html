@@ -119,8 +119,12 @@ section{display:flex;flex-direction:column;gap:18px}
 .summary-box h2{color:var(--sand)}
 .sum-list{display:flex;flex-direction:column;gap:10px}
 .sum-item{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:12px 16px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;font-size:14px}
-.sum-item-info{display:flex;flex-direction:column;gap:2px}
+.sum-item-info{display:flex;flex-direction:column;gap:2px;flex:1 1 320px}
 .sum-item-info small{font-size:12px;color:#9debd0;font-weight:700}
+.sum-more-btn{border:1px solid rgba(255,255,255,.22);background:rgba(255,255,255,.08);color:#d5dae3;font:inherit;font-size:11.5px;font-weight:700;padding:5px 10px;border-radius:999px;cursor:pointer;transition:all .15s}
+.sum-more-btn:hover,.sum-more-btn.open{background:rgba(126,245,197,.18);border-color:#7ef5c5;color:#7ef5c5}
+.sum-more-body{display:none;flex-basis:100%;margin-top:4px;padding:10px 12px;background:rgba(0,0,0,.28);border-left:3px solid #7ef5c5;border-radius:8px;font-size:12.5px;line-height:1.45;color:#e4e4e7}
+.sum-more-body.open{display:block}
 .sum-ctrl{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
 .qty-pick{display:inline-flex;background:rgba(0,0,0,.3);border:1px solid rgba(255,255,255,.18);border-radius:999px;padding:3px;gap:2px}
 .qty-btn{border:0;background:transparent;color:#d4d4d8;font:inherit;font-size:11.5px;font-weight:700;padding:4px 9px;border-radius:999px;cursor:pointer}
@@ -2415,39 +2419,45 @@ details[open] > .cekh-sum .cekh-plus{transform:rotate(45deg);background:#7ef5c5;
 <!-- ИТОГОВЫЙ ВЫБОР -->
 <section class="summary-box reveal" id="choice">
   <div>
-    <h2 style="margin-bottom:6px">Соберите свой пакет (простые условия без путаницы)</h2>
-    <p style="font-size:13.5px;opacity:.88;line-height:1.55">
-      <b>1. Операционная система (150 000 ₽):</b> передача ОС (5 цехов, сервер, обучение) + <b>одна любая задача из списка ниже уже входит в 150 000 ₽</b> (4 лидмагнита, ИЛИ 1-й месяц сериала, ИЛИ 1-й месяц детского проекта при условии оплаты 2-го месяца = 250 000 ₽).<br>
-      <b>2. Задачи отдельно без ОС — каждая по 100 000 ₽:</b> пакет 4 лидмагнитов (100 000 ₽), сериалы с воронкой (100 000 ₽/мес), ведение детского проекта (100 000 ₽/мес).<br>
-      <b>3. Дополнительная задача сверху:</b> если с ОС берёте две и более задачи сразу — первая входит в 150 000 ₽, каждая следующая +100 000 ₽.
-    </p>
+    <h2 style="margin-bottom:6px">Соберите свой пакет (меню модулей)</h2>
+    <p style="font-size:13.5px;opacity:.85">Выберите статус по каждому модулю («Сейчас» или «После НГ») - итог пересчитается автоматически. Нажмите «Подробнее +» в любой строке, чтобы увидеть условия.</p>
   </div>
   <div class="sum-list">
     <div class="sum-item">
-      <div class="sum-item-info"><b>1. Операционная система (5 цехов + сервер + обучение + 1 задача ниже входит в стоимость)</b><small>150 000 ₽ (выберите «Сейчас» или «После НГ», либо берите задачи ниже отдельно без ОС)</small></div>
+      <div class="sum-item-info"><b>1. Операционная система (5 цехов + сервер + обучение + 1 задача в подарок)</b><small>150 000 ₽</small></div>
       <div class="sum-ctrl">
+        <button type="button" class="sum-more-btn" onclick="toggleSumMore('more-m1',this)">Подробнее +</button>
         <div class="menu-pick" id="mp-m1">
           <button type="button" class="mp-btn on-no" onclick="setMod('m1','no',this)">Не беру</button>
           <button type="button" class="mp-btn" onclick="setMod('m1','now',this)">Сейчас</button>
           <button type="button" class="mp-btn" onclick="setMod('m1','later',this)">После НГ</button>
         </div>
       </div>
+      <div class="sum-more-body" id="more-m1">
+        Передача ОС вам на сервер (5 цехов, 93 инструмента, обучение команды) + <b>одна любая задача из списка ниже уже входит в 150 000 ₽</b> (4 лидмагнита, ИЛИ 1-й месяц сериала, ИЛИ 1-й месяц детского проекта при оплате 2-го месяца = 250 000 ₽, ИЛИ 30 ленивых роликов / 60 сценариев). Если берёте две и более задачи сразу - первая входит в 150 000 ₽, каждая следующая +100 000 ₽.
+      </div>
     </div>
 
     <div class="sum-item">
-      <div class="sum-item-info"><b>2. Интерактивные лидмагниты и воронки (пакет 4 штуки под ключ)</b><small>100 000 ₽ отдельно · при выборе ОС как 1-я задача — входит в 150 000 ₽</small></div>
+      <div class="sum-item-info"><b>2. Интерактивные лидмагниты и воронки (пакет 4 штуки под ключ)</b><small>100 000 ₽ отдельно · или входит в 150 000 ₽ с ОС</small></div>
       <div class="sum-ctrl">
+        <button type="button" class="sum-more-btn" onclick="toggleSumMore('more-m2',this)">Подробнее +</button>
         <div class="menu-pick" id="mp-m2">
           <button type="button" class="mp-btn on-no" onclick="setMod('m2','no',this)">Не беру</button>
           <button type="button" class="mp-btn" onclick="setMod('m2','now',this)">Сейчас</button>
           <button type="button" class="mp-btn" onclick="setMod('m2','later',this)">После НГ</button>
         </div>
       </div>
+      <div class="sum-more-body" id="more-m2">
+        <b>Отдельно без ОС:</b> пакет из 4 интерактивных воронок под ключ (квизы, калькуляторы, чек-листы + интеграция в бота) стоит <b>100 000 ₽</b>.<br>
+        <b>Вместе с ОС:</b> входит в 150 000 ₽ как 1-я задача, либо +100 000 ₽ как вторая/дополнительная задача.
+      </div>
     </div>
 
     <div class="sum-item">
-      <div class="sum-item-info"><b>3. Детский проект @spinku_rovno («Растём ровно»)</b><small>Без ОС: 150 + 100 + 100 (350К за 3 мес. / 300К до НГ) · с ОС 1-й мес. входит в 150 000 ₽ при оплате 2-го мес. (250К)</small></div>
+      <div class="sum-item-info"><b>3. Детский проект @spinku_rovno («Растём ровно»)</b><small>150 000 ₽ (1-й мес.) + 100 000 ₽ + 100 000 ₽ (или с ОС от 2 мес. = 250К)</small></div>
       <div class="sum-ctrl">
+        <button type="button" class="sum-more-btn" onclick="toggleSumMore('more-m3',this)">Подробнее +</button>
         <div class="menu-pick" id="mp-m3">
           <button type="button" class="mp-btn on-no" onclick="setKids(0,this)">Не беру</button>
           <button type="button" class="mp-btn" onclick="setKids(1,this)">1 мес. (150К)</button>
@@ -2455,16 +2465,25 @@ details[open] > .cekh-sum .cekh-plus{transform:rotate(45deg);background:#7ef5c5;
           <button type="button" class="mp-btn" onclick="setKids(3,this)">3 мес. (350К)</button>
         </div>
       </div>
+      <div class="sum-more-body" id="more-m3">
+        <b>Без ОС:</b> ведение проекта под ключ на нашей системе - 150 000 ₽ (1-й мес.) + 100 000 ₽ (2-й мес.) + 100 000 ₽ (3-й мес.) = 350 000 ₽ (либо 300 000 ₽ единым платежом до НГ).<br>
+        <b>Вместе с ОС:</b> 1-й месяц ведения детского проекта уже входит в 150 000 ₽ ОС при условии оплаты 2-го месяца (итого 250 000 ₽ за 2 мес. / 350 000 ₽ за 3 мес.).
+      </div>
     </div>
 
     <div class="sum-item">
-      <div class="sum-item-info"><b>4. Тематические сериалы + воронка под ключ (8 серий / мес.)</b><small>100 000 ₽ / мес отдельно · с ОС 1-й мес. входит в 150 000 ₽, далее 100 000 ₽ / мес</small></div>
+      <div class="sum-item-info"><b>4. Тематические сериалы + воронка под ключ (8 серий / мес.)</b><small>100 000 ₽ / мес отдельно · или входит в 150 000 ₽ с ОС</small></div>
       <div class="sum-ctrl">
+        <button type="button" class="sum-more-btn" onclick="toggleSumMore('more-m4',this)">Подробнее +</button>
         <div class="menu-pick" id="mp-m4">
           <button type="button" class="mp-btn on-no" onclick="setMod('m4','no',this)">Не беру</button>
           <button type="button" class="mp-btn" onclick="setMod('m4','now',this)">Сейчас</button>
           <button type="button" class="mp-btn" onclick="setMod('m4','later',this)">После НГ</button>
         </div>
+      </div>
+      <div class="sum-more-body" id="more-m4">
+        <b>Отдельно без ОС:</b> 100 000 ₽ / мес (8 серий по 25-40 сек + брендбук персонажей + интерактивный лидмагнит + дожим в боте).<br>
+        <b>Вместе с ОС:</b> 1-й месяц входит в 150 000 ₽ как 1-я задача (далее со 2-го месяца 100 000 ₽ / мес), либо +100 000 ₽ как доп. задача.
       </div>
     </div>
   </div>
@@ -2591,6 +2610,13 @@ function copyChoice() {
       document.getElementById('copy-note').textContent = '✓ Скопировано! Вставьте в чат.';
     });
   }
+}
+function toggleSumMore(id, btn) {
+  const el = document.getElementById(id);
+  if (!el) return;
+  const open = el.classList.toggle('open');
+  btn.classList.toggle('open', open);
+  btn.textContent = open ? 'Скрыть −' : 'Подробнее +';
 }
 syncKidsUi();
 recalcTotals();
