@@ -117,13 +117,27 @@ section{display:flex;flex-direction:column;gap:18px}
 
 .summary-box{background:linear-gradient(135deg,#14161b 0%,#232730 100%);color:var(--white);border-radius:24px;padding:24px;display:flex;flex-direction:column;gap:14px}
 .summary-box h2{color:var(--sand)}
-.sum-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
-@media (max-width:700px){.sum-list{grid-template-columns:1fr}}
-.sum-item{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:11px 14px;display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:13.5px}
-.sum-status{font-size:12px;font-weight:800;padding:4px 10px;border-radius:999px;white-space:nowrap}
-.st-now{background:#2a9d74;color:#fff}
-.st-later{background:#c98a4b;color:#fff}
-.st-no{background:rgba(255,255,255,.16);color:#d8c7c9}
+.sum-list{display:flex;flex-direction:column;gap:10px}
+.sum-item{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:12px 16px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;font-size:14px}
+.sum-item-info{display:flex;flex-direction:column;gap:2px}
+.sum-item-info small{font-size:12px;color:#9debd0;font-weight:700}
+.sum-ctrl{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.qty-pick{display:inline-flex;background:rgba(0,0,0,.3);border:1px solid rgba(255,255,255,.18);border-radius:999px;padding:3px;gap:2px}
+.qty-btn{border:0;background:transparent;color:#d4d4d8;font:inherit;font-size:11.5px;font-weight:700;padding:4px 9px;border-radius:999px;cursor:pointer}
+.qty-btn.on{background:#fff;color:#16181d}
+.menu-pick{display:inline-flex;background:rgba(0,0,0,.3);border:1px solid rgba(255,255,255,.18);border-radius:999px;padding:3px;gap:3px}
+.mp-btn{border:0;background:transparent;color:#d4d4d8;font:inherit;font-size:12px;font-weight:700;padding:5px 11px;border-radius:999px;cursor:pointer;transition:all .15s}
+.mp-btn.on-now{background:#1f8a65;color:#fff}
+.mp-btn.on-later{background:#b87a38;color:#fff}
+.mp-btn.on-no{background:rgba(255,255,255,.16);color:#fff}
+.totals-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+@media(max-width:700px){.totals-grid{grid-template-columns:1fr}}
+.tot-card{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:16px;padding:14px 18px;display:flex;flex-direction:column;gap:4px}
+.tot-card.now{background:rgba(31,138,101,.24);border-color:rgba(126,245,197,.45)}
+.tot-card small{font-size:11.5px;font-weight:800;text-transform:uppercase;letter-spacing:.05em;color:#d5dae3}
+.tot-card.now small{color:#7ef5c5}
+.tot-card b{font-size:21px;color:#fff;font-variant-numeric:tabular-nums}
+.tot-card span{font-size:12.5px;color:rgba(255,255,255,.82)}
 .copy-btn{background:var(--mint);color:#fff;border:0;border-radius:999px;padding:12px 22px;font:inherit;font-weight:800;font-size:14px;cursor:pointer}
 
 .src{font-size:12.5px;color:var(--muted);border-top:1px solid var(--line);padding-top:16px}
@@ -253,13 +267,8 @@ details[open] > .cekh-sum .cekh-plus{transform:rotate(45deg);background:#7ef5c5;
 <section class="mod featured reveal" id="m1">
   <div class="mod-head">
     <div>
-      <span class="mod-tag">Модуль 1 · Главный фундамент · Срок 10-14 дней</span>
+      <span class="mod-tag">Модуль 1 · Проект внедрения · Срок 10-14 дней</span>
       <h2>Внедрение операционной системы контента под ключ + сервер + обучение</h2>
-      <div class="mod-picker"><button class="pick-btn sel-now" onclick="setMod('m1','now',this)">Берём сейчас</button><button class="pick-btn" onclick="setMod('m1','later',this)">После НГ</button><button class="pick-btn" onclick="setMod('m1','no',this)">Не нужно</button></div>
-    </div>
-    <div class="price-pill">
-      <b>По согласованию</b>
-      <span>система + настройка под школу + сервер + обучение</span>
     </div>
   </div>
 
@@ -2197,31 +2206,26 @@ details[open] > .cekh-sum .cekh-plus{transform:rotate(45deg);background:#7ef5c5;
 <section class="mod reveal" id="m2">
   <div class="mod-head">
     <div>
-      <span class="mod-tag">Модуль 2 · Квизы и воронки · Срок 5-7 дней</span>
-      <h2>Серия квиз-воронок под флагманы («Корсет», «Тело знает», Клуб)</h2>
-      <div class="mod-picker"><button class="pick-btn sel-now" onclick="setMod('m2','now',this)">Берём сейчас</button><button class="pick-btn" onclick="setMod('m2','later',this)">После НГ</button><button class="pick-btn" onclick="setMod('m2','no',this)">Не нужно</button></div>
-    </div>
-    <div class="price-pill">
-      <b>По согласованию</b>
-      <span>ориентир и объём фиксируем в чате</span>
+      <span class="mod-tag">Модуль 2 · Квиз-воронки на флагманы · от 1 воронки (25 000 ₽ / шт.)</span>
+      <h2>Квиз-воронки под флагманы («Корсет», «Тело знает», Клуб)</h2>
     </div>
   </div>
 
   <div class="two">
     <div class="box">
-      <h3>Что входит в работу</h3>
+      <h3>Что входит в 1 квиз-воронку</h3>
       <ul>
         <li>Аудит текущих триггеров в директе и боте совместно с вашей автоворонщицей (устранение сбоев, когда кодовое слово не срабатывает).</li>
-        <li>Разработка 3-4 интерактивных квиз-страниц вместо меню из 40+ ссылок и статичных PDF.</li>
-        <li>Интеграция результатов квиза в вашего бота с переводом напрямую на интенсивы и флагманы (без слива среднего чека на мини-курсах за 900 ₽).</li>
+        <li>Разработка 1 интерактивной квиз-страницы под выбранный флагман вместо меню из 40+ ссылок и статичных PDF.</li>
+        <li>Интеграция результатов квиза в вашего бота с переводом напрямую на интенсив или флагман (без слива чека на мини-курсах за 900 ₽).</li>
       </ul>
     </div>
     <div class="box hi">
       <h3>Что получаете на руки</h3>
       <ul>
-        <li><b>3-4 готовые мобильные квиз-воронки</b> (доработка прототипа + новые ветки под ваши основные направления).</li>
+        <li><b>Готовую мобильную квиз-воронку</b> (можно взять от 1 до 4 воронок под ваши основные направления).</li>
         <li><b>Подключённую аналитику кликов и прохождений</b> на каждом шаге до заявки.</li>
-        <li><b>Надежную связку «ролик → директ → квиз → интенсив/флагман»</b> без потерь трафика.</li>
+        <li><b>Надёжную связку «ролик → директ → квиз → интенсив/флагман»</b> без потерь трафика.</li>
       </ul>
     </div>
   </div>
@@ -2303,13 +2307,8 @@ details[open] > .cekh-sum .cekh-plus{transform:rotate(45deg);background:#7ef5c5;
 <section class="mod reveal" id="m3">
   <div class="mod-head">
     <div>
-      <span class="mod-tag">Модуль 3 · Отдельный проект под ключ · 3 месяца (старт до НГ)</span>
+      <span class="mod-tag">Модуль 3 · Отдельный проект под ключ · Ведение в месяц (рекомендуем 3 мес.)</span>
       <h2>Перезапуск детского аккаунта @spinku_rovno («Растём ровно»)</h2>
-      <div class="mod-picker"><button class="pick-btn sel-now" onclick="setMod('m3','now',this)">Берём сейчас</button><button class="pick-btn" onclick="setMod('m3','later',this)">После НГ</button><button class="pick-btn" onclick="setMod('m3','no',this)">Не нужно</button></div>
-    </div>
-    <div class="price-pill">
-      <b>3 месяца под ключ</b>
-      <span>условия и расчёты внутри расширенного КП</span>
     </div>
   </div>
 
@@ -2338,7 +2337,7 @@ details[open] > .cekh-sum .cekh-plus{transform:rotate(45deg);background:#7ef5c5;
       <h3>Откройте проект @spinku_rovno целиком: весь маркетинг, бизнес-план и декомпозиция</h3>
       <p>Внутри новой вкладки собраны сегменты ЦА и запросы родителей, анализ конкурентов (Ю. Краузе и рынок РФ), автовебинарная воронка к концу 2-го месяца, калькулятор выручки за 3 месяца и 4 готовые Excel-модели (бизнес-план, юнит-экономика, декомпозиция, конкуренты).</p>
     </div>
-    <a class="deti-mega-btn" href="../deti/?v=12" target="_blank" rel="noopener">Открыть детский проект целиком →</a>
+    <a class="deti-mega-btn" href="../deti/?v=22" target="_blank" rel="noopener">Открыть детский проект целиком →</a>
   </div>
 
   <div class="tv-grid">
@@ -2372,30 +2371,25 @@ details[open] > .cekh-sum .cekh-plus{transform:rotate(45deg);background:#7ef5c5;
 <section class="mod reveal" id="m4">
   <div class="mod-head">
     <div>
-      <span class="mod-tag">Модуль 4 · Сериалы без спикера · Пилот 5 серий за ~7 дней</span>
+      <span class="mod-tag">Модуль 4 · Сериалы без спикера · Ежемесячный выпуск (8 серий / мес.)</span>
       <h2>Тематические сериалы (AI-скетчи для беременных и 2D для детей)</h2>
-      <div class="mod-picker"><button class="pick-btn" onclick="setMod('m4','now',this)">Берём сейчас</button><button class="pick-btn sel-later" onclick="setMod('m4','later',this)">После НГ</button><button class="pick-btn" onclick="setMod('m4','no',this)">Не нужно</button></div>
-    </div>
-    <div class="price-pill">
-      <b>После разбора черновика</b>
-      <span>оценка объёма по серии мужа</span>
     </div>
   </div>
 
   <div class="two">
     <div class="box">
-      <h3>Что входит в работу</h3>
+      <h3>Что входит в месяц работы</h3>
       <ul>
-        <li>Разбор тестовой серии мужа эксперта, выбор технологии (реалистичный AI-сериал про беременных/ЖК или 2D-мультфильм).</li>
-        <li>Создание Библии персонажей (2-3 постоянных героя с фиксацией лиц/стиля и голосов).</li>
-        <li>Написание арки на 5 серий по 25-40 сек + озвучка, покадровая сборка, звук и субтитры.</li>
+        <li>Разбор тестовой серии мужа эксперта и выбор технологии (реалистичный AI-сериал про беременных/ЖК или 2D-мультфильм).</li>
+        <li>Создание Библии персонажей в 1-й месяц (2-3 постоянных героя с фиксацией лиц/стиля и голосов).</li>
+        <li>Написание арки, озвучка, покадровая сборка, звук и субтитры для <b>8 серий в месяц</b> (по 2 серии в неделю, 25-40 сек каждая).</li>
       </ul>
     </div>
     <div class="box hi">
-      <h3>Что получаете на руки</h3>
+      <h3>Что получаете за месяц работы</h3>
       <ul>
-        <li><b>Утверждённых постоянных героев и стиль</b> под ваш бренд.</li>
-        <li><b>5 готовых серий MP4</b> без участия Оксаны в съёмках + замер досматриваемости и репостов для решения о серии на поток.</li>
+        <li><b>Утверждённых постоянных героев и стиль</b> под ваш бренд (остаются с вами навсегда).</li>
+        <li><b>8 готовых серий MP4 в месяц</b> без участия Оксаны в съёмках + замер досматриваемости и репостов для продления на следующий месяц.</li>
       </ul>
     </div>
   </div>
@@ -2410,8 +2404,8 @@ details[open] > .cekh-sum .cekh-plus{transform:rotate(45deg);background:#7ef5c5;
     <div class="roi-grid">
       <div class="roi-col">
         <small>Из чего складывается цена</small>
-        <strong>Библия персонажей + сценарий арки + сборка 5 серий</strong>
-        <span>Основная работа в первом пилоте - фиксация постоянных героев, голосов и стиля под бренд школы. После утверждения Библии следующие серии выходят по конвейеру значительно дешевле.</span>
+        <strong>Библия персонажей + сценарий арки + 8 серий в месяц</strong>
+        <span>Основная работа в первый месяц - фиксация постоянных героев, голосов и стиля под бренд школы плюс 8 готовых серий (по 2 в неделю). В последующие месяцы персонажи уже готовы и производство идёт на потоке.</span>
       </div>
       <div class="roi-col accent">
         <small>Как окупается и какой результат</small>
@@ -2430,18 +2424,77 @@ details[open] > .cekh-sum .cekh-plus{transform:rotate(45deg);background:#7ef5c5;
 <!-- ИТОГОВЫЙ ВЫБОР -->
 <section class="summary-box reveal" id="choice">
   <div>
-    <h2 style="margin-bottom:6px">Выберите модули для старта</h2>
-    <p style="font-size:13.5px;opacity:.85">Нажмите на статус любого модуля прямо здесь (или в карточке выше), чтобы изменить выбор, и скопируйте итог в чат.</p>
+    <h2 style="margin-bottom:6px">Соберите свой пакет (меню модулей и расчёт стоимости)</h2>
+    <p style="font-size:13.5px;opacity:.85">Отметьте нужные модули («Сейчас» или «После НГ») и количество квиз-воронок - итоговая сумма пересчитается автоматически.</p>
   </div>
   <div class="sum-list">
-    <div class="sum-item"><b>1. Операционная система (5 цехов + сервер + обучение)</b><span class="sum-status st-now" id="st-m1" onclick="cycleMod('m1')" style="cursor:pointer" title="Нажмите, чтобы переключить">Берём сейчас</span></div>
-    <div class="sum-item"><b>2. Квиз-воронки на флагманы</b><span class="sum-status st-now" id="st-m2" onclick="cycleMod('m2')" style="cursor:pointer" title="Нажмите, чтобы переключить">Берём сейчас</span></div>
-    <div class="sum-item"><b>3. Детский акк @spinku_rovno</b><span class="sum-status st-now" id="st-m3" onclick="cycleMod('m3')" style="cursor:pointer" title="Нажмите, чтобы переключить">Берём сейчас</span></div>
-    <div class="sum-item"><b>4. Тематические сериалы (после черновика)</b><span class="sum-status st-later" id="st-m4" onclick="cycleMod('m4')" style="cursor:pointer" title="Нажмите, чтобы переключить">После НГ</span></div>
+    <div class="sum-item">
+      <div class="sum-item-info"><b>1. Операционная система (5 цехов + сервер + обучение)</b><small>85 000 ₽ разово (проект внедрения)</small></div>
+      <div class="sum-ctrl">
+        <div class="menu-pick" id="mp-m1">
+          <button type="button" class="mp-btn on-no" onclick="setMod('m1','no',this)">Не беру</button>
+          <button type="button" class="mp-btn" onclick="setMod('m1','now',this)">Сейчас</button>
+          <button type="button" class="mp-btn" onclick="setMod('m1','later',this)">После НГ</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="sum-item">
+      <div class="sum-item-info"><b>2. Квиз-воронки на флагманы</b><small>25 000 ₽ за 1 воронку (квиз + интеграция в бота)</small></div>
+      <div class="sum-ctrl">
+        <div class="qty-pick" id="qty-m2" title="Количество воронок">
+          <button type="button" class="qty-btn on" onclick="setQuizQty(1,this)">1 шт.</button>
+          <button type="button" class="qty-btn" onclick="setQuizQty(2,this)">2 шт.</button>
+          <button type="button" class="qty-btn" onclick="setQuizQty(3,this)">3 шт.</button>
+          <button type="button" class="qty-btn" onclick="setQuizQty(4,this)">4 шт.</button>
+        </div>
+        <div class="menu-pick" id="mp-m2">
+          <button type="button" class="mp-btn on-no" onclick="setMod('m2','no',this)">Не беру</button>
+          <button type="button" class="mp-btn" onclick="setMod('m2','now',this)">Сейчас</button>
+          <button type="button" class="mp-btn" onclick="setMod('m2','later',this)">После НГ</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="sum-item">
+      <div class="sum-item-info"><b>3. Детский акк @spinku_rovno («Растём ровно»)</b><small>100 000 ₽ / мес (полное ведение под ключ)</small></div>
+      <div class="sum-ctrl">
+        <div class="menu-pick" id="mp-m3">
+          <button type="button" class="mp-btn on-no" onclick="setMod('m3','no',this)">Не беру</button>
+          <button type="button" class="mp-btn" onclick="setMod('m3','now',this)">Сейчас</button>
+          <button type="button" class="mp-btn" onclick="setMod('m3','later',this)">После НГ</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="sum-item">
+      <div class="sum-item-info"><b>4. Тематические сериалы (8 серий / мес.)</b><small>80 000 ₽ / мес (без участия спикера)</small></div>
+      <div class="sum-ctrl">
+        <div class="menu-pick" id="mp-m4">
+          <button type="button" class="mp-btn on-no" onclick="setMod('m4','no',this)">Не беру</button>
+          <button type="button" class="mp-btn" onclick="setMod('m4','now',this)">Сейчас</button>
+          <button type="button" class="mp-btn" onclick="setMod('m4','later',this)">После НГ</button>
+        </div>
+      </div>
+    </div>
   </div>
+
+  <div class="totals-grid">
+    <div class="tot-card now">
+      <small>Итого «Сейчас»</small>
+      <b id="totNow">0 ₽</b>
+      <span id="totNowSub">Выберите нужные модули выше</span>
+    </div>
+    <div class="tot-card">
+      <small>Добавится «После НГ»</small>
+      <b id="totLater">0 ₽</b>
+      <span id="totLaterSub">Модули, отложенные на январь</span>
+    </div>
+  </div>
+
   <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px">
-    <span style="font-size:13px;color:#d8c7c9" id="copy-note">Нажмите кнопку, чтобы скопировать выбранную конфигурацию в чат.</span>
-    <button class="copy-btn" onclick="copyChoice()">Скопировать выбор в чат</button>
+    <span style="font-size:13px;color:#d5dae3" id="copy-note">Нажмите кнопку, чтобы скопировать выбранную конфигурацию и расчёт в чат.</span>
+    <button class="copy-btn" onclick="copyChoice()">Скопировать выбор и сумму в чат</button>
   </div>
 </section>
 
@@ -2462,37 +2515,80 @@ const modNames = {
   m1: '1. Операционная система (5 цехов + сервер + обучение)',
   m2: '2. Квиз-воронки на флагманы',
   m3: '3. Детский акк @spinku_rovno',
-  m4: '4. Тематические сериалы (после черновика)'
+  m4: '4. Тематические сериалы (8 серий/мес.)'
 };
-const modState = { m1: 'now', m2: 'now', m3: 'now', m4: 'later' };
-const labelMap = { now: ['Берём сейчас', 'st-now'], later: ['После НГ', 'st-later'], no: ['Не нужно', 'st-no'] };
+const modState = { m1: 'no', m2: 'no', m3: 'no', m4: 'no' };
+let quizQty = 1;
+
+function fmtRub(n) { return n.toLocaleString('ru-RU') + ' ₽'; }
+
+function setQuizQty(q, btn) {
+  quizQty = q;
+  document.querySelectorAll('#qty-m2 .qty-btn').forEach(b => b.classList.remove('on'));
+  if (btn) btn.classList.add('on');
+  if (modState.m2 === 'no') setMod('m2', 'now');
+  else recalcTotals();
+}
 
 function setMod(id, val, btn) {
   modState[id] = val;
-  const picker = btn ? btn.parentElement : document.querySelector('#' + id + ' .mod-picker');
-  if (picker) {
-    const btns = picker.querySelectorAll('.pick-btn');
-    btns.forEach(b => b.classList.remove('sel-now', 'sel-later', 'sel-no'));
-    const idx = val === 'now' ? 0 : val === 'later' ? 1 : 2;
-    if (btns[idx]) btns[idx].classList.add(val === 'now' ? 'sel-now' : val === 'later' ? 'sel-later' : 'sel-no');
+  const grp = document.getElementById('mp-' + id);
+  if (grp) {
+    const btns = grp.querySelectorAll('.mp-btn');
+    btns.forEach(b => b.classList.remove('on-no', 'on-now', 'on-later'));
+    const mapIdx = { no: 0, now: 1, later: 2 };
+    const cls = val === 'now' ? 'on-now' : val === 'later' ? 'on-later' : 'on-no';
+    if (btns[mapIdx[val]]) btns[mapIdx[val]].classList.add(cls);
   }
-  const st = document.getElementById('st-' + id);
-  if (st) { st.textContent = labelMap[val][0]; st.className = 'sum-status ' + labelMap[val][1]; }
+  recalcTotals();
 }
-function cycleMod(id) {
-  const order = ['now', 'later', 'no'];
-  const next = order[(order.indexOf(modState[id]) + 1) % order.length];
-  setMod(id, next);
+
+function calcBucket(target) {
+  let once = 0, monthly = 0;
+  if (modState.m1 === target) once += 85000;
+  if (modState.m2 === target) once += 25000 * quizQty;
+  if (modState.m3 === target) monthly += 100000;
+  if (modState.m4 === target) monthly += 80000;
+  return { once, monthly };
 }
+
+function formatTotalText(b) {
+  if (b.once === 0 && b.monthly === 0) return { main: '0 ₽', sub: 'Не выбрано' };
+  const parts = [];
+  if (b.once > 0) parts.push(fmtRub(b.once) + ' разово');
+  if (b.monthly > 0) parts.push(fmtRub(b.monthly) + '/мес');
+  const firstMonth = b.once + b.monthly;
+  return {
+    main: parts.join(' + '),
+    sub: 'Итого в 1-й месяц: ' + fmtRub(firstMonth)
+  };
+}
+
+function recalcTotals() {
+  const n = formatTotalText(calcBucket('now'));
+  const l = formatTotalText(calcBucket('later'));
+  document.getElementById('totNow').textContent = n.main;
+  document.getElementById('totNowSub').textContent = n.sub;
+  document.getElementById('totLater').textContent = l.main;
+  document.getElementById('totLaterSub').textContent = l.sub;
+}
+
 function copyChoice() {
-  const lines = ['Выбранные модули Yoga Roggelin:'];
-  ['m1', 'm2', 'm3', 'm4'].forEach(k => lines.push('- ' + modNames[k] + ': ' + labelMap[modState[k]][0]));
+  const label = { now: 'Берём сейчас', later: 'После НГ', no: 'Не беру' };
+  const lines = ['Выбранная конфигурация Yoga Roggelin:'];
+  ['m1', 'm2', 'm3', 'm4'].forEach(k => {
+    const extra = (k === 'm2' && modState[k] !== 'no') ? ' (' + quizQty + ' шт. = ' + fmtRub(25000 * quizQty) + ')' : '';
+    lines.push('- ' + modNames[k] + extra + ': ' + label[modState[k]]);
+  });
+  lines.push('Итого сейчас: ' + document.getElementById('totNow').textContent + ' (' + document.getElementById('totNowSub').textContent + ')');
+  lines.push('Добавится после НГ: ' + document.getElementById('totLater').textContent);
   if (navigator.clipboard && navigator.clipboard.writeText) {
     navigator.clipboard.writeText(lines.join('\n')).then(() => {
       document.getElementById('copy-note').textContent = '✓ Скопировано! Вставьте в чат.';
     });
   }
 }
+recalcTotals();
 const io = new IntersectionObserver((entries) => {
   entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
 }, { threshold: 0.08 });
