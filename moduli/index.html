@@ -2420,7 +2420,7 @@ details[open] > .cekh-sum .cekh-plus{transform:rotate(45deg);background:#7ef5c5;
 <section class="summary-box reveal" id="choice">
   <div>
     <h2 style="margin-bottom:6px">Соберите свой пакет (меню модулей)</h2>
-    <p style="font-size:13.5px;opacity:.85">Выберите статус по каждому модулю («Сейчас» или «После НГ») - итог пересчитается автоматически. Нажмите «Подробнее +» в любой строке, чтобы увидеть условия.</p>
+    <p style="font-size:13.5px;opacity:.85">Выберите статус по каждому модулю («Беру» или «После НГ») - итог пересчитается автоматически. Нажмите «Подробнее +» в любой строке, чтобы увидеть условия.</p>
   </div>
   <div class="sum-list">
     <div class="sum-item">
@@ -2429,7 +2429,7 @@ details[open] > .cekh-sum .cekh-plus{transform:rotate(45deg);background:#7ef5c5;
         <button type="button" class="sum-more-btn" onclick="toggleSumMore('more-m1',this)">Подробнее +</button>
         <div class="menu-pick" id="mp-m1">
           <button type="button" class="mp-btn on-no" onclick="setMod('m1','no',this)">Не беру</button>
-          <button type="button" class="mp-btn" onclick="setMod('m1','now',this)">Сейчас</button>
+          <button type="button" class="mp-btn" onclick="setMod('m1','now',this)">Беру</button>
           <button type="button" class="mp-btn" onclick="setMod('m1','later',this)">После НГ</button>
         </div>
       </div>
@@ -2444,7 +2444,7 @@ details[open] > .cekh-sum .cekh-plus{transform:rotate(45deg);background:#7ef5c5;
         <button type="button" class="sum-more-btn" onclick="toggleSumMore('more-m2',this)">Подробнее +</button>
         <div class="menu-pick" id="mp-m2">
           <button type="button" class="mp-btn on-no" onclick="setMod('m2','no',this)">Не беру</button>
-          <button type="button" class="mp-btn" onclick="setMod('m2','now',this)">Сейчас</button>
+          <button type="button" class="mp-btn" onclick="setMod('m2','now',this)">Беру</button>
           <button type="button" class="mp-btn" onclick="setMod('m2','later',this)">После НГ</button>
         </div>
       </div>
@@ -2460,7 +2460,7 @@ details[open] > .cekh-sum .cekh-plus{transform:rotate(45deg);background:#7ef5c5;
         <a href="../deti/?v=22" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:6px;background:#ef233c;color:#fff;font-size:12px;font-weight:800;padding:7px 13px;border-radius:999px;text-decoration:none">Подробнее о проекте →</a>
         <div class="menu-pick" id="mp-m3">
           <button type="button" class="mp-btn on-no" onclick="setKids(0,this)">Не беру</button>
-          <button type="button" class="mp-btn" onclick="setKids(3,this)">Сейчас</button>
+          <button type="button" class="mp-btn" onclick="setKids(3,this)">Беру</button>
           <button type="button" class="mp-btn" onclick="setKids(-1,this)">После НГ</button>
         </div>
       </div>
@@ -2472,7 +2472,7 @@ details[open] > .cekh-sum .cekh-plus{transform:rotate(45deg);background:#7ef5c5;
         <button type="button" class="sum-more-btn" onclick="toggleSumMore('more-m4',this)">Подробнее +</button>
         <div class="menu-pick" id="mp-m4">
           <button type="button" class="mp-btn on-no" onclick="setMod('m4','no',this)">Не беру</button>
-          <button type="button" class="mp-btn" onclick="setMod('m4','now',this)">Сейчас</button>
+          <button type="button" class="mp-btn" onclick="setMod('m4','now',this)">Беру</button>
           <button type="button" class="mp-btn" onclick="setMod('m4','later',this)">После НГ</button>
         </div>
       </div>
@@ -2485,7 +2485,7 @@ details[open] > .cekh-sum .cekh-plus{transform:rotate(45deg);background:#7ef5c5;
 
   <div class="totals-grid">
     <div class="tot-card now">
-      <small>Итого «Сейчас»</small>
+      <small>Итого «Беру»</small>
       <b id="totNow">0 ₽</b>
       <span id="totNowSub">Выберите нужные модули выше</span>
     </div>
@@ -2590,8 +2590,8 @@ function recalcTotals() {
 }
 
 function copyChoice() {
-  const label = { now: 'Берём сейчас', later: 'После НГ', no: 'Не беру' };
-  const kidsLbl = kidsMonths === 0 ? 'Не беру' : kidsMonths > 0 ? 'Берём сейчас' : 'После НГ';
+  const label = { now: 'Беру', later: 'После НГ', no: 'Не беру' };
+  const kidsLbl = kidsMonths === 0 ? 'Не беру' : kidsMonths > 0 ? 'Беру' : 'После НГ';
   const lines = [
     'Выбранная конфигурация Yoga Roggelin:',
     '- ' + modNames.m1 + ': ' + label[modState.m1],
