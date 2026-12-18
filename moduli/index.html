@@ -2429,7 +2429,7 @@ details[open] > .cekh-sum .cekh-plus{transform:rotate(45deg);background:#7ef5c5;
   </div>
   <div class="sum-list">
     <div class="sum-item">
-      <div class="sum-item-info"><b>1. Операционная система (5 цехов + сервер + обучение)</b><small>85 000 ₽ разово (проект внедрения)</small></div>
+      <div class="sum-item-info"><b>1. Операционная система (5 цехов + сервер + обучение)</b><small>150 000 ₽ / мес (внедрение, передача ОС, обучение и месяц ведения одной задачи)</small></div>
       <div class="sum-ctrl">
         <div class="menu-pick" id="mp-m1">
           <button type="button" class="mp-btn on-no" onclick="setMod('m1','no',this)">Не беру</button>
@@ -2544,23 +2544,25 @@ function setMod(id, val, btn) {
 }
 
 function calcBucket(target) {
-  let once = 0, monthly = 0;
-  if (modState.m1 === target) once += 85000;
-  if (modState.m2 === target) once += 25000 * quizQty;
+  let monthly = 0, quizzes = 0;
+  if (modState.m1 === target) monthly += 150000;
+  if (modState.m2 === target) quizzes += 25000 * quizQty;
   if (modState.m3 === target) monthly += 100000;
   if (modState.m4 === target) monthly += 80000;
-  return { once, monthly };
+  return { monthly, quizzes };
 }
 
 function formatTotalText(b) {
-  if (b.once === 0 && b.monthly === 0) return { main: '0 ₽', sub: 'Не выбрано' };
+  if (b.monthly === 0 && b.quizzes === 0) return { main: '0 ₽', sub: 'Не выбрано' };
   const parts = [];
-  if (b.once > 0) parts.push(fmtRub(b.once) + ' разово');
-  if (b.monthly > 0) parts.push(fmtRub(b.monthly) + '/мес');
-  const firstMonth = b.once + b.monthly;
+  if (b.monthly > 0) parts.push(fmtRub(b.monthly) + ' / мес');
+  if (b.quizzes > 0) parts.push(fmtRub(b.quizzes) + ' (' + quizQty + ' квиз' + (quizQty === 1 ? '' : quizQty < 5 ? 'а' : 'ов') + ')');
+  const total = b.monthly + b.quizzes;
   return {
     main: parts.join(' + '),
-    sub: 'В 1-й месяц: ' + fmtRub(firstMonth) + (b.monthly > 0 ? ' · со 2-го мес: ' + fmtRub(b.monthly) + '/мес' : '')
+    sub: (b.monthly > 0 && b.quizzes > 0)
+      ? 'Итого в 1-й месяц: ' + fmtRub(total)
+      : (b.monthly > 0 ? 'Ежемесячный формат работы' : 'За выбранное количество квиз-воронок')
   };
 }
 
