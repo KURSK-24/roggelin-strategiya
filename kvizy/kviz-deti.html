@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Пример квиза 3 · Детский чек-ап «Растём ровно»</title>
+<style>
+  :root{--bg:#f2f4fb;--card:#ffffff;--ink:#171d3b;--muted:#565e82;--acc:#4338ca;--acc2:#e0e7ff;--amber:#d97706;--line:#d8def2}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Inter,Arial,sans-serif;line-height:1.5}
+  .top{background:#171d3b;color:#fff;padding:10px 16px;display:flex;flex-wrap:wrap;gap:8px;justify-content:center;align-items:center;font-size:12.5px}
+  .top a{color:#c7d2fe;text-decoration:none;padding:5px 11px;border-radius:999px;border:1px solid rgba(255,255,255,.2);font-weight:700}
+  .top a.on{background:var(--acc);color:#fff;border-color:var(--acc)}
+  .wrap{max-width:640px;margin:28px auto;padding:0 16px 60px}
+  .card{background:var(--card);border:1.5px solid var(--line);border-radius:24px;padding:26px;box-shadow:0 14px 36px rgba(23,29,59,.08)}
+  .badge{display:inline-block;background:var(--acc2);color:var(--acc);font-size:11.5px;font-weight:800;text-transform:uppercase;letter-spacing:.05em;padding:4px 11px;border-radius:999px;margin-bottom:10px}
+  h1{margin:0 0 8px;font-size:24px;line-height:1.2}
+  .q-title{font-size:18.5px;font-weight:800;margin:16px 0 12px}
+  .opts{display:flex;flex-direction:column;gap:10px}
+  .opt{border:1.5px solid var(--line);background:#f8f9fe;border-radius:14px;padding:14px 16px;text-align:left;font:inherit;font-size:14.5px;font-weight:700;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;align-items:center;transition:all .15s}
+  .opt:hover{border-color:var(--acc);background:var(--acc2)}
+  .res{display:none;flex-direction:column;gap:14px;margin-top:16px}
+  .plan-box{background:linear-gradient(135deg,#171d3b 0%,#2d3770 100%);color:#fff;border-radius:18px;padding:20px}
+  .plan-box small{color:#fcd34d;font-weight:800;text-transform:uppercase;font-size:11px;letter-spacing:.06em}
+  .plan-box b{display:block;font-size:22px;margin:4px 0}
+  .cta{display:inline-flex;justify-content:center;align-items:center;background:var(--amber);color:#fff;font-weight:800;font-size:15px;padding:15px 22px;border-radius:14px;text-decoration:none;border:0;cursor:pointer;width:100%}
+  .rst{background:transparent;border:1px solid var(--line);color:var(--muted);padding:10px;border-radius:12px;cursor:pointer;font:inherit;font-size:13px;font-weight:700}
+</style>
+</head>
+<body>
+<div class="top">
+  <a href="../moduli/?v=21">← Назад в КП</a>
+  <a href="kviz-korset.html">Пример 1: «Корсет»</a>
+  <a href="kviz-telo.html">Пример 2: «Тело знает»</a>
+  <a href="kviz-deti.html" class="on">Пример 3: Детский чек-ап</a>
+</div>
+<div class="wrap">
+  <div class="card">
+    <span class="badge">Прототип квиза №3 · Индиго-янтарная гамма · Возрастной маршрутизатор</span>
+    <h1>Чек-ап осанки и стоп ребёнка (2-14 лет) вместо статичного PDF</h1>
+    <p style="margin:0;color:var(--muted);font-size:14px">Логика с ветвлением по возрасту: от ответа на 1-й шаг зависят следующие вопросы и итоговый продукт (миник 2 900 ₽ или автовебинар с врачом Г. Темичевым).</p>
+
+    <div id="quizBody">
+      <div class="q-title" id="qText"></div>
+      <div class="opts" id="qOpts"></div>
+    </div>
+
+    <div class="res" id="resBox">
+      <div class="plan-box">
+        <small>Персональный маршрут по возрасту</small>
+        <b id="resTitle"></b>
+        <span id="resDesc" style="font-size:13.5px;opacity:.92"></span>
+      </div>
+      <div style="background:var(--acc2);border-radius:14px;padding:14px 16px;font-size:13.5px">
+        <b>Куда ведёт воронка:</b>
+        <div id="resMeta" style="margin-top:4px;color:#171d3b"></div>
+      </div>
+      <a class="cta" href="javascript:void(0)" onclick="alert('В боевом квизе родитель получает мини-тест из 2 упражнений для дома и переходит в мини-продукт 2 900 ₽ или на автовебинар с врачом Г. Темичевым!')">Получить домашний чек-ап + перейти в «Растём ровно» →</a>
+      <button class="rst" onclick="startQuiz()">Проверить другой возраст</button>
+    </div>
+  </div>
+</div>
+<script>
+let ageGroup = '', signal = '', barrier = '';
+function startQuiz() {
+  ageGroup = ''; signal = ''; barrier = '';
+  document.getElementById('quizBody').style.display = 'block';
+  document.getElementById('resBox').style.display = 'none';
+  step1();
+}
+function renderQ(title, items) {
+  document.getElementById('qText').textContent = title;
+  const box = document.getElementById('qOpts');
+  box.innerHTML = '';
+  items.forEach(([label, fn]) => {
+    const b = document.createElement('button');
+    b.className = 'opt';
+    b.innerHTML = `${label} <span>→</span>`;
+    b.onclick = fn;
+    box.appendChild(b);
+  });
+}
+function step1() {
+  renderQ('1/3. Сколько лет ребёнку сейчас?', [
+    ['2 - 6 лет (дошкольник)', () => { ageGroup = '2-6'; step2(); }],
+    ['7 - 10 лет (младшая школа)', () => { ageGroup = '7-10'; step2(); }],
+    ['11 - 14 лет (подросток)', () => { ageGroup = '11-14'; step2(); }]
+  ]);
+}
+function step2() {
+  const byAge = {
+    '2-6': [['Заваливаются стопы (вальгус) / стирает обувь', 'вальгус и стопы'], ['Торчит живот при худом теле', 'слабый корсет'], ['Быстро устаёт на прогулке, просится на руки', 'выносливость и стопы']],
+    '7-10': [['Сидит крючком за партой, торчат лопатки', 'сутулость и плечи'], ['Одно плечо выше другого', 'перекос и осанка'], ['Не хочет заниматься скучной ЛФК', 'игровая привычка']],
+    '11-14': [['Жалуется на головную боль и усталость после школы', 'шея и утомляемость'], ['Выраженная сутулость и «компьютерная шея»', 'подростковая осанка'], ['Плохой сон и зажимы в спине', 'разгрузка спины и шеи']]
+  };
+  renderQ('2/3. Что замечаете чаще всего?', byAge[ageGroup].map(([l, s]) => [l, () => { signal = s; step3(); }]));
+}
+function step3() {
+  renderQ('3/3. Что уже пробовали?', [
+    ['Стельки, массаж или бассейн - эффект временный', () => { barrier = 'стельки/массаж не закрепили результат'; showRes(); }],
+    ['Уговоры «не сиди криво» - не помогают', () => { barrier = 'нужна игровая система без слёз'; showRes(); }],
+    ['Ничего системного ещё не делали', () => { barrier = 'старт с понятной диагностики дома'; showRes(); }]
+  ]);
+}
+function showRes() {
+  document.getElementById('quizBody').style.display = 'none';
+  document.getElementById('resBox').style.display = 'flex';
+  document.getElementById('resTitle').textContent = 'Возраст ' + ageGroup + ' лет · Фокус: ' + signal;
+  document.getElementById('resDesc').textContent = 'Подобрали 2 игровых теста на 3 минуты дома и пошаговый план Оксаны Роггелин + врача-реабилитолога Г. Темичева, чтобы закрыть запрос «' + barrier + '».';
+  document.getElementById('resMeta').textContent = 'Тег в бот: deti_' + ageGroup + ' → Мини-продукт 2 900 ₽ + приглашение на автовебинар по курсу 19 900 ₽';
+}
+startQuiz();
+</script>
+</body>
+</html>

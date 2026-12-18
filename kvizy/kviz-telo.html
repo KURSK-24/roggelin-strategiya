@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Пример квиза 2 · Визуальный тест «Тело знает»</title>
+<style>
+  :root{--bg:#eef6f4;--card:#ffffff;--ink:#0d2923;--muted:#486961;--acc:#0f8c6e;--acc2:#d6f3eb;--line:#cde5de}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Inter,Arial,sans-serif;line-height:1.5}
+  .top{background:#0d2923;color:#fff;padding:10px 16px;display:flex;flex-wrap:wrap;gap:8px;justify-content:center;align-items:center;font-size:12.5px}
+  .top a{color:#bfe3d8;text-decoration:none;padding:5px 11px;border-radius:999px;border:1px solid rgba(255,255,255,.2);font-weight:700}
+  .top a.on{background:var(--acc);color:#fff;border-color:var(--acc)}
+  .wrap{max-width:660px;margin:28px auto;padding:0 16px 60px}
+  .card{background:var(--card);border:1.5px solid var(--line);border-radius:24px;padding:26px;box-shadow:0 14px 36px rgba(13,41,35,.08)}
+  .badge{display:inline-block;background:var(--acc2);color:var(--acc);font-size:11.5px;font-weight:800;text-transform:uppercase;letter-spacing:.05em;padding:4px 11px;border-radius:999px;margin-bottom:10px}
+  h1{margin:0 0 8px;font-size:24px;line-height:1.2}
+  .steps-dots{display:flex;gap:8px;margin:14px 0 20px}
+  .sd{flex:1;height:6px;border-radius:999px;background:var(--acc2)}
+  .sd.on{background:var(--acc)}
+  .q-title{font-size:18.5px;font-weight:800;margin:0 0 14px}
+  .grid-opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  @media(max-width:520px){.grid-opts{grid-template-columns:1fr}}
+  .g-opt{border:1.5px solid var(--line);background:#f9fdfc;border-radius:16px;padding:16px;text-align:left;cursor:pointer;transition:all .15s;display:flex;flex-direction:column;gap:4px}
+  .g-opt b{font-size:15px;color:var(--ink)}
+  .g-opt span{font-size:12.5px;color:var(--muted)}
+  .g-opt:hover{border-color:var(--acc);background:var(--acc2);transform:translateY(-2px)}
+  .res{display:none;flex-direction:column;gap:14px}
+  .map-box{background:linear-gradient(135deg,#0d2923 0%,#145243 100%);color:#fff;border-radius:18px;padding:20px}
+  .map-box small{color:#7ef5c5;font-weight:800;text-transform:uppercase;font-size:11px;letter-spacing:.06em}
+  .map-box b{display:block;font-size:22px;margin:4px 0}
+  .cta{display:inline-flex;justify-content:center;align-items:center;background:var(--acc);color:#fff;font-weight:800;font-size:15px;padding:15px 22px;border-radius:14px;text-decoration:none;border:0;cursor:pointer;width:100%}
+  .rst{background:transparent;border:1px solid var(--line);color:var(--muted);padding:10px;border-radius:12px;cursor:pointer;font:inherit;font-size:13px;font-weight:700}
+</style>
+</head>
+<body>
+<div class="top">
+  <a href="../moduli/?v=21">← Назад в КП</a>
+  <a href="kviz-korset.html">Пример 1: «Корсет»</a>
+  <a href="kviz-telo.html" class="on">Пример 2: «Тело знает»</a>
+  <a href="kviz-deti.html">Пример 3: Детский чек-ап</a>
+</div>
+<div class="wrap">
+  <div class="card">
+    <span class="badge">Прототип квиза №2 · Изумрудная гамма · Карта зажимов</span>
+    <h1>Где тело теряет энергию и подвижность? Карта за 3 шага</h1>
+    <p style="margin:0;color:var(--muted);font-size:14px">Визуальный выбор зон напряжения — на выходе персональный маршрут восстановления в «Тело знает» или Клуб.</p>
+    <div class="steps-dots"><div class="sd on" id="d0"></div><div class="sd" id="d1"></div><div class="sd" id="d2"></div></div>
+
+    <div id="quizBody">
+      <div class="q-title" id="qText"></div>
+      <div class="grid-opts" id="qOpts"></div>
+    </div>
+
+    <div class="res" id="resBox">
+      <div class="map-box">
+        <small>Ваша карта зажимов готова</small>
+        <b id="resTitle"></b>
+        <span id="resDesc" style="font-size:13.5px;opacity:.92"></span>
+      </div>
+      <div style="background:var(--acc2);border-radius:14px;padding:14px 16px;font-size:13.5px">
+        <b>Маршрут в боте:</b>
+        <div id="resMeta" style="margin-top:4px;color:#0d2923"></div>
+      </div>
+      <a class="cta" href="javascript:void(0)" onclick="alert('В боевом квизе человек сразу переходит в бота с готовой картой зажимов и приглашением в программу «Тело знает» / Клуб!')">Открыть персональный маршрут в Клубе / «Тело знает» →</a>
+      <button class="rst" onclick="startQuiz()">Выбрать другую зону</button>
+    </div>
+  </div>
+</div>
+<script>
+const qs = [
+  { q: '1/3. Какая зона беспокоит и сковывает сильнее всего?', opts: [['Шея и воротник', 'Затекание к обеду, головные боли'], ['Грудной отдел и лопатки', 'Сутулость, сложно дышать полной грудью'], ['Поясница и таз', 'Тянет после ходьбы или долгого стояния'], ['Всё тело «деревянное»', 'Общая скованность и упадок сил']] },
+  { q: '2/3. Что больше всего мешает начать заниматься регулярно?', opts: [['Нет времени на часовые тренировки', 'Нужно 10-15 минут дома'], ['Боюсь сделать хуже больной спине', 'Нужна бережная техника без боли'], ['Начинаю и через неделю бросаю', 'Нужен короткий понятный ритуал'], ['Не знаю, с каких упражнений начать', 'Нужен готовый пошаговый план']] },
+  { q: '3/3. Какой результат хочется почувствовать уже через 7 дней?', opts: [['Лёгкость в шее и ясную голову', 'Снять зажим плеч и затылка'], ['Ровную спину без усилий', 'Раскрыть грудной отдел'], ['Мягкую поясницу без боли утром', 'Разгрузить таз и крестец'], ['Прилив энергии вместо усталости', 'Включить мягкое движение каждый день']] }
+];
+let step = 0, picks = [];
+function startQuiz() {
+  step = 0; picks = [];
+  document.getElementById('quizBody').style.display = 'block';
+  document.getElementById('resBox').style.display = 'none';
+  render();
+}
+function render() {
+  [0,1,2].forEach(i => document.getElementById('d' + i).classList.toggle('on', i <= step));
+  document.getElementById('qText').textContent = qs[step].q;
+  const box = document.getElementById('qOpts');
+  box.innerHTML = '';
+  qs[step].opts.forEach(([t, s]) => {
+    const b = document.createElement('button');
+    b.className = 'g-opt';
+    b.innerHTML = `<b>${t}</b><span>${s}</span>`;
+    b.onclick = () => {
+      picks.push(t); step++;
+      if (step < qs.length) render(); else showRes();
+    };
+    box.appendChild(b);
+  });
+}
+function showRes() {
+  document.getElementById('quizBody').style.display = 'none';
+  document.getElementById('resBox').style.display = 'flex';
+  document.getElementById('resTitle').textContent = 'Фокус #1: ' + picks[0];
+  document.getElementById('resDesc').textContent = 'Подобрали короткую связку на 10 минут без боли под ваш запрос («' + picks[2] + '»). Передаём в бот, чтобы убрать барьер «' + picks[1] + '».';
+  document.getElementById('resMeta').textContent = 'Тег в бот: telo_zone_' + picks[0] + ' → приглашение в Клуб / «Тело знает»';
+}
+startQuiz();
+</script>
+</body>
+</html>

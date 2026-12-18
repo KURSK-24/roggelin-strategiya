@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Пример квиза 1 · Экспресс-диагностика «Корсет»</title>
+<style>
+  :root{--bg:#fdf6f2;--card:#ffffff;--ink:#231815;--muted:#6e5a52;--acc:#c8552d;--acc2:#f9e6dc;--line:#ecdcd4}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Inter,Arial,sans-serif;line-height:1.5}
+  .top{background:#231815;color:#fff;padding:10px 16px;display:flex;flex-wrap:wrap;gap:8px;justify-content:center;align-items:center;font-size:12.5px}
+  .top a{color:#e7d5cc;text-decoration:none;padding:5px 11px;border-radius:999px;border:1px solid rgba(255,255,255,.2);font-weight:700}
+  .top a.on{background:var(--acc);color:#fff;border-color:var(--acc)}
+  .wrap{max-width:620px;margin:28px auto;padding:0 16px 60px}
+  .card{background:var(--card);border:1.5px solid var(--line);border-radius:24px;padding:26px;box-shadow:0 14px 36px rgba(35,24,21,.08)}
+  .badge{display:inline-block;background:var(--acc2);color:var(--acc);font-size:11.5px;font-weight:800;text-transform:uppercase;letter-spacing:.05em;padding:4px 11px;border-radius:999px;margin-bottom:10px}
+  .prog{height:8px;background:var(--acc2);border-radius:999px;overflow:hidden;margin:12px 0 20px}
+  .prog i{display:block;height:100%;background:var(--acc);width:25%;transition:width .25s ease}
+  h1{margin:0 0 8px;font-size:24px;line-height:1.2}
+  .q-title{font-size:19px;font-weight:800;margin:0 0 14px;line-height:1.3}
+  .opts{display:flex;flex-direction:column;gap:10px}
+  .opt{border:1.5px solid var(--line);background:#fff;border-radius:14px;padding:14px 16px;text-align:left;font:inherit;font-size:14.5px;font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;align-items:center;transition:all .15s}
+  .opt:hover{border-color:var(--acc);background:var(--acc2);transform:translateY(-1px)}
+  .opt span{color:var(--acc);font-weight:800}
+  .res{display:none;flex-direction:column;gap:14px}
+  .score-box{background:linear-gradient(135deg,#231815 0%,#4a291e 100%);color:#fff;border-radius:18px;padding:20px}
+  .score-box small{color:#f7b9a1;font-weight:800;text-transform:uppercase;font-size:11px;letter-spacing:.06em}
+  .score-box b{display:block;font-size:26px;margin:4px 0}
+  .cta{display:inline-flex;justify-content:center;align-items:center;background:var(--acc);color:#fff;font-weight:800;font-size:15px;padding:15px 22px;border-radius:14px;text-decoration:none;border:0;cursor:pointer;width:100%}
+  .rst{background:transparent;border:1px solid var(--line);color:var(--muted);padding:10px;border-radius:12px;cursor:pointer;font:inherit;font-size:13px;font-weight:700}
+</style>
+</head>
+<body>
+<div class="top">
+  <a href="../moduli/?v=21">← Назад в КП</a>
+  <a href="kviz-korset.html" class="on">Пример 1: «Корсет»</a>
+  <a href="kviz-telo.html">Пример 2: «Тело знает»</a>
+  <a href="kviz-deti.html">Пример 3: Детский чек-ап</a>
+</div>
+<div class="wrap">
+  <div class="card">
+    <span class="badge">Прототип квиза №1 · Терракотовая гамма · Индекс нагрузки</span>
+    <h1>Экспресс-тест: в каком состоянии ваш глубокий корсет и тазовое дно?</h1>
+    <p style="margin:0;color:var(--muted);font-size:14px">4 коротких вопроса без регистрации - в конце сразу получите персональный профиль и 3-минутный тест-упражнение.</p>
+    <div class="prog"><i id="bar"></i></div>
+
+    <div id="quizBody">
+      <div class="q-title" id="qText"></div>
+      <div class="opts" id="qOpts"></div>
+    </div>
+
+    <div class="res" id="resBox">
+      <div class="score-box">
+        <small>Ваш персональный результат</small>
+        <b id="resTitle"></b>
+        <span id="resDesc" style="font-size:13.5px;opacity:.92"></span>
+      </div>
+      <div style="background:var(--acc2);border-radius:14px;padding:14px 16px;font-size:13.5px">
+        <b>Что передаётся в бота автоматически:</b>
+        <div id="resMeta" style="margin-top:4px;color:#4a291e"></div>
+      </div>
+      <a class="cta" href="javascript:void(0)" onclick="alert('В боевом квизе эта кнопка открывает вашего Telegram-бота с готовым кодовым словом и переводит на интенсив «Корсет»!')">Забрать 3-минутное видео + перейти в интенсив «Корсет» →</a>
+      <button class="rst" onclick="startQuiz()">Пройти тест заново</button>
+    </div>
+  </div>
+</div>
+<script>
+const qs = [
+  { q: '1/4. Где чаще всего чувствуете тяжесть или тянущее ощущение к вечеру?', opts: [['Поясница и низ живота', 3], ['Шея и плечи от сидения', 2], ['Усталость во всём теле, хочется лечь', 1]] },
+  { q: '2/4. Были ли роды, кесарево или долгий период сидячей работы?', opts: [['Да, есть выпирающий низ живота / диастаз', 3], ['Да, работаю за компьютером 6+ часов', 2], ['Нет, но хочу укрепить центр тела без жёсткого фитнеса', 1]] },
+  { q: '3/4. Что происходит при попытке сделать классическую планку или скручивания?', opts: [['Живот «домиком», напрягается поясница', 3], ['Быстро устаю и бросаю через 3 дня', 2], ['Делаю легко, но рельефа и лёгкости нет', 1]] },
+  { q: '4/4. Сколько минут в день реально готовы уделять без коврика и спортзала?', opts: [['5-7 минут утром или перед сном', 2], ['12-15 минут в спокойном темпе', 1], ['Только если упражнения мягкие и понятные', 2]] }
+];
+let step = 0, score = 0, answers = [];
+function startQuiz() {
+  step = 0; score = 0; answers = [];
+  document.getElementById('quizBody').style.display = 'block';
+  document.getElementById('resBox').style.display = 'none';
+  render();
+}
+function render() {
+  document.getElementById('bar').style.width = ((step + 1) / qs.length * 100) + '%';
+  document.getElementById('qText').textContent = qs[step].q;
+  const box = document.getElementById('qOpts');
+  box.innerHTML = '';
+  qs[step].opts.forEach(([txt, pts]) => {
+    const b = document.createElement('button');
+    b.className = 'opt';
+    b.innerHTML = `${txt} <span>→</span>`;
+    b.onclick = () => {
+      score += pts; answers.push(txt); step++;
+      if (step < qs.length) render(); else showRes();
+    };
+    box.appendChild(b);
+  });
+}
+function showRes() {
+  document.getElementById('quizBody').style.display = 'none';
+  document.getElementById('resBox').style.display = 'flex';
+  const high = score >= 9;
+  document.getElementById('resTitle').textContent = high ? 'Индекс перегрузки: Высокий (нужна мягкая разгрузка центра)' : 'Индекс перегрузки: Средний (база для быстрого тонуса)';
+  document.getElementById('resDesc').textContent = high
+    ? 'Обычные планки и качание пресса сейчас только усиливают давление вниз и на поясницу. Вам идеально подходит 1-я ступень интенсива «Корсет» через дыхание и глубокие мышцы.'
+    : 'Ткани готовы к быстрому отклику: за 10-15 минут мягкой работы в день без коврика уходит вечерняя тяжесть и подтягивается низ живота.';
+  document.getElementById('resMeta').textContent = 'Тег в бот: korset_index_' + score + ' | Ответ 1: ' + answers[0];
+}
+startQuiz();
+</script>
+</body>
+</html>
