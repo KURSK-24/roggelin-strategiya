@@ -2417,14 +2417,14 @@ details[open] > .cekh-sum .cekh-plus{transform:rotate(45deg);background:#7ef5c5;
   <div>
     <h2 style="margin-bottom:6px">Соберите свой пакет (понятные условия без путаницы)</h2>
     <p style="font-size:13.5px;opacity:.88;line-height:1.5">
-      <b>1. Берёте ОС (150 000 ₽):</b> ставим систему под ключ и 1 месяц бесплатно выполняем в ней 1 задачу на выбор — пакет 4 лидмагнитов ИЛИ 1 месяц сериала.<br>
+      <b>1. Берёте ОС (150 000 ₽):</b> ставим систему под ключ (5 цехов, сервер, обучение) и 1 месяц прокатываем её с вашей командой на одной согласованной задаче — например, полный цикл контента на неделю для всех ваших соцсетей, 1 лидмагнит с воронкой, пачка сценариев или пилотная серия.<br>
       <b>2. Берёте Детский проект (350 000 ₽ за 3 мес.):</b> ставим ОС и 3 месяца ведём проект под ключ (150К в 1-й мес. + 100К + 100К), либо <b>300 000 ₽</b> единым платежом до НГ.<br>
-      <b>3. Берёте задачи отдельно без ОС:</b> 4 лидмагнита — 100 000 ₽, сериал с воронкой — 100 000 ₽ / мес.
+      <b>3. Берёте полные пакеты по направлениям:</b> пакет 4 интерактивных лидмагнитов и воронок — 100 000 ₽, сериалы с воронкой (8 серий/мес.) — 100 000 ₽ / мес.
     </p>
   </div>
   <div class="sum-list">
     <div class="sum-item">
-      <div class="sum-item-info"><b>1. Операционная система (5 цехов + сервер + обучение + 1 задача в подарок: 4 квиза ИЛИ 1 мес. сериала)</b><small>150 000 ₽ в 1-й месяц (детский проект сюда не входит)</small></div>
+      <div class="sum-item-info"><b>1. Операционная система (5 цехов + сервер + обучение + прокатка на 1 задаче)</b><small>150 000 ₽ (внедрение ОС + месяц боевой настройки на неделе контента / 1 воронке / сценариях)</small></div>
       <div class="sum-ctrl">
         <div class="menu-pick" id="mp-m1">
           <button type="button" class="mp-btn on-no" onclick="setMod('m1','no',this)">Не беру</button>
@@ -2435,7 +2435,7 @@ details[open] > .cekh-sum .cekh-plus{transform:rotate(45deg);background:#7ef5c5;
     </div>
 
     <div class="sum-item">
-      <div class="sum-item-info"><b>2. Интерактивные лидмагниты и воронки (пакет 4 штуки под ключ)</b><small>100 000 ₽ (отдельно не дробится · с ОС 1-я задача входит в 150 000 ₽)</small></div>
+      <div class="sum-item-info"><b>2. Интерактивные лидмагниты и воронки (пакет 4 штуки под ключ)</b><small>100 000 ₽ (отдельно не дробится · квизы, калькуляторы, чек-листы + бот)</small></div>
       <div class="sum-ctrl">
         <div class="menu-pick" id="mp-m2">
           <button type="button" class="mp-btn on-no" onclick="setMod('m2','no',this)">Не беру</button>
@@ -2457,7 +2457,7 @@ details[open] > .cekh-sum .cekh-plus{transform:rotate(45deg);background:#7ef5c5;
     </div>
 
     <div class="sum-item">
-      <div class="sum-item-info"><b>4. Тематические сериалы + воронка под ключ (8 серий / мес.)</b><small>100 000 ₽ / мес (с ОС 1-й месяц входит в 150 000 ₽, далее 100 000 ₽ / мес)</small></div>
+      <div class="sum-item-info"><b>4. Тематические сериалы + воронка под ключ (8 серий / мес.)</b><small>100 000 ₽ / мес (8 серий + брендбук героев + лидмагнит + дожим в боте)</small></div>
       <div class="sum-ctrl">
         <div class="menu-pick" id="mp-m4">
           <button type="button" class="mp-btn on-no" onclick="setMod('m4','no',this)">Не беру</button>
@@ -2532,7 +2532,8 @@ function calcBucket(target) {
 
   if (hasM1) {
     firstMonth += 150000;
-    if (hasM2 && hasM4) firstMonth += 100000;
+    if (hasM2) firstMonth += 100000;
+    if (hasM4) firstMonth += 100000;
     if (hasM3) firstMonth += 100000;
   } else {
     if (hasM2) firstMonth += 100000;
