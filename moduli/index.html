@@ -2201,7 +2201,7 @@ details[open] > .cekh-sum .cekh-plus{transform:rotate(45deg);background:#7ef5c5;
 <section class="mod reveal" id="m2">
   <div class="mod-head">
     <div>
-      <span class="mod-tag">Модуль 2 · Интерактивные лидмагниты и воронки · 4 воронки под ключ</span>
+      <span class="mod-tag">Модуль 2 · Интерактивные лидмагниты и воронки · от 1 воронки (30 000 ₽) или пакет 4 шт. (100 000 ₽)</span>
       <h2>Интерактивные лидмагниты и квиз-воронки под флагманы («Корсет», «Тело знает», Клуб)</h2>
     </div>
   </div>
@@ -2420,7 +2420,7 @@ details[open] > .cekh-sum .cekh-plus{transform:rotate(45deg);background:#7ef5c5;
   </div>
   <div class="sum-list">
     <div class="sum-item">
-      <div class="sum-item-info"><b>1. Операционная система (5 цехов + сервер + обучение + внедрение + выполнение одной из задач ниже в течение 1 месяца)</b><small>150 000 ₽ / мес</small></div>
+      <div class="sum-item-info"><b>1. Операционная система (5 цехов + сервер + обучение + внедрение + 1 задача на 1 мес., кроме детского)</b><small>150 000 ₽ (включает 1-й месяц работы над лидмагнитами или сериалом на выбор)</small></div>
       <div class="sum-ctrl">
         <div class="menu-pick" id="mp-m1">
           <button type="button" class="mp-btn on-no" onclick="setMod('m1','no',this)">Не беру</button>
@@ -2431,8 +2431,14 @@ details[open] > .cekh-sum .cekh-plus{transform:rotate(45deg);background:#7ef5c5;
     </div>
 
     <div class="sum-item">
-      <div class="sum-item-info"><b>2. Интерактивные лидмагниты и воронки (4 штуки под ключ)</b><small>100 000 ₽ / мес (квизы, калькуляторы, чек-листы + бот)</small></div>
+      <div class="sum-item-info"><b>2. Интерактивные лидмагниты и воронки (отдельно от ОС)</b><small id="quizPriceHint">30 000 ₽ за 1 шт. · пакет 4 шт. = 100 000 ₽ (выгодно)</small></div>
       <div class="sum-ctrl">
+        <div class="qty-pick" id="qty-m2" title="Количество воронок">
+          <button type="button" class="qty-btn on" onclick="setQuizQty(1,this)">1 шт. (30К)</button>
+          <button type="button" class="qty-btn" onclick="setQuizQty(2,this)">2 шт. (60К)</button>
+          <button type="button" class="qty-btn" onclick="setQuizQty(3,this)">3 шт. (90К)</button>
+          <button type="button" class="qty-btn" onclick="setQuizQty(4,this)">4 шт. (100К)</button>
+        </div>
         <div class="menu-pick" id="mp-m2">
           <button type="button" class="mp-btn on-no" onclick="setMod('m2','no',this)">Не беру</button>
           <button type="button" class="mp-btn" onclick="setMod('m2','now',this)">Сейчас</button>
@@ -2442,7 +2448,7 @@ details[open] > .cekh-sum .cekh-plus{transform:rotate(45deg);background:#7ef5c5;
     </div>
 
     <div class="sum-item">
-      <div class="sum-item-info"><b>3. Детский акк @spinku_rovno («Растём ровно»)</b><small>100 000 ₽ / мес (полное ведение под ключ)</small></div>
+      <div class="sum-item-info"><b>3. Детский проект @spinku_rovno («Растём ровно» · считается отдельно)</b><small>100 000 ₽ / мес (с ОС в 1-й месяц: 150 + 100 = 250 000 ₽, далее 100 000 ₽/мес)</small></div>
       <div class="sum-ctrl">
         <div class="menu-pick" id="mp-m3">
           <button type="button" class="mp-btn on-no" onclick="setMod('m3','no',this)">Не беру</button>
@@ -2497,15 +2503,24 @@ window.addEventListener('scroll', () => {
 }, { passive: true });
 
 const modNames = {
-  m1: '1. Операционная система (5 цехов + сервер + обучение + внедрение + 1 задача в течение месяца)',
-  m2: '2. Квиз-воронки на флагманы (4 штуки под ключ)',
-  m3: '3. Детский акк @spinku_rovno',
-  m4: '4. Тематические сериалы (8 серий/мес.)'
+  m1: '1. Операционная система (5 цехов + сервер + обучение + внедрение + 1 задача, кроме детского)',
+  m2: '2. Интерактивные лидмагниты и воронки',
+  m3: '3. Детский проект @spinku_rovno (отдельно)',
+  m4: '4. Тематические сериалы + воронка (8 серий/мес.)'
 };
-const modPrices = { m1: 150000, m2: 100000, m3: 100000, m4: 100000 };
+const quizPrices = { 1: 30000, 2: 60000, 3: 90000, 4: 100000 };
 const modState = { m1: 'no', m2: 'no', m3: 'no', m4: 'no' };
+let quizQty = 1;
 
 function fmtRub(n) { return n.toLocaleString('ru-RU') + ' ₽'; }
+
+function setQuizQty(q, btn) {
+  quizQty = q;
+  document.querySelectorAll('#qty-m2 .qty-btn').forEach(b => b.classList.remove('on'));
+  if (btn) btn.classList.add('on');
+  if (modState.m2 === 'no') setMod('m2', 'now');
+  else recalcTotals();
+}
 
 function setMod(id, val, btn) {
   modState[id] = val;
@@ -2521,14 +2536,21 @@ function setMod(id, val, btn) {
 }
 
 function calcBucket(target) {
-  let sum = 0;
-  ['m1', 'm2', 'm3', 'm4'].forEach(k => { if (modState[k] === target) sum += modPrices[k]; });
-  return sum;
+  let firstMonth = 0, nextMonths = 0;
+  if (modState.m1 === target) firstMonth += 150000;
+  if (modState.m2 === target) firstMonth += quizPrices[quizQty];
+  if (modState.m3 === target) { firstMonth += 100000; nextMonths += 100000; }
+  if (modState.m4 === target) { firstMonth += 100000; nextMonths += 100000; }
+  return { firstMonth, nextMonths };
 }
 
-function formatTotalText(sum) {
-  if (sum === 0) return { main: '0 ₽', sub: 'Не выбрано' };
-  return { main: fmtRub(sum) + ' / мес', sub: 'Ежемесячный формат работы' };
+function formatTotalText(b) {
+  if (b.firstMonth === 0 && b.nextMonths === 0) return { main: '0 ₽', sub: 'Не выбрано' };
+  const main = fmtRub(b.firstMonth) + (b.nextMonths > 0 && b.firstMonth === b.nextMonths ? ' / мес' : ' в 1-й мес.');
+  const sub = b.nextMonths > 0
+    ? 'Со 2-го месяца: ' + fmtRub(b.nextMonths) + ' / мес'
+    : 'За 1-й месяц / выбранный пакет воронок';
+  return { main, sub };
 }
 
 function recalcTotals() {
@@ -2544,9 +2566,10 @@ function copyChoice() {
   const label = { now: 'Берём сейчас', later: 'После НГ', no: 'Не беру' };
   const lines = ['Выбранная конфигурация Yoga Roggelin:'];
   ['m1', 'm2', 'm3', 'm4'].forEach(k => {
-    lines.push('- ' + modNames[k] + ' (' + fmtRub(modPrices[k]) + '/мес): ' + label[modState[k]]);
+    const extra = k === 'm2' ? ' (' + quizQty + ' шт. = ' + fmtRub(quizPrices[quizQty]) + ')' : '';
+    lines.push('- ' + modNames[k] + extra + ': ' + label[modState[k]]);
   });
-  lines.push('Итого сейчас: ' + document.getElementById('totNow').textContent);
+  lines.push('Итого сейчас: ' + document.getElementById('totNow').textContent + ' (' + document.getElementById('totNowSub').textContent + ')');
   lines.push('Добавится после НГ: ' + document.getElementById('totLater').textContent);
   if (navigator.clipboard && navigator.clipboard.writeText) {
     navigator.clipboard.writeText(lines.join('\n')).then(() => {
